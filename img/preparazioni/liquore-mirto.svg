@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Liquore di mirto">
+  <defs>
+    <radialGradient id="carta" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#FFFDF9"/><stop offset="1" stop-color="#EFE8DC"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#carta)"/>
+  <rect x="12" y="12" width="376" height="376" fill="none" stroke="#2D4A3E" stroke-opacity=".35" stroke-width="1.5"/>
+  <rect x="18" y="18" width="364" height="364" fill="none" stroke="#2D4A3E" stroke-opacity=".18"/>
+  <ellipse cx="200" cy="318" rx="70" ry="10" fill="#E6DED0"/>
+  <rect x="186" y="70" width="28" height="24" rx="3" fill="#9A7B4F"/>
+  <path d="M188,94 h24 v40 q48,20 48,70 v100 q0,10 -10,10 h-100 q-10,0 -10,-10 v-100 q0,-50 48,-70Z" fill="#FFFFFF" fill-opacity=".5" stroke="#B9B2A5" stroke-width="2"/>
+  <path d="M143,190 q10,-30 57,-46 q47,16 57,46 v112 q0,8 -8,8 h-98 q-8,0 -8,-8Z" fill="#3A1830" opacity=".88"/>
+  <rect x="160" y="225" width="80" height="45" rx="4" fill="#FAF8F5" stroke="#B9B2A5"/>
+  <text x="200" y="252" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#2D4A3E">Mirto</text>
+  <text x="200.0" y="356" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#2D4A3E">Liquore di mirto</text>
+  <text x="200.0" y="376" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#B86B4B">bacche in alcol</text>
+</svg>
