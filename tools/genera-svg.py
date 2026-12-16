@@ -1,0 +1,283 @@
+#!/usr/bin/env python3
+"""
+Genera le illustrazioni SVG segnaposto dell'erbario:
+  - img/piante/<id>.svg          → tavola botanica stilizzata per ogni pianta
+  - img/preparazioni/<tipo>.svg  → aspetto del risultato (infusi, oleoliti, impacchi...)
+
+Uso:  python3 tools/genera-svg.py   (dalla cartella principale del progetto)
+Le immagini sono pensate per essere sostituite con foto reali: basta cambiare
+il percorso "immagine" in data/plants.json.
+"""
+import math, os
+
+BASE = os.path.join(os.path.dirname(__file__), "..", "img")
+CARTA, BOSCO, TERRA, INCHIOSTRO = "#FAF8F5", "#2D4A3E", "#B86B4B", "#2B2B2B"
+
+
+def cornice(contenuto, titolo, latino, w=400, h=400):
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="{titolo}">
+  <defs>
+    <radialGradient id="carta" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#FFFDF9"/><stop offset="1" stop-color="#EFE8DC"/>
+    </radialGradient>
+  </defs>
+  <rect width="{w}" height="{h}" fill="url(#carta)"/>
+  <rect x="12" y="12" width="{w-24}" height="{h-24}" fill="none" stroke="{BOSCO}" stroke-opacity=".35" stroke-width="1.5"/>
+  <rect x="18" y="18" width="{w-36}" height="{h-36}" fill="none" stroke="{BOSCO}" stroke-opacity=".18"/>
+  {contenuto}
+  <text x="{w/2}" y="{h-44}" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="{BOSCO}">{titolo}</text>
+  <text x="{w/2}" y="{h-24}" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="13" fill="{TERRA}">{latino}</text>
+</svg>'''
+
+
+def stelo(x0, y0, x1, y1, curva=20, col="#4F6B4A", w=3):
+    mx, my = (x0 + x1) / 2 + curva, (y0 + y1) / 2
+    return f'<path d="M{x0},{y0} Q{mx},{my} {x1},{y1}" stroke="{col}" stroke-width="{w}" fill="none" stroke-linecap="round"/>'
+
+
+def foglia(cx, cy, ang, lung, larg, col="#5E7F58", vena=True):
+    """Foglia ellittica appuntita ruotata di 'ang' gradi, con base in (cx,cy)."""
+    d = (f"M0,0 C{larg},{-lung*0.25} {larg*0.8},{-lung*0.8} 0,{-lung} "
+         f"C{-larg*0.8},{-lung*0.8} {-larg},{-lung*0.25} 0,0Z")
+    v = f'<path d="M0,0 L0,{-lung*0.92}" stroke="#3E5A3A" stroke-width="1" opacity=".6"/>' if vena else ""
+    return f'<g transform="translate({cx},{cy}) rotate({ang})"><path d="{d}" fill="{col}" stroke="#3E5A3A" stroke-width=".8"/>{v}</g>'
+
+
+def fiore5(cx, cy, r, col, centro="#F2D16B", petalo_largo=0.62, bordo="#00000022"):
+    p = []
+    for i in range(5):
+        a = i * 72
+        p.append(f'<ellipse cx="0" cy="{-r*0.55}" rx="{r*petalo_largo*0.6}" ry="{r*0.55}" '
+                 f'fill="{col}" stroke="{bordo}" transform="rotate({a})"/>')
+    return f'<g transform="translate({cx},{cy})">{"".join(p)}<circle r="{r*0.22}" fill="{centro}"/></g>'
+
+
+def margherita(cx, cy, r, ligule="#FFFFFF", centro="#F1B82D", n=16):
+    p = "".join(
+        f'<ellipse cx="0" cy="{-r*0.62}" rx="{r*0.13}" ry="{r*0.42}" fill="{ligule}" stroke="#00000018" transform="rotate({i*360/n})"/>'
+        for i in range(n))
+    return f'<g transform="translate({cx},{cy})">{p}<circle r="{r*0.34}" fill="{centro}"/></g>'
+
+
+# ---------------------------------------------------------------- piante
+def malva():
+    c = stelo(200, 330, 190, 90, 30)
+    for (x, y, a) in [(196, 270, -55), (192, 220, 50), (190, 170, -50)]:
+        # foglia palmato-lobata: 5 lobi
+        lobi = "".join(foglia(0, 0, k, 42, 20, "#6E8F5E", False) for k in (-70, -35, 0, 35, 70))
+        c += stelo(x, y, x + (40 if a > 0 else -40), y - 25, 0, "#4F6B4A", 2)
+        c += f'<g transform="translate({x + (40 if a > 0 else -40)},{y-25}) rotate({a})">{lobi}</g>'
+    c += fiore5(190, 90, 46, "#B57EC2", "#F5EEF8")
+    c += fiore5(245, 140, 30, "#C48FD0", "#F5EEF8")
+    # venature petali
+    c += "".join(f'<path d="M190,90 L{190+40*math.sin(math.radians(i*72+o))},{90-40*math.cos(math.radians(i*72+o))}" stroke="#6D3B7A" stroke-width=".8" opacity=".5"/>'
+                 for i in range(5) for o in (-8, 0, 8))
+    return c
+
+
+def iperico():
+    c = stelo(200, 330, 200, 110, 10)
+    for i, y in enumerate(range(300, 150, -30)):
+        c += foglia(200, y, -70, 34, 10, "#6B8A56") + foglia(200, y, 70, 34, 10, "#6B8A56")
+    for (x, y, r) in [(200, 105, 30), (160, 135, 22), (240, 135, 22), (180, 90, 14), (225, 85, 14)]:
+        c += stelo(200, 150, x, y, 0, "#4F6B4A", 2)
+        c += fiore5(x, y, r, "#F2C230", "#E2A11C", 0.75)
+        c += "".join(f'<line x1="{x}" y1="{y}" x2="{x+r*0.5*math.cos(t)}" y2="{y+r*0.5*math.sin(t)}" stroke="#C78A12" stroke-width=".8"/>'
+                     for t in [k * 0.5 for k in range(13)])
+        c += "".join(f'<circle cx="{x+r*0.95*math.cos(math.radians(k*72-90))}" cy="{y+r*0.95*math.sin(math.radians(k*72-90))}" r="1.4" fill="#222"/>'
+                     for k in range(5))
+    return c
+
+
+def rosmarino():
+    c = ""
+    for (x0, x1, cur) in [(200, 170, -25), (200, 230, 25), (200, 200, 5)]:
+        c += stelo(x0, 330, x1, 90, cur, "#6B5A3E", 3)
+        for t in range(12):
+            y = 315 - t * 19
+            x = x0 + (x1 - x0) * (t / 12)
+            c += f'<line x1="{x}" y1="{y}" x2="{x-22}" y2="{y-8}" stroke="#3E5E48" stroke-width="3.2" stroke-linecap="round"/>'
+            c += f'<line x1="{x}" y1="{y}" x2="{x+22}" y2="{y-8}" stroke="#4C6E55" stroke-width="3.2" stroke-linecap="round"/>'
+    for (x, y) in [(176, 130), (224, 150), (205, 110), (186, 180), (220, 200)]:
+        c += f'<path d="M{x},{y} q8,-12 16,-2 q-6,4 -16,2z" fill="#8FA8D8"/><circle cx="{x+3}" cy="{y-2}" r="3" fill="#A9BCE6"/>'
+    return c
+
+
+def camomilla():
+    c = ""
+    for (x, y, cur) in [(160, 120, -20), (200, 95, 5), (245, 130, 20), (215, 165, 15), (180, 170, -10)]:
+        c += stelo(200, 330, x, y, cur, "#5E7F58", 2)
+    for (x, y) in [(195, 290), (185, 250), (215, 230), (205, 270)]:
+        for k in range(-3, 4):
+            c += f'<line x1="{x}" y1="{y}" x2="{x+k*9}" y2="{y-28}" stroke="#6E9460" stroke-width="1.6"/>'
+    for (x, y, r) in [(160, 120, 28), (200, 95, 32), (245, 130, 26), (215, 165, 22), (180, 170, 20)]:
+        c += margherita(x, y, r)
+    return c
+
+
+def tarassaco():
+    c = ""
+    for a in range(-80, 81, 32):
+        # foglia runcinata (lobi a denti)
+        pts = []
+        for i in range(9):
+            t = i / 8
+            w = 18 * math.sin(math.pi * t) * (1.4 if i % 2 else 0.7)
+            pts.append((w, -t * 130))
+        dx = " ".join(f"L{p[0]:.1f},{p[1]:.1f}" for p in pts)
+        sx = " ".join(f"L{-p[0]*0.8:.1f},{p[1]:.1f}" for p in reversed(pts))
+        c += f'<g transform="translate(200,330) rotate({a})"><path d="M0,0 {dx} {sx}Z" fill="#6A9255" stroke="#3E5A3A" stroke-width=".8"/></g>'
+    c += stelo(200, 330, 160, 110, -15, "#8AA86E", 3) + stelo(200, 330, 250, 95, 15, "#8AA86E", 3)
+    c += margherita(160, 110, 34, "#F3C62A", "#E8A913", 30)
+    # soffione
+    c += '<g transform="translate(250,95)">' + "".join(
+        f'<line x1="0" y1="0" x2="{30*math.cos(math.radians(k*12))}" y2="{30*math.sin(math.radians(k*12))}" stroke="#BDB6A6" stroke-width=".8"/>'
+        f'<circle cx="{30*math.cos(math.radians(k*12))}" cy="{30*math.sin(math.radians(k*12))}" r="2.4" fill="#fff" stroke="#CFC8B8" stroke-width=".5"/>'
+        for k in range(30)) + '<circle r="4" fill="#8C7A5A"/></g>'
+    return c
+
+
+def salvia():
+    c = stelo(200, 330, 200, 90, 5, "#7A8A70", 3)
+    for i, y in enumerate([300, 255, 210]):
+        for s in (-1, 1):
+            c += f'<g transform="translate(200,{y}) rotate({s*62})"><path d="M0,0 C22,-20 20,-80 0,-95 C-20,-80 -22,-20 0,0Z" fill="#93A592" stroke="#5D6F5B"/>' + \
+                 "".join(f'<path d="M0,{-k*12} l{9},-8 M0,{-k*12} l-9,-8" stroke="#6F826D" stroke-width=".8"/>' for k in range(1, 7)) + "</g>"
+    for k in range(7):
+        y = 170 - k * 13
+        for s in (-1, 1):
+            c += f'<path d="M200,{y} q{s*10},-4 {s*16},4 q{-s*6},3 {-s*16},-4z" fill="#7E62B3"/>'
+    return c
+
+
+def ortica():
+    c = stelo(200, 330, 200, 80, 8, "#4F6B4A", 3.5)
+    for y in [295, 245, 195, 145]:
+        for s in (-1, 1):
+            pts = []
+            for i in range(13):
+                t = i / 12
+                w = 26 * math.sin(math.pi * t ** 0.8) * (1.15 if i % 2 else 0.9)
+                pts.append((w, -t * 70))
+            dx = " ".join(f"L{p[0]:.1f},{p[1]:.1f}" for p in pts)
+            sx = " ".join(f"L{-p[0]:.1f},{p[1]:.1f}" for p in reversed(pts))
+            c += f'<g transform="translate(200,{y}) rotate({s*58})"><path d="M0,0 {dx} {sx}Z" fill="#4E7A45" stroke="#2F4A2B" stroke-width=".8"/><path d="M0,0 L0,-64" stroke="#2F4A2B" stroke-width=".8"/></g>'
+        # infiorescenze pendenti
+        for s in (-1, 1):
+            c += f'<path d="M200,{y-6} q{s*25},10 {s*30},40" stroke="#8AA06A" stroke-width="3" fill="none" stroke-dasharray="2 2"/>'
+    return c
+
+
+def biancospino():
+    c = stelo(200, 340, 190, 70, -40, "#6B4E3A", 4) + stelo(195, 230, 280, 150, 0, "#6B4E3A", 3)
+    c += '<line x1="196" y1="260" x2="176" y2="250" stroke="#6B4E3A" stroke-width="2"/>'
+    for (x, y, a) in [(193, 280, -50), (198, 200, 60), (250, 170, -20), (185, 150, -60)]:
+        lobi = "".join(foglia(0, 0, k, 30, 12, "#5E8550", False) for k in (-45, -15, 15, 45))
+        c += f'<g transform="translate({x},{y}) rotate({a})">{lobi}</g>'
+    for (cx, cy) in [(190, 90), (150, 120)]:
+        for k in range(6):
+            x = cx + 22 * math.cos(k * 1.05)
+            y = cy + 16 * math.sin(k * 1.05)
+            c += fiore5(x, y, 13, "#FFFFFF", "#D88AA0", 0.8, "#CFC6B8")
+    for k in range(6):
+        x = 280 + 16 * math.cos(k * 1.05)
+        y = 160 + 12 * math.sin(k * 1.05)
+        c += f'<ellipse cx="{x}" cy="{y}" rx="7" ry="8.5" fill="#B5342C"/><circle cx="{x-2}" cy="{y-3}" r="1.8" fill="#fff" opacity=".5"/>'
+    return c
+
+
+PIANTE = {
+    "malva": ("Malva selvatica", "Malva sylvestris", malva),
+    "iperico": ("Iperico", "Hypericum perforatum", iperico),
+    "rosmarino": ("Rosmarino", "Salvia rosmarinus", rosmarino),
+    "camomilla": ("Camomilla", "Matricaria chamomilla", camomilla),
+    "tarassaco": ("Tarassaco", "Taraxacum officinale", tarassaco),
+    "salvia": ("Salvia", "Salvia officinalis", salvia),
+    "ortica": ("Ortica", "Urtica dioica", ortica),
+    "biancospino": ("Biancospino", "Crataegus monogyna", biancospino),
+}
+
+# ---------------------------------------------------------- preparazioni
+def tazza(liquido, schiuma=None, fiori=None):
+    s = f'''<ellipse cx="200" cy="300" rx="120" ry="22" fill="#E6DED0"/>
+  <path d="M110,170 L120,280 Q200,305 280,280 L290,170Z" fill="#FFFFFF" stroke="#CFC6B8" stroke-width="2"/>
+  <path d="M290,195 q45,5 35,45 q-8,30 -42,28" fill="none" stroke="#CFC6B8" stroke-width="9"/>
+  <ellipse cx="200" cy="172" rx="88" ry="14" fill="{liquido}"/>
+  <ellipse cx="185" cy="168" rx="40" ry="4" fill="#fff" opacity=".35"/>'''
+    if fiori:
+        s += "".join(f'<circle cx="{170+i*18}" cy="{171+(i%2)*3}" r="4" fill="{fiori}"/>' for i in range(4))
+    s += "".join(f'<path d="M{170+i*30},150 q-12,-20 0,-40 q12,-20 0,-40" stroke="#B9B2A5" stroke-width="2.5" fill="none" opacity=".6"/>' for i in range(3))
+    return s
+
+
+def barattolo(liquido, contenuto="", etichetta=""):
+    return f'''<ellipse cx="200" cy="315" rx="100" ry="14" fill="#E6DED0"/>
+  <rect x="125" y="95" width="150" height="25" rx="5" fill="#9A7B4F"/>
+  <path d="M120,125 h160 v175 q0,14 -14,14 h-132 q-14,0 -14,-14Z" fill="#FFFFFF" fill-opacity=".55" stroke="#B9B2A5" stroke-width="2"/>
+  <path d="M124,150 h152 v148 q0,12 -12,12 h-128 q-12,0 -12,-12Z" fill="{liquido}" opacity=".9"/>
+  {contenuto}
+  <rect x="135" y="130" width="12" height="170" rx="6" fill="#fff" opacity=".35"/>
+  {f'<rect x="155" y="215" width="90" height="40" rx="4" fill="{CARTA}" stroke="#B9B2A5"/><text x="200" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="{BOSCO}">{etichetta}</text>' if etichetta else ""}'''
+
+
+def bottiglia(liquido, etichetta):
+    return f'''<ellipse cx="200" cy="318" rx="70" ry="10" fill="#E6DED0"/>
+  <rect x="186" y="70" width="28" height="24" rx="3" fill="#9A7B4F"/>
+  <path d="M188,94 h24 v40 q48,20 48,70 v100 q0,10 -10,10 h-100 q-10,0 -10,-10 v-100 q0,-50 48,-70Z" fill="#FFFFFF" fill-opacity=".5" stroke="#B9B2A5" stroke-width="2"/>
+  <path d="M143,190 q10,-30 57,-46 q47,16 57,46 v112 q0,8 -8,8 h-98 q-8,0 -8,-8Z" fill="{liquido}" opacity=".88"/>
+  <rect x="160" y="225" width="80" height="45" rx="4" fill="{CARTA}" stroke="#B9B2A5"/>
+  <text x="200" y="252" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="{BOSCO}">{etichetta}</text>'''
+
+
+def rametti(col="#5E7F58", n=7):
+    return "".join(foglia(150 + i * 17, 300 - (i % 3) * 30, (i * 37) % 60 - 30, 50, 10, col) for i in range(n))
+
+
+def fiorellini(col, n=14):
+    return "".join(fiore5(140 + (i * 47) % 120, 170 + (i * 31) % 120, 9, col, "#E0A400", 0.8) for i in range(n))
+
+
+PREPARAZIONI = {
+    "infuso-dorato": ("Infuso", "acqua calda a fuoco spento", tazza("#E2B04A", fiori="#F0D46A")),
+    "infuso-verde": ("Infuso", "acqua calda a fuoco spento", tazza("#A9B76A", fiori="#6E8F5E")),
+    "infuso-viola": ("Infuso di malva", "azzurro-violaceo", tazza("#7C79B8", fiori="#B57EC2")),
+    "decotto": ("Decotto", "bollitura di radici e cortecce", '''<ellipse cx="200" cy="305" rx="130" ry="16" fill="#E6DED0"/>
+  <path d="M95,170 h210 v115 q0,18 -18,18 h-174 q-18,0 -18,-18Z" fill="#8C8A84" stroke="#5E5C58" stroke-width="2"/>
+  <rect x="60" y="180" width="38" height="10" rx="5" fill="#5E5C58"/><rect x="302" y="180" width="38" height="10" rx="5" fill="#5E5C58"/>
+  <ellipse cx="200" cy="172" rx="104" ry="14" fill="#9C6A2E"/>''' + "".join(
+        f'<rect x="{140+i*22}" y="{166+(i%2)*4}" width="16" height="4" rx="2" fill="#5C3D1E" transform="rotate({i*17} {148+i*22} 168)"/>' for i in range(6)) + "".join(
+        f'<circle cx="{150+i*25}" cy="{160-(i%3)*8}" r="{3+(i%2)*2}" fill="none" stroke="#C9A97A"/>' for i in range(5)) + "".join(
+        f'<path d="M{150+i*35},140 q-12,-20 0,-40 q12,-20 0,-40" stroke="#B9B2A5" stroke-width="2.5" fill="none" opacity=".6"/>' for i in range(3))),
+    "macerato": ("Macerato a freddo", "acqua fredda, una notte", barattolo("#E9E3C9", fiorellini("#FFFFFF", 10), "")),
+    "oleolito-rosso": ("Oleolito di iperico", "olio rosso rubino", barattolo("#A3201B", fiorellini("#F2C230", 8), "")),
+    "oleolito-giallo": ("Oleolito", "olio dorato", barattolo("#D9B53B", fiorellini("#FFFFFF", 9), "")),
+    "oleolito-verde": ("Oleolito", "olio verde-oro", barattolo("#9DA542", rametti("#3E5E48", 8), "")),
+    "tintura": ("Tintura / Liquore", "alcol o grappa", bottiglia("#8E2A23", "Liquore")),
+    "enolito": ("Enolito", "vino aromatizzato", bottiglia("#E4CF7A", "Vino")),
+    "miele": ("Miele aromatizzato", "miele o sciroppo di fiori", barattolo("#E8A51F", "", "Miele")),
+    "impacco": ("Impacco / Cataplasma", "foglie tiepide in garza", '''<ellipse cx="200" cy="290" rx="140" ry="22" fill="#E6DED0"/>
+  <path d="M90,200 q110,-40 220,0 q10,50 -10,80 q-100,20 -200,0 q-20,-30 -10,-80Z" fill="#F4EFE6" stroke="#CFC6B8" stroke-width="2"/>''' + "".join(
+        f'<line x1="{100+i*14}" y1="190" x2="{100+i*14}" y2="285" stroke="#E2DACC" stroke-width="1"/>' for i in range(15)) +
+        "".join(foglia(130 + i * 28, 260 - (i % 2) * 20, -60 + i * 22, 55, 18, "#6E8F5E") for i in range(6))
+        + '<path d="M100,215 q100,-30 200,0" stroke="#CFC6B8" fill="none" stroke-dasharray="4 3"/>'),
+}
+
+
+def main():
+    os.makedirs(os.path.join(BASE, "piante"), exist_ok=True)
+    os.makedirs(os.path.join(BASE, "preparazioni"), exist_ok=True)
+    for pid, (nome, lat, fn) in PIANTE.items():
+        with open(os.path.join(BASE, "piante", f"{pid}.svg"), "w") as f:
+            f.write(cornice(fn(), nome, lat))
+    for pid, (nome, sotto, corpo) in PREPARAZIONI.items():
+        with open(os.path.join(BASE, "preparazioni", f"{pid}.svg"), "w") as f:
+            f.write(cornice(corpo, nome, sotto))
+    # placeholder generico per nuove piante senza immagine
+    with open(os.path.join(BASE, "piante", "segnaposto.svg"), "w") as f:
+        f.write(cornice(stelo(200, 330, 200, 110) + foglia(200, 280, -50, 70, 22) + foglia(200, 240, 50, 70, 22)
+                        + foglia(200, 190, -40, 60, 18) + foglia(200, 140, 0, 50, 15), "Immagine in arrivo", "aggiungi una foto in img/piante/"))
+    print("SVG generati.")
+
+
+if __name__ == "__main__":
+    main()

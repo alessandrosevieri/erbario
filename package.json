@@ -1,0 +1,10 @@
+{
+  "name": "erbario-popolare-italiano",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PWA offline-first: archivio etnobotanico delle erbe officinali nella tradizione popolare italiana",
+  "scripts": {
+    "start": "npx --yes serve -l 5173 .",
+    "valida": "node -e \"JSON.parse(require('fs').readFileSync('data/plants.json','utf8'));console.log('plants.json valido')\""
+  }
+}

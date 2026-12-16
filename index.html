@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Erbario Popolare Italiano</title>
+  <meta name="description" content="Archivio culturale ed etnobotanico delle erbe officinali nella tradizione popolare italiana. Funziona anche offline." />
+  <meta name="theme-color" content="#2D4A3E" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="img/icone/icona.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="img/icone/apple-touch-icon.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
+
+  <header class="testata">
+    <a class="marchio" href="#/" aria-label="Erbario, torna al catalogo">
+      <img src="img/icone/icona.svg" alt="" width="34" height="34" />
+      <span>
+        <strong>Erbario Popolare</strong>
+        <small>tradizioni officinali d'Italia</small>
+      </span>
+    </a>
+    <span id="stato-rete" class="stato-rete" hidden>Offline</span>
+  </header>
+
+  <main id="contenuto" tabindex="-1"></main>
+
+  <!-- Barra timer: compare quando c'è un timer attivo -->
+  <div id="barra-timer" class="barra-timer" hidden aria-live="polite"></div>
+
+  <nav class="navigazione" aria-label="Sezioni principali">
+    <a href="#/" data-nav="catalogo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h10"/></svg>Catalogo</a>
+    <a href="#/metodi" data-nav="metodi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 11H7zM9 8V5h6v3"/></svg>Metodi</a>
+    <a href="#/erbario" data-nav="erbario"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Il mio erbario</a>
+    <a href="#/info" data-nav="info"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Info</a>
+  </nav>
+
+  <footer class="piede">
+    <p>Contenuti a scopo esclusivamente storico, culturale ed etnobotanico. Non sostituiscono il parere di medico o farmacista.
+      <button type="button" class="link" data-azione="apri-disclaimer">Leggi l'avvertenza completa</button></p>
+  </footer>
+
+  <!-- Modale disclaimer (primo avvio) -->
+  <dialog id="disclaimer" class="modale" aria-labelledby="disclaimer-titolo">
+    <form method="dialog">
+      <h2 id="disclaimer-titolo">Prima di iniziare</h2>
+      <p><strong>Questo è un archivio culturale, non un manuale medico.</strong></p>
+      <p>Le schede raccolgono usi storici, tradizionali e popolari delle piante officinali in Italia, con finalità esclusivamente
+        <strong>storiche, culturali ed etnobotaniche</strong>. Non hanno valore diagnostico, terapeutico o prescrittivo e
+        <strong>non sostituiscono il parere del medico o del farmacista</strong>, soprattutto in gravidanza, allattamento,
+        per bambini, anziani o per chi assume farmaci: molte piante interagiscono con le terapie.</p>
+      <p><strong>Raccolta spontanea:</strong> il riconoscimento botanico richiede esperienza. Molte piante officinali hanno sosia
+        tossici. Non raccogliere né consumare mai una pianta se non si è certi al 100% della sua identità; evitare zone
+        inquinate, bordi stradali e aree trattate; rispettare le specie protette e le norme regionali sulla raccolta.</p>
+      <label class="spunta"><input type="checkbox" id="disclaimer-ok" required /> Ho letto e compreso</label>
+      <button class="bottone primario" value="ok" id="disclaimer-conferma" disabled>Entra nell'erbario</button>
+    </form>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "name": "Erbario Popolare Italiano",
+  "short_name": "Erbario",
+  "description": "Archivio culturale ed etnobotanico delle erbe officinali nella tradizione popolare italiana.",
+  "lang": "it",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF8F5",
+  "theme_color": "#2D4A3E",
+  "icons": [
+    { "src": "img/icone/icona-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icone/icona-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/icone/icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "img/icone/icona.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

@@ -1,0 +1,852 @@
+{
+  "versione": "1.0.0",
+  "aggiornato": "2026-12-16",
+  "nota": "Archivio culturale ed etnobotanico. I contenuti documentano usi storici e popolari e non costituiscono indicazioni mediche.",
+  "piante": [
+    {
+      "id": "malva",
+      "nome_comune": "Malva selvatica",
+      "nomi_dialettali": [
+        { "nome": "Marva", "area": "Sicilia, Calabria" },
+        { "nome": "Malba", "area": "Italia settentrionale (varie parlate)" }
+      ],
+      "nome_scientifico": "Malva sylvestris L.",
+      "famiglia": "Malvaceae",
+      "immagine": "img/piante/malva.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": ["Fiori", "Foglie"],
+      "regioni": ["Tutta Italia", "Sicilia", "Calabria", "Campania", "Toscana"],
+      "usi_tradizionali": ["emolliente", "tosse", "gola irritata", "pelle arrossata", "lavaggi", "intestino"],
+      "habitat": {
+        "dove": "Comunissima in tutta Italia dal livello del mare alla media montagna: bordi delle strade, incolti, ruderi, margini dei campi e vicino alle case (pianta nitrofila).",
+        "periodo_raccolta": "Foglie da aprile a settembre; fiori da maggio a luglio, raccolti appena aperti nelle ore asciutte della mattina.",
+        "riconoscimento": [
+          "Pianta erbacea alta 30–100 cm, fusti pelosetti spesso ascendenti.",
+          "Foglie lungamente picciolate, palmato-lobate (5–7 lobi) con margine dentellato.",
+          "Fiori rosa-violacei di 2–4 cm, 5 petali smarginati con evidenti venature più scure.",
+          "Frutti a forma di piccola 'forma di formaggio' (schizocarpo discoidale), detti dai bambini 'panini' o 'formaggini'."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "La malva è forse la pianta officinale più popolare d'Italia. Il proverbio «La malva, da ogni mal ti salva» riassume la fiducia contadina in questa erba, che già gli autori latini chiamavano 'omnimorbia', rimedio per ogni male. Era la tisana 'di casa' per eccellenza, preparata per bambini e anziani, e i fiori essiccati venivano conservati in sacchetti di carta in dispensa.",
+        "tradizioni_regionali": [
+          { "regione": "Sud Italia", "testo": "Le foglie tenere venivano lessate e consumate come verdura di campo nelle minestre povere, insieme a borragine e cicorie selvatiche." },
+          { "regione": "Toscana e Centro", "testo": "Il decotto di foglie era usato tiepido per lavaggi e impacchi su pelle arrossata, punture d'insetto e piccole infiammazioni del cavo orale (sciacqui)." },
+          { "regione": "Tutta Italia", "testo": "Era comune nella tradizione domestica preparare l'infuso di fiori per la tosse secca e il mal di gola durante l'inverno." }
+        ],
+        "curiosita": [
+          "I fiori infusi danno un'acqua azzurro-violacea che vira al rosa con qualche goccia di limone: un 'gioco' che i nonni mostravano ai bambini.",
+          "I frutti immaturi venivano mangiati crudi dai ragazzi durante i lavori nei campi."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "malva-infuso-fiori",
+          "tipo": "Infuso",
+          "titolo": "Infuso di fiori di malva",
+          "immagine": "img/preparazioni/infuso-viola.svg",
+          "parte": "Fiori",
+          "stato": "Essiccati (o freschi)",
+          "dose_popolare": "1 cucchiaio raso di fiori secchi (o una manciatina di fiori freschi) per tazza",
+          "dose_standard": "1,5–2 g di fiori secchi in 200 ml d'acqua",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita (circa 95 °C), a fuoco spento",
+          "procedimento": [
+            { "testo": "Portare l'acqua a bollore e spegnere il fuoco." },
+            { "testo": "Versare i fiori nell'acqua, coprire con un piattino per trattenere il vapore.", "timer_min": 10, "timer_label": "Infusione" },
+            { "testo": "Filtrare con un colino fine, spremendo leggermente i fiori. Si beveva tiepido, dolcificato con un cucchiaino di miele." }
+          ],
+          "conservazione": "Da consumare in giornata. I fiori secchi si conservano in barattolo di vetro scuro o sacchetto di carta, al riparo da luce e umidità, per non più di un anno.",
+          "note_sicurezza": "I fiori freschi danno un infuso più delicato: la dose va circa raddoppiata rispetto al secco. Scartare fiori con macchie di ruggine (fungo Puccinia malvacearum), frequenti sulle foglie."
+        },
+        {
+          "id": "malva-decotto-foglie",
+          "tipo": "Decotto",
+          "titolo": "Decotto di foglie per sciacqui e lavaggi",
+          "immagine": "img/preparazioni/decotto.svg",
+          "parte": "Foglie",
+          "stato": "Fresche o essiccate",
+          "dose_popolare": "1 manciata di foglie fresche (5–6 foglie grandi) per mezzo litro d'acqua",
+          "dose_standard": "20–30 g foglie fresche oppure 5 g secche in 500 ml d'acqua",
+          "solvente": "Acqua",
+          "temperatura": "Bollore leggero",
+          "procedimento": [
+            { "testo": "Lavare accuratamente le foglie e spezzettarle grossolanamente." },
+            { "testo": "Metterle in acqua fredda e portare a bollore." },
+            { "testo": "Lasciar sobbollire a fuoco basso con coperchio.", "timer_min": 10, "timer_label": "Bollitura" },
+            { "testo": "Spegnere e lasciar riposare coperto.", "timer_min": 10, "timer_label": "Riposo" },
+            { "testo": "Filtrare. Si usava tiepido per sciacqui della bocca o per lavaggi esterni con una garza pulita." }
+          ],
+          "conservazione": "In frigorifero, in bottiglia di vetro chiusa, al massimo 24 ore.",
+          "note_sicurezza": "Il decotto ricco di mucillagini si altera rapidamente: se diventa filante in modo anomalo o cambia odore va gettato. Raccogliere lontano da strade trafficate e aree trattate con diserbanti."
+        },
+        {
+          "id": "malva-impacco",
+          "tipo": "Impacco/Cataplasma",
+          "titolo": "Impacco tiepido di foglie lessate",
+          "immagine": "img/preparazioni/impacco.svg",
+          "parte": "Foglie",
+          "stato": "Fresche",
+          "dose_popolare": "2–3 manciate di foglie, quanto basta a coprire la zona",
+          "dose_standard": "circa 50–80 g di foglie fresche",
+          "solvente": "Acqua (vapore/lessatura)",
+          "temperatura": "Tiepido (verificare sempre sul polso, mai caldo)",
+          "procedimento": [
+            { "testo": "Lessare le foglie in poca acqua finché diventano morbide.", "timer_min": 5, "timer_label": "Lessatura" },
+            { "testo": "Scolarle, strizzarle leggermente e lasciarle intiepidire." },
+            { "testo": "Avvolgerle in una garza o telo di cotone pulito e appoggiarle sulla pelle.", "timer_min": 15, "timer_label": "Posa impacco" }
+          ],
+          "conservazione": "Preparazione estemporanea, da non conservare.",
+          "note_sicurezza": "Mai applicare su ferite aperte o pelle infetta. Controllare la temperatura per evitare scottature, soprattutto su bambini e anziani."
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Considerata nella tradizione una pianta molto sicura.",
+        "controindicazioni": [
+          "Le mucillagini possono rallentare l'assorbimento di farmaci assunti contemporaneamente: nella prassi si distanziano di almeno un paio d'ore.",
+          "Le malve, come molte piante nitrofile, possono accumulare nitrati se crescono in terreni molto concimati."
+        ],
+        "confusioni": [
+          "Altre malve (Malva neglecta, Lavatera spp.) hanno usi analoghi e non sono pericolose.",
+          "Le giovani rosette possono essere confuse con quelle di geranio selvatico (Geranium spp.): controllare foglie e fiori."
+        ]
+      }
+    },
+    {
+      "id": "iperico",
+      "nome_comune": "Iperico",
+      "nomi_dialettali": [
+        { "nome": "Erba di San Giovanni", "area": "Tutta Italia" },
+        { "nome": "Scacciadiavoli", "area": "nome popolare diffuso (dal latino 'fuga daemonum')" },
+        { "nome": "Perforata", "area": "nome popolare negli erbari (dalle foglie punteggiate)" }
+      ],
+      "nome_scientifico": "Hypericum perforatum L.",
+      "famiglia": "Hypericaceae",
+      "immagine": "img/piante/iperico.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": ["Sommità", "Fiori"],
+      "regioni": ["Tutta Italia", "Puglia", "Abruzzo", "Lombardia", "Piemonte", "Sardegna"],
+      "usi_tradizionali": ["olio rosso", "scottature", "pelle", "notte di San Giovanni", "malinconia", "contusioni"],
+      "habitat": {
+        "dove": "Prati aridi, radure, margini di boschi, scarpate soleggiate e incolti, dalla pianura a circa 1.600 m.",
+        "periodo_raccolta": "Sommità fiorite tra metà giugno e luglio; tradizionalmente il 24 giugno, giorno di San Giovanni, all'apertura dei fiori.",
+        "riconoscimento": [
+          "Pianta perenne alta 30–80 cm con fusto eretto percorso da due linee rilevate (carattere distintivo).",
+          "Foglie opposte, ovali-allungate: guardate controluce mostrano tanti puntini traslucidi, come se fossero 'perforate'.",
+          "Fiori gialli a 5 petali con numerosi stami a ciuffo; sui margini dei petali compaiono puntini neri.",
+          "Schiacciando un bocciolo tra le dita esce un succo rosso-violaceo (ipericina)."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "L'iperico è legato al solstizio d'estate e alla notte di San Giovanni (23–24 giugno), considerata magica in tutta Italia. Si credeva che le erbe raccolte quella notte avessero virtù particolari e che l'iperico tenesse lontani spiriti e malocchio: da qui il nome 'scacciadiavoli'. Il suo oleolito, l'olio rosso, era presente in quasi ogni casa contadina per scottature e piccoli traumi.",
+        "tradizioni_regionali": [
+          { "regione": "Centro-Sud", "testo": "L'«acqua di San Giovanni»: la sera del 23 giugno si lasciavano fiori e foglie di iperico, lavanda, rosmarino, malva e altre erbe in una bacinella d'acqua all'aperto, a prendere la rugiada; al mattino ci si lavava il viso come augurio di salute." },
+          { "regione": "Sardegna", "testo": "Il ciclo di San Giovanni comprendeva fuochi, mazzetti di erbe e il legame del 'comparatico', e l'iperico era tra le erbe raccolte nei giorni del solstizio." },
+          { "regione": "Arco alpino", "testo": "Mazzetti di iperico venivano appesi alle porte di case e stalle come protezione." }
+        ],
+        "curiosita": [
+          "Il rosso del succo veniva associato al sangue di San Giovanni Battista decapitato.",
+          "L'olio diventa rosso rubino solo con l'esposizione al sole: era il segno che la preparazione era 'riuscita'."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "iperico-oleolito",
+          "tipo": "Oleolito",
+          "titolo": "Olio rosso di San Giovanni",
+          "immagine": "img/preparazioni/oleolito-rosso.svg",
+          "parte": "Sommità fiorite e boccioli",
+          "stato": "Freschi (leggermente appassiti)",
+          "dose_popolare": "Un vasetto riempito a metà di fiori, poi colmato d'olio",
+          "dose_standard": "circa 1 parte di sommità fresche ogni 3–4 parti di olio (es. 100 g in 350 ml)",
+          "solvente": "Olio extravergine d'oliva",
+          "temperatura": "Al sole, a temperatura ambiente",
+          "procedimento": [
+            { "testo": "Raccogliere le sommità con boccioli e fiori appena aperti in una giornata asciutta, dopo che la rugiada è evaporata." },
+            { "testo": "Lasciarle appassire all'ombra su un telo per alcune ore (tradizionalmente mezza giornata) per ridurre l'acqua." },
+            { "testo": "Metterle in un barattolo di vetro trasparente pulito e asciutto, ricoprire completamente con olio EVO, pressando perché nessuna parte resti emersa." },
+            { "testo": "Chiudere con una garza o un panno per i primi giorni (lascia uscire l'umidità), poi con il coperchio. Esporre al sole per 40 giorni, scuotendo ogni giorno." },
+            { "testo": "Quando l'olio è rosso intenso, filtrare con un telo di lino spremendo bene. Lasciar decantare qualche giorno e travasare eliminando l'eventuale acqua depositata sul fondo." }
+          ],
+          "tempo_totale": "40 giorni (tradizionalmente fino all'Assunta, 15 agosto)",
+          "conservazione": "In bottiglie di vetro scuro, al fresco e al buio, entro 12 mesi.",
+          "note_sicurezza": "Le piante fresche contengono acqua: se non si appassiscono e non si tengono sommerse si formano muffe e l'olio irrancidisce. Gettare l'olio con odore acido o patine sulla superficie. L'uso tradizionale era esclusivamente esterno."
+        },
+        {
+          "id": "iperico-infuso",
+          "tipo": "Infuso",
+          "titolo": "Infuso di sommità fiorite",
+          "immagine": "img/preparazioni/infuso-dorato.svg",
+          "parte": "Sommità fiorite",
+          "stato": "Essiccate",
+          "dose_popolare": "1 cucchiaino colmo per tazza",
+          "dose_standard": "circa 2 g in 200 ml d'acqua",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            { "testo": "Versare l'acqua bollente sulle sommità secche." },
+            { "testo": "Coprire e lasciare in infusione.", "timer_min": 10, "timer_label": "Infusione" },
+            { "testo": "Filtrare." }
+          ],
+          "conservazione": "Da consumare subito.",
+          "note_sicurezza": "Uso documentato per finalità storica: l'iperico per via interna interagisce con numerosi farmaci (vedi Avvertenze). Questa è la preparazione dell'archivio con maggiori cautele."
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Fotosensibilizzante: dopo l'applicazione dell'oleolito evitare l'esposizione al sole della zona trattata. Il bestiame che ne mangia grandi quantità può sviluppare fotodermatiti.",
+        "controindicazioni": [
+          "Per via interna l'iperico riduce l'efficacia o modifica l'effetto di molti farmaci (tra cui contraccettivi orali, anticoagulanti, antidepressivi, immunosoppressori, alcuni antiretrovirali e farmaci per il cuore): non va mai assunto senza il parere del medico o del farmacista.",
+          "Sconsigliato in gravidanza, allattamento e nei bambini."
+        ],
+        "confusioni": [
+          "Altri iperici (es. Hypericum perfoliatum, H. tetrapterum) sono simili: controllare le due linee sul fusto e le foglie 'perforate'.",
+          "Non confondere con il senecione (Senecio spp.), giallo e tossico per il fegato: ha fiori a capolino tipici delle margherite, non 5 petali con ciuffi di stami."
+        ]
+      }
+    },
+    {
+      "id": "rosmarino",
+      "nome_comune": "Rosmarino",
+      "nomi_dialettali": [
+        { "nome": "Ramerino", "area": "Toscana" },
+        { "nome": "Rosmarin", "area": "Lombardia, Veneto, Friuli" },
+        { "nome": "Rosamarina", "area": "Italia meridionale (varie parlate)" }
+      ],
+      "nome_scientifico": "Salvia rosmarinus Spenn. (sin. Rosmarinus officinalis L.)",
+      "nome_scientifico_ricerca": "Rosmarinus officinalis",
+      "famiglia": "Lamiaceae",
+      "immagine": "img/piante/rosmarino.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": ["Foglie", "Sommità"],
+      "regioni": ["Liguria", "Toscana", "Sardegna", "Sicilia", "Lazio", "Tutta Italia"],
+      "usi_tradizionali": ["capelli", "frizioni", "digestione", "stanchezza", "memoria", "dolori muscolari", "cucina"],
+      "habitat": {
+        "dove": "Spontaneo nella macchia mediterranea e sulle coste rocciose (Liguria, Toscana, isole, Sud); coltivato ovunque negli orti.",
+        "periodo_raccolta": "Tutto l'anno; le sommità sono più aromatiche poco prima e durante la fioritura (primavera e autunno).",
+        "riconoscimento": [
+          "Arbusto sempreverde alto fino a 1,5–2 m, molto aromatico.",
+          "Foglie lineari, coriacee, verde scuro sopra e biancastre sotto, con margine arrotolato.",
+          "Fiori azzurro-lilla bilabiati, all'ascella delle foglie."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Pianta del ricordo e della fedeltà, il rosmarino compariva nei matrimoni e nei funerali e veniva piantato vicino all'uscio di casa. Nelle campagne si diceva che dove il rosmarino cresce rigoglioso 'comanda la donna'. Il suo alcolato, l'«Acqua della Regina d'Ungheria», è citato in molti ricettari di speziali italiani come rimedio per frizioni ristoratrici.",
+        "tradizioni_regionali": [
+          { "regione": "Toscana", "testo": "Il 'ramerino' è legato alla cucina (schiacciata e pan di ramerino, quest'ultimo tipico del Giovedì Santo a Firenze) e veniva bruciato nelle stanze per purificare l'aria." },
+          { "regione": "Liguria e Sardegna", "testo": "Le infusioni di rosmarino erano usate per risciacquare i capelli, ritenute utili a rinforzarli e renderli lucidi." },
+          { "regione": "Tutta Italia", "testo": "Il vino aromatizzato al rosmarino veniva preparato come cordiale ricostituente nei mesi freddi." }
+        ],
+        "curiosita": [
+          "Il nome deriva dal latino 'ros maris', rugiada del mare.",
+          "Nella tradizione popolare un rametto sotto il cuscino teneva lontani gli incubi."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "rosmarino-infuso",
+          "tipo": "Infuso",
+          "titolo": "Infuso digestivo dopo i pasti",
+          "immagine": "img/preparazioni/infuso-dorato.svg",
+          "parte": "Foglie / sommità",
+          "stato": "Fresche o essiccate",
+          "dose_popolare": "1 rametto di 5–6 cm (o 1 cucchiaino di aghi secchi) per tazza",
+          "dose_standard": "1–2 g di foglie secche in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            { "testo": "Versare l'acqua bollente sul rametto." },
+            { "testo": "Coprire e lasciare in infusione.", "timer_min": 8, "timer_label": "Infusione" },
+            { "testo": "Filtrare e bere tiepido dopo il pasto." }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "Infusioni troppo lunghe o concentrate diventano amare e più ricche di oli essenziali."
+        },
+        {
+          "id": "rosmarino-oleolito",
+          "tipo": "Oleolito",
+          "titolo": "Olio di rosmarino per frizioni",
+          "immagine": "img/preparazioni/oleolito-verde.svg",
+          "parte": "Sommità",
+          "stato": "Essiccate",
+          "dose_popolare": "Un barattolo riempito a metà di rametti secchi, colmato d'olio",
+          "dose_standard": "1 parte di pianta secca ogni 5 parti di olio (es. 50 g in 250 ml)",
+          "solvente": "Olio extravergine d'oliva",
+          "temperatura": "Al buio, a temperatura ambiente",
+          "procedimento": [
+            { "testo": "Sminuzzare i rametti ben secchi." },
+            { "testo": "Coprirli completamente con olio EVO in un barattolo di vetro." },
+            { "testo": "Lasciare macerare al buio per 21 giorni, agitando ogni giorno." },
+            { "testo": "Filtrare con un telo e travasare in bottiglia scura." }
+          ],
+          "tempo_totale": "21 giorni",
+          "conservazione": "Al fresco e al buio, entro 6–12 mesi.",
+          "note_sicurezza": "Usare pianta ben secca: con pianta fresca il rischio di muffe è alto. Solo per uso esterno."
+        },
+        {
+          "id": "rosmarino-enolito",
+          "tipo": "Miele/Enolito",
+          "titolo": "Vino al rosmarino",
+          "immagine": "img/preparazioni/enolito.svg",
+          "parte": "Sommità",
+          "stato": "Fresche",
+          "dose_popolare": "2–3 rametti per bottiglia",
+          "dose_standard": "circa 20–30 g in 750 ml di vino",
+          "solvente": "Vino bianco secco",
+          "temperatura": "A temperatura ambiente, al buio",
+          "procedimento": [
+            { "testo": "Lavare e asciugare perfettamente i rametti." },
+            { "testo": "Immergerli nel vino in una bottiglia ben chiusa." },
+            { "testo": "Lasciar macerare 10 giorni, agitando ogni tanto." },
+            { "testo": "Filtrare. Tradizionalmente se ne beveva un bicchierino a fine pasto." }
+          ],
+          "tempo_totale": "10 giorni",
+          "conservazione": "In frigorifero o in cantina, entro 1 mese dall'apertura.",
+          "note_sicurezza": "Contiene alcol: non adatto a bambini, in gravidanza, a chi guida o assume farmaci incompatibili con l'alcol."
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Sicuro alle dosi alimentari. L'olio essenziale puro è invece potente e non va mai ingerito.",
+        "controindicazioni": [
+          "Dosi elevate sconsigliate in gravidanza.",
+          "Prudenza in caso di epilessia per il contenuto di canfora e 1,8-cineolo dell'olio essenziale."
+        ],
+        "confusioni": [
+          "Confusione rara; da giovane potrebbe ricordare l'erica o il ginepro, ma l'odore lo distingue subito."
+        ]
+      }
+    },
+    {
+      "id": "camomilla",
+      "nome_comune": "Camomilla comune",
+      "nomi_dialettali": [
+        { "nome": "Capomilla", "area": "Campania, Sicilia (varianti locali)" },
+        { "nome": "Camamilla", "area": "varie aree del Nord" }
+      ],
+      "nome_scientifico": "Matricaria chamomilla L.",
+      "famiglia": "Asteraceae",
+      "immagine": "img/piante/camomilla.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": ["Fiori"],
+      "regioni": ["Tutta Italia", "Puglia", "Emilia-Romagna", "Molise"],
+      "usi_tradizionali": ["calmante", "sonno", "digestione", "bambini", "occhi", "lavaggi", "pelle"],
+      "habitat": {
+        "dove": "Campi di cereali, incolti, bordi delle strade, terreni argillosi e sabbiosi in pianura e collina.",
+        "periodo_raccolta": "Da maggio ad agosto, quando i capolini sono aperti con i petali bianchi distesi orizzontalmente.",
+        "riconoscimento": [
+          "Pianta annuale alta 15–50 cm, molto ramificata, con profumo dolce caratteristico.",
+          "Foglie finemente divise in lacinie sottilissime.",
+          "Capolini con petali (ligule) bianchi e centro giallo conico.",
+          "Carattere decisivo: tagliando il capolino a metà, il ricettacolo è CAVO."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "La camomilla è la tisana della sera e della buonanotte. Le donne la raccoglievano nei campi di grano a inizio estate e la facevano seccare all'ombra in soffitta. Era il primo rimedio domestico per il nervosismo, il mal di pancia dei bambini e la digestione difficile; nel linguaggio comune 'prendersi una camomilla' significa ancora oggi calmarsi.",
+        "tradizioni_regionali": [
+          { "regione": "Puglia e Molise", "testo": "Nelle aree cerealicole la raccolta della camomilla tra le spighe era un'attività stagionale, spesso affidata a donne e bambini, anche per la vendita agli speziali." },
+          { "regione": "Tutta Italia", "testo": "L'acqua di camomilla tiepida era usata per lavaggi del viso e per sciacquare i capelli biondi, ritenuta capace di schiarirli." }
+        ],
+        "curiosita": [
+          "Il nome deriva dal greco 'chamaimelon', 'mela di terra', per il profumo che ricorda la mela.",
+          "Si diceva che la camomilla fosse il 'medico delle piante': coltivata vicino ad altre erbe le rendeva più sane."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "camomilla-infuso",
+          "tipo": "Infuso",
+          "titolo": "Camomilla della sera",
+          "immagine": "img/preparazioni/infuso-dorato.svg",
+          "parte": "Capolini",
+          "stato": "Essiccati",
+          "dose_popolare": "1 cucchiaio di capolini per tazza",
+          "dose_standard": "2–3 g in 150–200 ml d'acqua",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            { "testo": "Versare l'acqua bollente sui capolini in una tazza." },
+            { "testo": "Coprire subito con un piattino (il coperchio trattiene gli aromi volatili).", "timer_min": 7, "timer_label": "Infusione" },
+            { "testo": "Filtrare e bere tiepida." }
+          ],
+          "conservazione": "Da consumare appena preparata. I capolini secchi si conservano in vetro scuro per circa 1 anno.",
+          "note_sicurezza": "Un'infusione troppo lunga (oltre 15 minuti) rende la bevanda amara. I capolini interi conservano meglio gli aromi rispetto alle bustine di polvere."
+        },
+        {
+          "id": "camomilla-impacco",
+          "tipo": "Impacco/Cataplasma",
+          "titolo": "Impacco tiepido per viso e palpebre stanche",
+          "immagine": "img/preparazioni/impacco.svg",
+          "parte": "Capolini",
+          "stato": "Essiccati",
+          "dose_popolare": "2 cucchiai di capolini in una tazza grande",
+          "dose_standard": "5 g in 250 ml d'acqua",
+          "solvente": "Acqua",
+          "temperatura": "Tiepido",
+          "procedimento": [
+            { "testo": "Preparare un infuso concentrato e lasciarlo coperto.", "timer_min": 10, "timer_label": "Infusione" },
+            { "testo": "Filtrare con un filtro di carta o un telo fitto (per eliminare ogni residuo) e lasciar intiepidire." },
+            { "testo": "Imbevere dischetti di cotone puliti, uno per occhio, e appoggiarli sulle palpebre chiuse.", "timer_min": 10, "timer_label": "Posa" }
+          ],
+          "conservazione": "Preparare ogni volta al momento; non conservare.",
+          "note_sicurezza": "La camomilla può causare allergie e congiuntiviti, specie in chi è allergico alle Asteraceae. Non usare in presenza di infezioni oculari: in caso di occhi arrossati o secrezioni rivolgersi al medico."
+        },
+        {
+          "id": "camomilla-oleolito",
+          "tipo": "Oleolito",
+          "titolo": "Oleolito di camomilla",
+          "immagine": "img/preparazioni/oleolito-giallo.svg",
+          "parte": "Capolini",
+          "stato": "Essiccati",
+          "dose_popolare": "Un barattolo riempito per un terzo di capolini, colmato d'olio",
+          "dose_standard": "1 parte di fiori secchi ogni 6–8 parti di olio (es. 30 g in 200 ml)",
+          "solvente": "Olio extravergine d'oliva (oppure olio di girasole)",
+          "temperatura": "Al buio, a temperatura ambiente",
+          "procedimento": [
+            { "testo": "Coprire completamente i capolini secchi con l'olio." },
+            { "testo": "Lasciare macerare 3 settimane al buio, agitando ogni giorno." },
+            { "testo": "Filtrare spremendo bene e travasare in vetro scuro." }
+          ],
+          "tempo_totale": "21 giorni",
+          "conservazione": "Al fresco e al buio, entro 6–12 mesi.",
+          "note_sicurezza": "Usare fiori ben secchi. Solo uso esterno; provare prima su una piccola zona di pelle."
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Generalmente ben tollerata.",
+        "controindicazioni": [
+          "Possibili reazioni allergiche in persone sensibili alle Asteraceae (ambrosia, artemisia, arnica, crisantemo).",
+          "Può potenziare l'effetto di farmaci anticoagulanti e sedativi: chiedere al medico in caso di terapie in corso."
+        ],
+        "confusioni": [
+          "Camomilla bastarda (Anthemis arvensis) e falsa camomilla (Tripleurospermum inodorum): ricettacolo PIENO e profumo scarso o sgradevole.",
+          "Anthemis cotula (camomilla fetida): odore sgradevole, irritante.",
+          "Prova semplice: tagliare il capolino. Solo Matricaria chamomilla ha il ricettacolo cavo e il profumo dolce."
+        ]
+      }
+    },
+    {
+      "id": "tarassaco",
+      "nome_comune": "Tarassaco",
+      "nomi_dialettali": [
+        { "nome": "Dente di leone", "area": "Tutta Italia" },
+        { "nome": "Piscialetto", "area": "nome popolare diffuso (allusione all'effetto diuretico)" },
+        { "nome": "Soffione", "area": "Tutta Italia (per l'infruttescenza)" },
+        { "nome": "Pissacan", "area": "Veneto, Friuli" }
+      ],
+      "nome_scientifico": "Taraxacum officinale (L.) Weber ex F.H.Wigg.",
+      "nome_scientifico_ricerca": "Taraxacum officinale",
+      "famiglia": "Asteraceae",
+      "immagine": "img/piante/tarassaco.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": ["Radici", "Foglie", "Fiori"],
+      "regioni": ["Trentino-Alto Adige", "Veneto", "Friuli-Venezia Giulia", "Lombardia", "Tutta Italia"],
+      "usi_tradizionali": ["depurativo primaverile", "fegato", "diuretico", "insalata", "amaro", "cura di primavera"],
+      "habitat": {
+        "dove": "Ovunque: prati, pascoli, giardini, bordi delle strade, dalla pianura all'alta montagna.",
+        "periodo_raccolta": "Foglie giovani a fine inverno-inizio primavera (prima della fioritura); fiori ad aprile-maggio; radici in autunno o a inizio primavera.",
+        "riconoscimento": [
+          "Rosetta basale di foglie con lobi a denti rivolti verso il basso (da cui 'dente di leone').",
+          "Fusto (scapo) cavo, senza foglie, con un solo capolino giallo in cima.",
+          "Tutta la pianta contiene un lattice bianco amaro.",
+          "Dopo la fioritura forma il 'soffione', sfera di semi piumosi."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Il tarassaco era il protagonista della 'cura di primavera': dopo l'inverno a base di cibi conservati e grassi, le famiglie contadine raccoglievano le prime erbe amare per 'pulire il sangue'. Le foglie si mangiavano in insalata con uova sode e lardo o pancetta, mentre la radice tostata era un surrogato del caffè nei periodi di guerra.",
+        "tradizioni_regionali": [
+          { "regione": "Trentino-Alto Adige e Veneto", "testo": "Il 'miele di tarassaco' (in realtà uno sciroppo di fiori e zucchero) è una preparazione domestica tipica delle valli alpine, spalmata sul pane o sciolta nelle tisane." },
+          { "regione": "Lombardia e Piemonte", "testo": "L'insalata di 'radicchiella' o 'cicoria matta' con uova sode era un piatto di Pasqua e di inizio primavera." },
+          { "regione": "Tutta Italia", "testo": "Soffiare il soffione esprimendo un desiderio, o contare i soffi per sapere quanti anni mancano al matrimonio, è un gioco infantile diffusissimo." }
+        ],
+        "curiosita": [
+          "Il nome popolare 'piscialetto' (come il francese 'pissenlit') testimonia la fama diuretica della pianta.",
+          "Le radici tostate e macinate davano il 'caffè di tarassaco' delle economie di guerra."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "tarassaco-decotto-radice",
+          "tipo": "Decotto",
+          "titolo": "Decotto di radice (cura di primavera)",
+          "immagine": "img/preparazioni/decotto.svg",
+          "parte": "Radici",
+          "stato": "Essiccate e sminuzzate",
+          "dose_popolare": "1 cucchiaio di radice sminuzzata per tazza grande",
+          "dose_standard": "3–4 g in 250 ml d'acqua",
+          "solvente": "Acqua",
+          "temperatura": "Bollore leggero",
+          "procedimento": [
+            { "testo": "Mettere la radice in acqua fredda e lasciarla in ammollo.", "timer_min": 15, "timer_label": "Ammollo" },
+            { "testo": "Portare a bollore e far sobbollire a fuoco basso con coperchio.", "timer_min": 10, "timer_label": "Bollitura" },
+            { "testo": "Spegnere e lasciar riposare.", "timer_min": 10, "timer_label": "Riposo" },
+            { "testo": "Filtrare. Tradizionalmente si beveva al mattino per alcune settimane di primavera." }
+          ],
+          "conservazione": "In frigorifero, entro 24 ore.",
+          "note_sicurezza": "Le radici sono dure: per estrarle serve la bollitura (decotto), non basta l'infusione. Raccogliere solo in prati non trattati e lontani dalle strade, mai in aree frequentate da cani."
+        },
+        {
+          "id": "tarassaco-miele",
+          "tipo": "Miele/Enolito",
+          "titolo": "'Miele' di fiori di tarassaco",
+          "immagine": "img/preparazioni/miele.svg",
+          "parte": "Fiori",
+          "stato": "Freschi",
+          "dose_popolare": "Circa 200 fiori, 1 litro d'acqua, 1 kg di zucchero, 1 limone",
+          "dose_standard": "circa 100 g di capolini, 1 l d'acqua, 1 kg di zucchero, 1 limone",
+          "solvente": "Acqua e zucchero",
+          "temperatura": "Bollore, poi lunga cottura a fuoco basso",
+          "procedimento": [
+            { "testo": "Raccogliere i fiori aperti in pieno sole, scuoterli per far uscire gli insetti; non lavarli. Eliminare il più possibile la parte verde (amara)." },
+            { "testo": "Metterli in pentola con l'acqua e il limone a fette, portare a bollore e far sobbollire.", "timer_min": 15, "timer_label": "Bollitura fiori" },
+            { "testo": "Lasciare riposare coperto per una notte, poi filtrare spremendo bene." },
+            { "testo": "Aggiungere lo zucchero al liquido e cuocere a fuoco basso, mescolando, fino a consistenza di miele (prova del piattino).", "timer_min": 60, "timer_label": "Cottura" },
+            { "testo": "Versare bollente in vasetti sterilizzati, chiudere e capovolgere fino a raffreddamento." }
+          ],
+          "tempo_totale": "2 giorni (con riposo notturno)",
+          "conservazione": "Vasetti chiusi in dispensa al buio per circa 1 anno; dopo l'apertura in frigorifero.",
+          "note_sicurezza": "Preparazione ricchissima di zucchero. Usare vasetti sterilizzati e chiusure integre. Non adatto a chi ha restrizioni sugli zuccheri."
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Il lattice può irritare pelli sensibili.",
+        "controindicazioni": [
+          "Sconsigliato in caso di calcoli o ostruzioni delle vie biliari e di ulcera gastrica.",
+          "Allergie possibili nei soggetti sensibili alle Asteraceae.",
+          "L'effetto diuretico può interferire con farmaci diuretici, litio e alcuni farmaci per la pressione."
+        ],
+        "confusioni": [
+          "Molte Asteraceae a fiore giallo (Crepis, Hypochaeris, Leontodon) gli somigliano; in genere non sono pericolose ma hanno fusti ramificati o pelosi.",
+          "Le rosette giovani possono essere confuse con quelle di altre piante: nel dubbio non raccogliere."
+        ]
+      }
+    },
+    {
+      "id": "salvia",
+      "nome_comune": "Salvia",
+      "nomi_dialettali": [
+        { "nome": "Sarvia", "area": "Lazio, Centro Italia" },
+        { "nome": "Salvia de l'orto", "area": "Veneto" },
+        { "nome": "Erba sacra", "area": "nome storico (dalla tradizione salernitana)" }
+      ],
+      "nome_scientifico": "Salvia officinalis L.",
+      "famiglia": "Lamiaceae",
+      "immagine": "img/piante/salvia.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": ["Foglie", "Sommità"],
+      "regioni": ["Campania", "Dalmazia e coste adriatiche", "Tutta Italia"],
+      "usi_tradizionali": ["gola", "gengive", "denti", "sudorazione", "digestione", "gargarismi", "cucina"],
+      "habitat": {
+        "dove": "Spontanea su pendii rocciosi e calcarei del versante adriatico orientale e in poche stazioni italiane; coltivata in tutti gli orti e i giardini.",
+        "periodo_raccolta": "Foglie tutto l'anno, più aromatiche prima della fioritura (maggio-giugno).",
+        "riconoscimento": [
+          "Suffrutice sempreverde alto 30–70 cm, legnoso alla base.",
+          "Foglie ovali-allungate, grigio-verdi, rugose e vellutate, molto aromatiche.",
+          "Fiori viola-azzurri bilabiati in spighe."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "La Scuola Medica Salernitana, nel suo celebre Regimen Sanitatis, si chiedeva: «Cur moriatur homo cui salvia crescit in horto?», perché dovrebbe morire l'uomo che ha la salvia nell'orto? Il nome stesso deriva dal latino 'salvus', sano, salvo. In ogni casa contadina c'era un cespuglio di salvia accanto all'uscio, usata in cucina e come rimedio per bocca e gola.",
+        "tradizioni_regionali": [
+          { "regione": "Campania", "testo": "La tradizione salernitana ne ha diffuso il prestigio in tutta Europa durante il Medioevo." },
+          { "regione": "Tutta Italia", "testo": "Strofinare una foglia di salvia su denti e gengive era il modo popolare per pulire i denti e rinfrescare l'alito, prima della diffusione del dentifricio." },
+          { "regione": "Centro-Nord", "testo": "Il 'vino di salvia' era considerato un tonico per convalescenti e anziani." }
+        ],
+        "curiosita": [
+          "La salvia veniva usata tradizionalmente dalle donne per 'far andar via il latte' al momento dello svezzamento.",
+          "Le foglie fritte in pastella sono ancora oggi un classico antipasto in molte regioni."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "salvia-infuso",
+          "tipo": "Infuso",
+          "titolo": "Infuso di foglie per gargarismi",
+          "immagine": "img/preparazioni/infuso-verde.svg",
+          "parte": "Foglie",
+          "stato": "Fresche o essiccate",
+          "dose_popolare": "3–4 foglie fresche (o 1 cucchiaino di foglie secche) per tazza",
+          "dose_standard": "1,5–2 g di foglie secche in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            { "testo": "Versare l'acqua bollente sulle foglie spezzettate." },
+            { "testo": "Coprire e lasciare in infusione.", "timer_min": 10, "timer_label": "Infusione" },
+            { "testo": "Filtrare e lasciar intiepidire. Tradizionalmente usato per gargarismi e sciacqui più volte al giorno, senza ingerire." }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "Per gargarismi e sciacqui non deglutire. L'uso interno prolungato è sconsigliato (vedi Avvertenze)."
+        },
+        {
+          "id": "salvia-enolito",
+          "tipo": "Miele/Enolito",
+          "titolo": "Vino di salvia",
+          "immagine": "img/preparazioni/enolito.svg",
+          "parte": "Foglie",
+          "stato": "Fresche",
+          "dose_popolare": "Una manciata di foglie per bottiglia",
+          "dose_standard": "circa 30 g di foglie in 750 ml di vino",
+          "solvente": "Vino bianco secco",
+          "temperatura": "A temperatura ambiente, al buio",
+          "procedimento": [
+            { "testo": "Lavare e asciugare con cura le foglie." },
+            { "testo": "Immergerle nel vino in una bottiglia ben chiusa." },
+            { "testo": "Lasciar macerare 8–10 giorni, agitando ogni giorno." },
+            { "testo": "Filtrare. Si beveva un bicchierino prima dei pasti." }
+          ],
+          "tempo_totale": "8–10 giorni",
+          "conservazione": "In luogo fresco, entro 1 mese.",
+          "note_sicurezza": "Contiene alcol. Il tujone della salvia si concentra nelle preparazioni alcoliche: non eccedere e non prolungare l'uso."
+        },
+        {
+          "id": "salvia-miele",
+          "tipo": "Miele/Enolito",
+          "titolo": "Miele aromatizzato alla salvia",
+          "immagine": "img/preparazioni/miele.svg",
+          "parte": "Foglie",
+          "stato": "Essiccate",
+          "dose_popolare": "Un pugno di foglie secche in un vasetto di miele",
+          "dose_standard": "circa 10 g di foglie secche in 250 g di miele millefiori liquido",
+          "solvente": "Miele",
+          "temperatura": "Temperatura ambiente (eventualmente intiepidire il miele a bagnomaria, sotto 40 °C)",
+          "procedimento": [
+            { "testo": "Sbriciolare le foglie ben secche." },
+            { "testo": "Mescolarle al miele liquido in un vasetto e chiudere." },
+            { "testo": "Lasciar riposare 2 settimane capovolgendo il vasetto ogni giorno." },
+            { "testo": "Intiepidire leggermente a bagnomaria e filtrare con un colino." }
+          ],
+          "tempo_totale": "14 giorni",
+          "conservazione": "In dispensa, al buio, per diversi mesi.",
+          "note_sicurezza": "Usare solo foglie perfettamente secche: le foglie fresche introducono acqua e il miele può fermentare. Il miele non va dato ai bambini sotto i 12 mesi (rischio di botulismo infantile)."
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Contiene tujone, sostanza neurotossica ad alte dosi, concentrata soprattutto nell'olio essenziale.",
+        "controindicazioni": [
+          "Sconsigliata per uso interno in gravidanza e allattamento (la tradizione la usava proprio per ridurre il latte).",
+          "Evitare in caso di epilessia.",
+          "Non prolungare l'uso interno per lunghi periodi; l'olio essenziale non va mai ingerito."
+        ],
+        "confusioni": [
+          "Altre salvie spontanee (Salvia pratensis, S. sclarea, S. verbenaca) hanno aspetto e aroma diversi e usi tradizionali differenti."
+        ]
+      }
+    },
+    {
+      "id": "ortica",
+      "nome_comune": "Ortica",
+      "nomi_dialettali": [
+        { "nome": "Urtìa / Urtiga", "area": "Piemonte, Liguria" },
+        { "nome": "Ortìga", "area": "Veneto, Lombardia" },
+        { "nome": "Ardica", "area": "Lazio, Umbria (varianti locali)" }
+      ],
+      "nome_scientifico": "Urtica dioica L.",
+      "famiglia": "Urticaceae",
+      "immagine": "img/piante/ortica.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": ["Foglie", "Sommità", "Radici", "Semi/Bacche"],
+      "regioni": ["Lombardia", "Veneto", "Piemonte", "Tutta Italia"],
+      "usi_tradizionali": ["depurativo", "capelli", "ricostituente", "minestre", "risotto", "orto", "macerato per piante"],
+      "habitat": {
+        "dove": "Luoghi ricchi di azoto: vicino a stalle, ruderi, orti, margini di boschi umidi, dalla pianura a 2.000 m.",
+        "periodo_raccolta": "Cime giovani in primavera (marzo-maggio), prima della fioritura; dopo uno sfalcio ricaccia e si può raccogliere di nuovo in autunno. Radici in autunno.",
+        "riconoscimento": [
+          "Pianta perenne alta 50–150 cm, fusto quadrangolare.",
+          "Foglie opposte, ovato-cuoriformi, con margine seghettato e peli urticanti.",
+          "Fiori verdastri minuti in infiorescenze pendenti; piante maschili e femminili separate (dioica)."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Pianta di povertà e di abbondanza insieme, l'ortica era un cibo di primavera gratuito: minestre, frittate, ripieni di ravioli e il risotto alle ortiche del Nord. Le fibre dei fusti erano usate in passato per tessere. Era considerata ricostituente e 'depurativa', e il decotto di radice era una lozione popolare per i capelli.",
+        "tradizioni_regionali": [
+          { "regione": "Lombardia e Veneto", "testo": "Il risotto e la minestra di ortiche sono piatti tradizionali di primavera; le cime si raccolgono con i guanti e perdono il potere urticante con la cottura." },
+          { "regione": "Tutta Italia (orti)", "testo": "Il macerato di ortica in acqua (fermentato per 1–2 settimane) è un tradizionale concime e repellente per l'orto, non destinato all'uso umano." },
+          { "regione": "Arco alpino", "testo": "Fustigarsi con ortiche le articolazioni doloranti (urticazione) è una pratica popolare documentata, oggi da non imitare." }
+        ],
+        "curiosita": [
+          "Nella fiaba dei «Cigni selvatici» la protagonista tesse camicie di ortica: il tessuto d'ortica era reale e diffuso in Europa fino al XIX secolo.",
+          "Il succo di romice (Rumex), che spesso cresce vicino, era il rimedio popolare per calmare la puntura."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "ortica-infuso",
+          "tipo": "Infuso",
+          "titolo": "Infuso di foglie di ortica",
+          "immagine": "img/preparazioni/infuso-verde.svg",
+          "parte": "Foglie",
+          "stato": "Essiccate",
+          "dose_popolare": "1 cucchiaio di foglie secche sbriciolate per tazza",
+          "dose_standard": "2–3 g in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            { "testo": "Versare l'acqua bollente sulle foglie secche." },
+            { "testo": "Coprire e lasciare in infusione.", "timer_min": 10, "timer_label": "Infusione" },
+            { "testo": "Filtrare." }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "Le foglie secche non pungono più. Essiccare all'ombra in strato sottile, rigirandole, per evitare muffe."
+        },
+        {
+          "id": "ortica-decotto-radice",
+          "tipo": "Decotto",
+          "titolo": "Decotto di radice per lozione capillare",
+          "immagine": "img/preparazioni/decotto.svg",
+          "parte": "Radici",
+          "stato": "Fresche o essiccate",
+          "dose_popolare": "2 manciate di radici tagliuzzate per 1 litro d'acqua",
+          "dose_standard": "circa 50 g di radici essiccate in 1 l d'acqua",
+          "solvente": "Acqua (in alcune ricette con un bicchiere di aceto)",
+          "temperatura": "Bollore leggero",
+          "procedimento": [
+            { "testo": "Lavare bene le radici e tagliuzzarle." },
+            { "testo": "Metterle in acqua fredda, portare a bollore e sobbollire a pentola coperta.", "timer_min": 20, "timer_label": "Bollitura" },
+            { "testo": "Lasciar raffreddare coperto e filtrare." },
+            { "testo": "Tradizionalmente si frizionava sul cuoio capelluto dopo il lavaggio, senza risciacquare." }
+          ],
+          "conservazione": "In frigorifero, in bottiglia, entro 3–4 giorni.",
+          "note_sicurezza": "Solo uso esterno. Evitare il contatto con gli occhi."
+        },
+        {
+          "id": "ortica-impacco",
+          "tipo": "Impacco/Cataplasma",
+          "titolo": "Impacco di ortica lessata",
+          "immagine": "img/preparazioni/impacco.svg",
+          "parte": "Sommità",
+          "stato": "Fresche",
+          "dose_popolare": "1 manciata abbondante di cime (raccolte con i guanti)",
+          "dose_standard": "circa 50 g di cime fresche",
+          "solvente": "Acqua (vapore/lessatura)",
+          "temperatura": "Tiepido",
+          "procedimento": [
+            { "testo": "Sbollentare le cime: il calore elimina il potere urticante.", "timer_min": 3, "timer_label": "Sbollentatura" },
+            { "testo": "Scolare, strizzare e far intiepidire." },
+            { "testo": "Avvolgere in una garza e applicare.", "timer_min": 15, "timer_label": "Posa" }
+          ],
+          "conservazione": "Preparazione estemporanea.",
+          "note_sicurezza": "Usare SOLO ortica ben cotta: quella cruda provoca dermatite urticante. Non applicare su pelle lesa."
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "I peli della pianta fresca provocano bruciore e pomfi (istamina, acido formico e altre sostanze): raccogliere con guanti.",
+        "controindicazioni": [
+          "L'effetto diuretico è sconsigliato in caso di edemi da insufficienza cardiaca o renale e può interagire con farmaci diuretici, antipertensivi e antidiabetici.",
+          "Le ortiche cresciute vicino a campi concimati possono contenere molti nitrati: raccogliere in zone pulite."
+        ],
+        "confusioni": [
+          "Falsa ortica (Lamium album, L. maculatum): foglie simili ma senza peli urticanti e con fiori bianchi o rosa vistosi. Commestibile.",
+          "Ortica minore (Urtica urens): annuale, più piccola, usi analoghi."
+        ]
+      }
+    },
+    {
+      "id": "biancospino",
+      "nome_comune": "Biancospino",
+      "nomi_dialettali": [
+        { "nome": "Spino bianco / Spinbianco", "area": "Tutta Italia" },
+        { "nome": "Pruno bianco", "area": "Toscana (nome storico)" }
+      ],
+      "nome_scientifico": "Crataegus monogyna Jacq.",
+      "famiglia": "Rosaceae",
+      "immagine": "img/piante/biancospino.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": ["Sommità", "Fiori", "Foglie", "Semi/Bacche"],
+      "regioni": ["Tutta Italia", "Emilia-Romagna", "Toscana", "Marche"],
+      "usi_tradizionali": ["cuore", "nervosismo", "sonno", "siepi", "marmellata", "tranquillante"],
+      "habitat": {
+        "dove": "Siepi di campagna, margini di boschi, boscaglie e radure soleggiate, dalla pianura a circa 1.500 m.",
+        "periodo_raccolta": "Sommità fiorite (fiori con foglie) ad aprile-maggio, quando i primi fiori si aprono; frutti rossi in settembre-ottobre.",
+        "riconoscimento": [
+          "Arbusto o piccolo albero spinoso alto 2–6 m.",
+          "Foglie profondamente lobate (3–7 lobi), lucide.",
+          "Fiori bianchi a 5 petali in corimbi, con un solo stilo (monogyna) e antere rosa; profumo intenso.",
+          "Frutti rossi ovoidi (detti 'pane del Signore' o 'pomini') con un solo seme duro."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Il biancospino fiorisce in maggio, il mese mariano, ed era considerato pianta di protezione: rametti fioriti venivano posti sopra le porte e nelle stalle contro fulmini e malocchio, e una leggenda vuole che la corona di spine di Cristo fosse intrecciata con i suoi rami. Era l'arbusto delle siepi poderali, che dividevano i campi e ospitavano uccelli e piccoli animali.",
+        "tradizioni_regionali": [
+          { "regione": "Pianura Padana", "testo": "Le siepi di biancospino ('spinéi') delimitavano le proprietà e i campi; con i frutti maturi i ragazzi facevano piccole scorpacciate autunnali." },
+          { "regione": "Centro Italia", "testo": "L'infuso di fiori e foglie era la tisana 'per il cuore' e per il nervosismo delle persone anziane." },
+          { "regione": "Tutta Italia", "testo": "Nella cultura antica, i fiori di biancospino ornavano i cortei nuziali come augurio di fertilità." }
+        ],
+        "curiosita": [
+          "Il legno è durissimo ed era usato per manici di attrezzi.",
+          "Le giovani foglie primaverili erano mangiate dai bambini, che le chiamavano 'pane e formaggio' in alcune zone."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "biancospino-infuso",
+          "tipo": "Infuso",
+          "titolo": "Infuso di sommità fiorite",
+          "immagine": "img/preparazioni/infuso-dorato.svg",
+          "parte": "Sommità fiorite (fiori e foglie)",
+          "stato": "Essiccate",
+          "dose_popolare": "1 cucchiaino colmo per tazza",
+          "dose_standard": "1–1,5 g in 150–200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            { "testo": "Versare l'acqua bollente sulle sommità secche." },
+            { "testo": "Coprire e lasciare in infusione.", "timer_min": 10, "timer_label": "Infusione" },
+            { "testo": "Filtrare. Era tradizione berla la sera." }
+          ],
+          "conservazione": "Da consumare in giornata. Le sommità secche si conservano in vetro scuro circa 1 anno.",
+          "note_sicurezza": "Essiccare rapidamente all'ombra: i fiori anneriscono facilmente se trattengono umidità."
+        },
+        {
+          "id": "biancospino-macerato",
+          "tipo": "Macerato a freddo",
+          "titolo": "Macerato a freddo di fiori",
+          "immagine": "img/preparazioni/macerato.svg",
+          "parte": "Fiori",
+          "stato": "Essiccati",
+          "dose_popolare": "1 cucchiaino di fiori per tazza d'acqua fredda",
+          "dose_standard": "1–1,5 g in 200 ml d'acqua a temperatura ambiente",
+          "solvente": "Acqua",
+          "temperatura": "Fredda / temperatura ambiente",
+          "procedimento": [
+            { "testo": "Mettere i fiori secchi in un vasetto con acqua fredda e chiudere." },
+            { "testo": "Lasciare macerare per una notte (8–12 ore) in luogo fresco." },
+            { "testo": "Filtrare e, se si preferisce, intiepidire senza far bollire." }
+          ],
+          "tempo_totale": "8–12 ore",
+          "conservazione": "In frigorifero, da consumare entro la giornata.",
+          "note_sicurezza": "I macerati in acqua fredda possono favorire la crescita di microrganismi: usare acqua potabile, contenitori pulitissimi e non superare le 12 ore."
+        },
+        {
+          "id": "biancospino-tintura",
+          "tipo": "Tintura/Alcolito",
+          "titolo": "Liquore di bacche di biancospino",
+          "immagine": "img/preparazioni/tintura.svg",
+          "parte": "Bacche",
+          "stato": "Fresche e mature",
+          "dose_popolare": "Un barattolo riempito per metà di bacche, colmato di grappa",
+          "dose_standard": "circa 250 g di bacche in 500 ml di grappa o alcol a 40°, più sciroppo a piacere",
+          "solvente": "Grappa o alcol alimentare diluito",
+          "temperatura": "A temperatura ambiente, al buio",
+          "procedimento": [
+            { "testo": "Raccogliere le bacche ben mature (dopo le prime brinate sono più dolci), lavarle e asciugarle." },
+            { "testo": "Schiacciarle leggermente senza rompere i semi e metterle in un barattolo con la grappa." },
+            { "testo": "Lasciar macerare 30 giorni al buio, agitando ogni tanto." },
+            { "testo": "Filtrare, aggiungere a piacere uno sciroppo di acqua e zucchero (es. 150 g di zucchero in 150 ml d'acqua) e lasciar riposare un altro mese in bottiglia." }
+          ],
+          "tempo_totale": "circa 2 mesi",
+          "conservazione": "In bottiglia chiusa, al buio, per anni.",
+          "note_sicurezza": "Contiene alcol. Non frantumare i semi, che contengono glicosidi cianogenetici. Non destinato a bambini, donne in gravidanza o chi assume farmaci per il cuore."
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Frutti commestibili; semi da non frantumare né ingerire in quantità.",
+        "controindicazioni": [
+          "Può potenziare l'effetto di farmaci per il cuore e per la pressione (digitalici, beta-bloccanti, nitrati): non va mai usato al posto di una terapia né insieme senza il parere del medico.",
+          "Disturbi cardiaci richiedono sempre valutazione medica."
+        ],
+        "confusioni": [
+          "Prugnolo (Prunus spinosa): fiorisce PRIMA che spuntino le foglie, ha foglie intere ovali e frutti blu-neri.",
+          "Biancospino comune (Crataegus laevigata, a 2–3 stili) ha usi tradizionali analoghi."
+        ]
+      }
+    }
+  ]
+}
