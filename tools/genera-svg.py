@@ -263,6 +263,127 @@ PREPARAZIONI = {
 }
 
 
+# ------------------------------------------------ generatore generico
+# Per le nuove piante basta una riga in PIANTE_GENERICHE con: foglie, fiori e colori.
+def _foglie(tipo, col, scala=1.0):
+    out = ""
+    ys = [300, 260, 220, 180, 145]
+    for i, y in enumerate(ys):
+        for s in (-1, 1):
+            a = s * (60 - i * 4)
+            if tipo == "lanceolate":
+                out += foglia(200, y, a, 55 * scala, 9 * scala, col)
+            elif tipo == "ovate":
+                out += foglia(200, y, a, 46 * scala, 20 * scala, col)
+            elif tipo == "cuore":
+                out += f'<g transform="translate(200,{y}) rotate({a})"><path d="M0,0 C30,-5 34,-45 0,-60 C-34,-45 -30,-5 0,0Z" fill="{col}" stroke="#3E5A3A" stroke-width=".8"/><path d="M0,0 L0,-55" stroke="#3E5A3A" opacity=".5"/></g>'
+            elif tipo == "aghi":
+                out += f'<line x1="200" y1="{y}" x2="{200 + s*26}" y2="{y-10}" stroke="{col}" stroke-width="3" stroke-linecap="round"/>'
+            elif tipo == "piume":
+                out += "".join(f'<line x1="{200 + s*k*7}" y1="{y - k*3}" x2="{200 + s*k*7 + s*4}" y2="{y - k*3 - 9}" stroke="{col}" stroke-width="1.6"/>' for k in range(1, 6))
+                out += f'<line x1="200" y1="{y}" x2="{200 + s*38}" y2="{y-15}" stroke="{col}" stroke-width="1.8"/>'
+            elif tipo == "composte":
+                out += f'<g transform="translate(200,{y}) rotate({a})"><line x1="0" y1="0" x2="0" y2="-62" stroke="#4F6B4A" stroke-width="1.5"/>' + \
+                       "".join(foglia(0, -14 - k * 14, 55 * side, 18 * scala, 7 * scala, col) for k in range(3) for side in (-1, 1)) + \
+                       foglia(0, -58, 0, 18 * scala, 7 * scala, col) + "</g>"
+            elif tipo == "filiformi":
+                out += "".join(f'<path d="M200,{y} q{s*(12+k*6)},-10 {s*(22+k*10)},{-28+k*4}" stroke="{col}" stroke-width="1.3" fill="none"/>' for k in range(4))
+        if tipo == "rosetta" and i == 0:
+            for a in range(-75, 76, 25):
+                out += f'<g transform="translate(200,335) rotate({a})"><path d="M0,0 C16,-30 14,-90 0,-120 C-14,-90 -16,-30 0,0Z" fill="{col}" stroke="#3E5A3A" stroke-width=".8"/>' + \
+                       "".join(f'<path d="M{k*3},-4 Q{k*5},-60 0,-115" stroke="#3E5A3A" stroke-width=".6" fill="none" opacity=".6"/>' for k in (-2, -1, 0, 1, 2)) + "</g>"
+            break
+    return out
+
+
+def _fiori(tipo, col, centro="#F2D16B"):
+    out = ""
+    if tipo == "spiga":
+        for k in range(10):
+            y = 135 - k * 8
+            out += f'<ellipse cx="{200 + (k%2)*6 - 3}" cy="{y}" rx="5.5" ry="4.5" fill="{col}"/>'
+    elif tipo == "ombrella":
+        for k in range(9):
+            ang = math.radians(-160 + k * 17.5)
+            x, y = 200 + 55 * math.cos(ang), 125 + 30 * math.sin(ang)
+            out += f'<line x1="200" y1="135" x2="{x}" y2="{y}" stroke="#6E8F5E" stroke-width="1.2"/>'
+            out += "".join(f'<circle cx="{x + 6*math.cos(j)}" cy="{y + 6*math.sin(j) - 3}" r="2.6" fill="{col}"/>' for j in range(0, 7))
+    elif tipo == "corimbo":
+        for k in range(22):
+            x, y = 200 + 48 * math.cos(k * 2.4) * (k / 22) ** .5, 110 + 20 * math.sin(k * 2.4) * (k / 22) ** .5
+            out += fiore5(x, y, 7, col, centro, 0.8, "#00000010")
+    elif tipo == "cinque":
+        for (x, y, r) in [(200, 105, 28), (160, 135, 20), (240, 130, 20)]:
+            out += stelo(200, 150, x, y, 0, "#4F6B4A", 2) + fiore5(x, y, r, col, centro, 0.75)
+    elif tipo == "margherita":
+        for (x, y, r) in [(200, 100, 30), (158, 132, 22), (244, 128, 24)]:
+            out += stelo(200, 160, x, y, 0, "#4F6B4A", 2) + margherita(x, y, r, col, centro, 18)
+    elif tipo == "bacche":
+        for k in range(9):
+            x, y = 200 + 30 * math.cos(k * 0.7), 110 + 22 * math.sin(k * 0.7)
+            out += f'<line x1="200" y1="140" x2="{x}" y2="{y}" stroke="#6B4E3A" stroke-width="1.2"/><ellipse cx="{x}" cy="{y}" rx="7" ry="8" fill="{col}"/><circle cx="{x-2}" cy="{y-3}" r="1.8" fill="#fff" opacity=".5"/>'
+    elif tipo == "brattea":
+        for (x, y, a) in [(170, 120, -30), (235, 115, 30)]:
+            out += f'<g transform="translate({x},{y}) rotate({a})"><path d="M0,0 C8,-15 8,-45 0,-60 C-8,-45 -8,-15 0,0Z" fill="#CFD9A8" stroke="#9AAA6E"/></g>'
+            out += "".join(fiore5(x + 14 * math.cos(j), y + 10 + 8 * math.sin(j), 7, col, "#C9A43A", 0.8) for j in range(4))
+    elif tipo == "palchi":
+        for y in (150, 120, 90):
+            out += "".join(f'<path d="M200,{y} l{s*10},{-4} l{s*16},-14 l{-s*4},18z" fill="{col}"/>' for s in (-1, 1))
+    elif tipo == "amenti":
+        for (x, y) in [(170, 120), (232, 110), (200, 90)]:
+            out += f'<rect x="{x-5}" y="{y-18}" width="10" height="36" rx="5" fill="{col}"/>' + \
+                   "".join(f'<circle cx="{x + (k%2)*4 - 2}" cy="{y - 14 + k*4}" r="1.4" fill="#fff" opacity=".7"/>' for k in range(8))
+    elif tipo == "noci":
+        for (x, y) in [(175, 120), (225, 115)]:
+            out += f'<ellipse cx="{x}" cy="{y}" rx="20" ry="23" fill="{col}"/><ellipse cx="{x-6}" cy="{y-8}" rx="5" ry="7" fill="#fff" opacity=".25"/>'
+    return out
+
+
+def generica(foglie, col_foglie, fiori, col_fiori, centro="#F2D16B", fusto="#4F6B4A"):
+    return stelo(200, 335, 200, 120, 6, fusto, 3) + _foglie(foglie, col_foglie) + _fiori(fiori, col_fiori, centro)
+
+
+PIANTE_GENERICHE = {
+    "lavanda": ("Lavanda", "Lavandula angustifolia", ("aghi", "#8A9C8C", "spiga", "#8E72C2")),
+    "menta": ("Menta piperita", "Mentha × piperita", ("ovate", "#4F8A4C", "spiga", "#C7A4D6")),
+    "melissa": ("Melissa", "Melissa officinalis", ("cuore", "#7FAE55", "corimbo", "#F4F0E6", "#E8DCC2")),
+    "finocchio": ("Finocchio selvatico", "Foeniculum vulgare", ("filiformi", "#7FA05A", "ombrella", "#E6C531")),
+    "alloro": ("Alloro", "Laurus nobilis", ("lanceolate", "#3F6A3D", "bacche", "#1E1E28")),
+    "sambuco": ("Sambuco", "Sambucus nigra", ("composte", "#5D8A4E", "corimbo", "#F6F0D8", "#E9DDAA")),
+    "tiglio": ("Tiglio", "Tilia cordata", ("cuore", "#6A9A52", "brattea", "#EEDC8A")),
+    "calendula": ("Calendula", "Calendula officinalis", ("lanceolate", "#7AA35E", "margherita", "#F08A1C", "#C25A12")),
+    "timo": ("Timo", "Thymus vulgaris", ("aghi", "#6E8467", "corimbo", "#D6A3D0", "#B97FB4")),
+    "achillea": ("Achillea", "Achillea millefolium", ("piume", "#5E8A4E", "corimbo", "#FFFFFF", "#E9E0C0")),
+    "piantaggine": ("Piantaggine", "Plantago lanceolata", ("rosetta", "#6D9A57", "spiga", "#7B6A4C")),
+    "altea": ("Altea", "Althaea officinalis", ("cuore", "#9FB39A", "cinque", "#F2CCD6", "#C98AA0")),
+    "lino": ("Lino", "Linum usitatissimum", ("aghi", "#7FA36A", "cinque", "#7EA7E0", "#F2E7A8")),
+    "genziana": ("Genziana maggiore", "Gentiana lutea", ("ovate", "#6F9A6A", "palchi", "#E7B21C")),
+    "noce": ("Noce", "Juglans regia", ("composte", "#557F45", "noci", "#6E9A3E")),
+    "salice": ("Salice bianco", "Salix alba", ("lanceolate", "#A9BBA6", "amenti", "#D9CF8A")),
+    "liquirizia": ("Liquirizia", "Glycyrrhiza glabra", ("composte", "#6C9558", "spiga", "#8D7FC8")),
+    "mirto": ("Mirto", "Myrtus communis", ("ovate", "#3F6B44", "bacche", "#2E2A55")),
+    "rosa-canina": ("Rosa canina", "Rosa canina", ("composte", "#5E8A4E", "bacche", "#D2321F")),
+}
+
+PREPARAZIONI_EXTRA = {
+    "infuso-rosso": ("Tisana di bacche", "rosso rubino", lambda: tazza("#B33A2E", fiori="#D2321F")),
+    "oleolito-arancio": ("Oleolito di calendula", "olio arancio dorato", lambda: barattolo("#E08A1E", fiorellini("#F5A21C", 9), "")),
+    "sciroppo": ("Sciroppo di fiori", "acqua, zucchero e fiori", lambda: bottiglia("#EAD9A0", "Sciroppo")),
+    "liquore-scuro": ("Nocino", "noci verdi in alcol", lambda: bottiglia("#2E1E12", "Nocino")),
+    "liquore-mirto": ("Liquore di mirto", "bacche in alcol", lambda: bottiglia("#3A1830", "Mirto")),
+    "liquore-verde": ("Liquore di erbe", "fiori e semi in alcol", lambda: bottiglia("#B9C34A", "Liquore")),
+}
+
+
+def genera_extra():
+    for pid, (nome, lat, cfg) in PIANTE_GENERICHE.items():
+        with open(os.path.join(BASE, "piante", f"{pid}.svg"), "w") as f:
+            f.write(cornice(generica(*cfg), nome, lat))
+    for pid, (nome, sotto, fn) in PREPARAZIONI_EXTRA.items():
+        with open(os.path.join(BASE, "preparazioni", f"{pid}.svg"), "w") as f:
+            f.write(cornice(fn(), nome, sotto))
+
+
 def main():
     os.makedirs(os.path.join(BASE, "piante"), exist_ok=True)
     os.makedirs(os.path.join(BASE, "preparazioni"), exist_ok=True)
@@ -276,6 +397,7 @@ def main():
     with open(os.path.join(BASE, "piante", "segnaposto.svg"), "w") as f:
         f.write(cornice(stelo(200, 330, 200, 110) + foglia(200, 280, -50, 70, 22) + foglia(200, 240, 50, 70, 22)
                         + foglia(200, 190, -40, 60, 18) + foglia(200, 140, 0, 50, 15), "Immagine in arrivo", "aggiungi una foto in img/piante/"))
+    genera_extra()
     print("SVG generati.")
 
 
