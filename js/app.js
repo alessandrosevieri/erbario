@@ -3,7 +3,7 @@
 
 import { esc, icone } from './util.js';
 import {
-  caricaPiante, filtraPiante, regioniDisponibili, trovaPreparazione, nomePerRicerca,
+  caricaPiante, filtraPiante, regioniDisponibili, disturbiDisponibili, trovaPreparazione, nomePerRicerca,
   TIPI_PREPARAZIONE, PARTI_PIANTA, IMMAGINE_TIPO, IMMAGINE_SEGNAPOSTO,
 } from './dati.js';
 import { cercaFotoCommons } from './wikimedia.js';
@@ -15,7 +15,7 @@ const main = document.getElementById('contenuto');
 let PIANTE = [];
 
 // Stato dei filtri del catalogo (resta in memoria tornando indietro dalla scheda)
-const filtri = { testo: '', tipi: [], regioni: [], parti: [] };
+const filtri = { testo: '', disturbi: [], tipi: [], regioni: [], parti: [] };
 
 // ============================================================ Avvio
 async function avvia() {
@@ -74,16 +74,18 @@ function vistaCatalogo() {
     <div class="ricerca">
       ${icone.cerca}
       <input id="campo-ricerca" type="search" inputmode="search" autocomplete="off"
-        placeholder="Nome, dialetto, latino, regione, uso…" aria-label="Cerca nell'erbario" value="${esc(filtri.testo)}" />
+        placeholder="Es. malva, ramerino, mal di gola, Puglia…" aria-label="Cerca nell'erbario" value="${esc(filtri.testo)}" />
       <button type="button" class="cancella" data-azione="cancella-ricerca" aria-label="Cancella ricerca" ${filtri.testo ? '' : 'hidden'}>✕</button>
     </div>
     <div class="filtri">
+      ${gruppo('Disturbo (uso tradizionale)', 'disturbi', disturbiDisponibili(PIANTE))}
       ${gruppo('Tipo di preparazione', 'tipi', TIPI_PREPARAZIONE)}
       ${gruppo('Regione / area della tradizione', 'regioni', regioni)}
       ${gruppo('Parte della pianta', 'parti', PARTI_PIANTA)}
     </div>
     <div class="riepilogo"><span id="conteggio" aria-live="polite"></span>
       <button type="button" class="bottone piccolo terra" data-azione="azzera-filtri" hidden>Azzera filtri</button></div>
+    <p class="messaggio" id="avviso-disturbi" hidden></p>
     <div class="griglia" id="risultati"></div>`;
 
   const campo = document.getElementById('campo-ricerca');
@@ -96,8 +98,12 @@ function vistaCatalogo() {
 }
 
 function aggiornaRisultati() {
-  const risultati = filtraPiante(PIANTE, filtri);
-  const attivi = filtri.tipi.length + filtri.regioni.length + filtri.parti.length + (filtri.testo ? 1 : 0);
+  const { piante: risultati, disturbi } = filtraPiante(PIANTE, filtri);
+  const avviso = document.getElementById('avviso-disturbi');
+  avviso.hidden = !disturbi.length;
+  avviso.innerHTML = disturbi.length ? `Usi tradizionali documentati per: <strong>${disturbi.map(esc).join(', ')}</strong>.
+    Sono testimonianze storiche, non indicazioni di cura: se il disturbo è intenso, frequente o insolito rivolgiti al medico.` : '';
+  const attivi = filtri.disturbi.length + filtri.tipi.length + filtri.regioni.length + filtri.parti.length + (filtri.testo ? 1 : 0);
   document.getElementById('conteggio').textContent =
     `${risultati.length} ${risultati.length === 1 ? 'pianta' : 'piante'}${attivi ? (risultati.length === 1 ? ' trovata' : ' trovate') : ' in archivio'}`;
   main.querySelector('[data-azione="azzera-filtri"]').hidden = !attivi;
@@ -121,6 +127,9 @@ function cardPianta(p) {
         <div class="tags">${p._tipi.map((t) => `<span class="etichetta">${esc(t)}</span>`).join('')}</div>
       </div>
     </a>
+    ${p._prepEvidenziate?.length ? `<ul class="prep-trovate" aria-label="Preparazioni tradizionali corrispondenti">
+      ${p._prepEvidenziate.map((x) => `<li><a href="#/pianta/${encodeURIComponent(p.id)}" data-vai-prep="${esc(x.id)}">
+        <span class="etichetta terra">${esc(x.tipo)}</span> ${esc(x.titolo)} →</a></li>`).join('')}</ul>` : ''}
   </article>`;
 }
 
@@ -396,7 +405,7 @@ function gestisciClickGlobali(e) {
       break;
     }
     case 'azzera-filtri':
-      Object.assign(filtri, { testo: '', tipi: [], regioni: [], parti: [] });
+      Object.assign(filtri, { testo: '', disturbi: [], tipi: [], regioni: [], parti: [] });
       vistaCatalogo();
       break;
   }

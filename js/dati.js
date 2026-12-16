@@ -2,6 +2,7 @@
 // Nessuna IA: la ricerca è testuale e deterministica su un indice precalcolato.
 
 import { normalizza } from './util.js';
+import { analizzaDomanda, corrisponde, corrispondeAlcuno, SINONIMI } from './ricerca.js';
 
 /** Valori fissi dei filtri, nell'ordine in cui vengono mostrati. */
 export const TIPI_PREPARAZIONE = [
@@ -46,13 +47,17 @@ function preparaPianta(p) {
     ...(p.usi_tradizionali ?? []),
     ...(p.contesto_culturale?.tradizioni_regionali ?? []).map((t) => t.regione),
     ...tipi,
-    ...p.preparazioni.map((x) => x.titolo),
+    ...p.preparazioni.flatMap((x) => [x.titolo, ...(x.usi ?? [])]),
   ].join(' ');
   return {
     ...p,
     immagine: p.immagine || IMMAGINE_SEGNAPOSTO,
     _tipi: tipi,
     _indice: normalizza(testoIndice),
+    preparazioni: p.preparazioni.map((x) => ({
+      ...x,
+      _indice: normalizza([x.tipo, x.titolo, x.parte, x.solvente, ...(x.usi ?? [])].join(' ')),
+    })),
   };
 }
 
@@ -64,19 +69,53 @@ export function regioniDisponibili(piante) {
 
 /**
  * Filtra le piante.
- * - testo: tutte le parole devono comparire nell'indice (AND)
+ * - testo: interpretato da ricerca.js (frasi naturali, sinonimi dei disturbi);
+ *   tutti i concetti devono comparire nella scheda (AND)
  * - all'interno di un gruppo di filtri basta una corrispondenza (OR),
  *   tra gruppi diversi devono valere tutti (AND).
+ * Restituisce { piante, disturbi } dove ogni pianta ha _prepEvidenziate:
+ * le preparazioni che corrispondono alla domanda (es. quelle per il mal di testa).
  */
-export function filtraPiante(piante, { testo = '', tipi = [], regioni = [], parti = [] } = {}) {
-  const parole = normalizza(testo).split(' ').filter(Boolean);
-  return piante.filter((p) => {
-    if (parole.length && !parole.every((w) => p._indice.includes(w))) return false;
+export function filtraPiante(piante, { testo = '', tipi = [], regioni = [], parti = [], disturbi: scelti = [] } = {}) {
+  let { concetti, concettiDisturbi, disturbi } = analizzaDomanda(testo);
+  // disturbi scelti dalla lista: basta che la pianta ne tratti uno (OR nel gruppo)
+  const gruppiScelti = SINONIMI.filter((g) => scelti.includes(g.etichetta));
+  const alternativeScelte = gruppiScelti.flatMap((g) => g.cerca.map(normalizza));
+  if (alternativeScelte.length) {
+    concetti.push(alternativeScelte);
+    for (const g of gruppiScelti) if (!disturbi.includes(g.etichetta)) disturbi.push(g.etichetta);
+  }
+  const filtra = (c) => piante.filter((p) => {
+    if (c.length && !corrisponde(p._indice, c)) return false;
     if (tipi.length && !tipi.some((t) => p._tipi.includes(t))) return false;
     if (regioni.length && !regioni.some((r) => p.regioni?.includes(r))) return false;
     if (parti.length && !parti.some((x) => p.parti_usate?.includes(x))) return false;
     return true;
   });
+  let trovate = filtra(concetti);
+  // Se la frase contiene un disturbo riconosciuto ma anche parole che non compaiono
+  // in nessuna scheda (es. "mi sono tagliato un DITO"), riprova con i soli disturbi.
+  const soloDisturbi = [...concettiDisturbi];
+  if (alternativeScelte.length) soloDisturbi.push(alternativeScelte);
+  if (!trovate.length && soloDisturbi.length && soloDisturbi.length < concetti.length) {
+    concetti = soloDisturbi;
+    trovate = filtra(concetti);
+  }
+  const risultati = trovate.map((p) => ({
+    ...p,
+    _prepEvidenziate: concetti.length
+      ? p.preparazioni.filter((x) => corrispondeAlcuno(x._indice, concetti) && (!tipi.length || tipi.includes(x.tipo)))
+      : [],
+  }));
+  return { piante: risultati, disturbi };
+}
+
+/** Disturbi della lista che hanno almeno una preparazione nell'archivio. */
+export function disturbiDisponibili(piante) {
+  return SINONIMI.filter((g) => {
+    const alt = g.cerca.map(normalizza);
+    return piante.some((p) => p.preparazioni.some((x) => alt.some((a) => x._indice.includes(a))));
+  }).map((g) => g.etichetta);
 }
 
 /** Trova una preparazione dato il suo id, restituendo anche la pianta. */
