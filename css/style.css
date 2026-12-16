@@ -120,6 +120,7 @@ main { max-width: var(--max); margin: 0 auto; padding: 18px 16px 32px; outline: 
   border: 1.5px solid var(--carta-3); border-radius: 99px; background: #fff;
   font: inherit; color: var(--inchiostro);
 }
+.ricerca input::-webkit-search-cancel-button { -webkit-appearance: none; display: none; }
 .ricerca input:focus { border-color: var(--bosco); outline: none; box-shadow: 0 0 0 3px var(--salvia); }
 .ricerca svg { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; stroke: var(--grigio); fill: none; stroke-width: 2; }
 .ricerca .cancella { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; border: 0; border-radius: 50%; background: var(--carta-2); color: var(--grigio); font-size: 1.1rem; }
@@ -155,6 +156,9 @@ main { max-width: var(--max); margin: 0 auto; padding: 18px 16px 32px; outline: 
 }
 .cuore svg { width: 22px; height: 22px; stroke: var(--terra); stroke-width: 2; fill: none; }
 .cuore[aria-pressed="true"] svg { fill: var(--terra); }
+.prep-trovate { list-style: none; margin: 0; padding: 0 14px 14px; display: grid; gap: 6px; }
+.prep-trovate a { display: block; padding: 8px 10px; border-radius: 10px; background: var(--carta); text-decoration: none; font-weight: 600; font-size: .92rem; }
+#avviso-disturbi { margin-bottom: 14px; }
 .vuoto { text-align: center; padding: 40px 16px; color: var(--grigio); }
 .vuoto h2 { color: var(--grigio); }
 
