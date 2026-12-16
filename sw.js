@@ -7,7 +7,7 @@
 // ⚠ Quando modifichi plants.json o aggiungi immagini, aumenta VERSIONE:
 //    il browser scaricherà il nuovo contenuto al prossimo avvio.
 
-const VERSIONE = 'erbario-v1.0.1';
+const VERSIONE = 'erbario-v1.2.0';
 const CACHE_APP = `${VERSIONE}-app`;
 const CACHE_FOTO = 'erbario-foto-online';
 const MAX_FOTO_ONLINE = 120;
@@ -17,7 +17,7 @@ const INVOLUCRO = [
   'index.html',
   'manifest.webmanifest',
   'css/style.css',
-  'js/app.js', 'js/dati.js', 'js/util.js', 'js/storage.js', 'js/timer.js', 'js/wikimedia.js', 'js/metodi.js',
+  'js/app.js', 'js/dati.js', 'js/util.js', 'js/storage.js', 'js/timer.js', 'js/wikimedia.js', 'js/metodi.js', 'js/ricerca.js',
   'data/plants.json',
   'img/icone/icona.svg', 'img/icone/icona-192.png', 'img/icone/icona-512.png', 'img/icone/apple-touch-icon.png',
   'img/piante/segnaposto.svg',

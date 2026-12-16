@@ -36,7 +36,7 @@ erbario/
 │   ├── storage.js          preferiti e disclaimer in localStorage
 │   ├── metodi.js           testi della Guida ai metodi base
 │   └── util.js             funzioni di supporto
-├── data/plants.json        IL DATABASE (8 piante, 22 preparazioni)
+├── data/plants.json        IL DATABASE (27 piante, 56 preparazioni)
 ├── img/piante/             immagini principali delle piante (SVG segnaposto)
 ├── img/preparazioni/       aspetto dei risultati (infusi, oleoliti, impacchi…)
 ├── img/icone/              icone dell'app
@@ -88,11 +88,18 @@ Ogni **preparazione**:
 ```
 
 - `tipo` deve essere uno di: `Infuso`, `Decotto`, `Macerato a freddo`, `Oleolito`, `Tintura/Alcolito`, `Impacco/Cataplasma`, `Miele/Enolito` (così funzionano i filtri).
+- `usi`: elenco dei disturbi per cui la preparazione era usata (es. `["mal di testa", "sonno"]`). Collega la preparazione alla ricerca per disturbo e alla lista "Disturbo (uso tradizionale)".
 - Ogni passo con `timer_min` mostra automaticamente il pulsante **"Avvia timer N min"**.
 - Se ometti `immagine`, viene usata quella predefinita del tipo.
 
 3. **Aumenta `VERSIONE` in `sw.js`** (es. `erbario-v1.0.1`): così i dispositivi che hanno già l'app scaricano i nuovi dati e le nuove immagini.
 4. Verifica che il JSON sia valido: `python3 -m json.tool data/plants.json > /dev/null`.
+
+## Ricerca per disturbo
+
+La ricerca capisce frasi come «ho il mal di testa, come si preparava?». Il dizionario si trova in `js/ricerca.js`:
+- `SINONIMI`: per ogni disturbo, le frasi che l'utente può scrivere (`frasi`) e le parole da cercare negli `usi` delle schede (`cerca`). Una voce compare nella lista dei filtri solo se almeno una preparazione la usa.
+- `PAROLE_VUOTE`: parole di contorno ignorate ("ho", "come", "preparavano"…).
 
 ## Sostituire le immagini con foto reali
 
