@@ -1,6 +1,6 @@
 {
-  "versione": "1.2.0",
-  "aggiornato": "2026-12-16",
+  "versione": "1.3.0",
+  "aggiornato": "2026-12-17",
   "nota": "Archivio culturale ed etnobotanico. I contenuti documentano usi storici e popolari e non costituiscono indicazioni mediche.",
   "piante": [
     {
@@ -3903,6 +3903,3689 @@
         "confusioni": [
           "Altre rose selvatiche hanno bacche simili e usi analoghi.",
           "Non confondere con bacche rosse tossiche di siepe come quelle di tasso, dulcamara o caprifoglio: la rosa canina ha sempre spine e foglie composte."
+        ]
+      }
+    },
+    {
+      "id": "limone",
+      "nome_comune": "Limone",
+      "nomi_dialettali": [
+        {
+          "nome": "Lumia",
+          "area": "Sicilia (varietà e nome antico)"
+        },
+        {
+          "nome": "Limone di Sorrento / Costa d'Amalfi",
+          "area": "Campania"
+        }
+      ],
+      "nome_scientifico": "Citrus × limon (L.) Osbeck",
+      "famiglia": "Rutaceae",
+      "immagine": "img/piante/limone.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Frutti"
+      ],
+      "regioni": [
+        "Sicilia",
+        "Campania",
+        "Calabria",
+        "Liguria"
+      ],
+      "usi_tradizionali": [
+        "raffreddore",
+        "mal di gola",
+        "digestione",
+        "canarino"
+      ],
+      "habitat": {
+        "dove": "Coltivato nelle zone a clima mite: Sicilia, Costiera Amalfitana e Sorrentina, Calabria, riviera ligure e Lago di Garda (le storiche limonaie).",
+        "periodo_raccolta": "Frutti tutto l'anno, con raccolti principali in inverno e primavera.",
+        "riconoscimento": [
+          "Piccolo albero sempreverde con rami spinosi.",
+          "Foglie ovali, lucide, profumate se stropicciate.",
+          "Fiori bianchi profumati (zagara); frutti gialli ovali con buccia ricca di oli."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Il limone era il rimedio della dispensa: acqua calda, limone e miele ai primi segni di raffreddore, e il 'canarino', infuso di buccia di limone, come digestivo dopo i pranzi. Le limonaie del Garda e i terrazzamenti della Costiera Amalfitana sono un paesaggio costruito intorno a questo frutto.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Toscana, Lazio ed Emilia",
+            "testo": "Il 'canarino', dal colore giallo dell'infuso, si beveva dopo i pasti abbondanti."
+          },
+          {
+            "regione": "Campania",
+            "testo": "Con le scorze dei limoni della costiera si prepara il limoncello."
+          },
+          {
+            "regione": "Lombardia e Veneto",
+            "testo": "Le limonaie del Garda, serre in muratura, erano tra le coltivazioni di agrumi più settentrionali d'Europa."
+          }
+        ],
+        "curiosita": [
+          "Sui velieri il succo di limone serviva a prevenire lo scorbuto dei marinai."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "limone-canarino",
+          "tipo": "Infuso",
+          "titolo": "Canarino (infuso di buccia)",
+          "immagine": "img/preparazioni/infuso-dorato.svg",
+          "parte": "Buccia",
+          "stato": "Fresca",
+          "dose_popolare": "La buccia di mezzo limone, senza la parte bianca, per tazza",
+          "dose_standard": "circa 5 g di scorza in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            {
+              "testo": "Versare l'acqua bollente sulla pianta (buccia)."
+            },
+            {
+              "testo": "Coprire con un piattino e lasciare in infusione.",
+              "timer_min": 5,
+              "timer_label": "Infusione"
+            },
+            {
+              "testo": "Togliere le scorze e bere caldo, senza zucchero o con poco miele."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "Usare solo limoni NON trattati in superficie: la buccia degli agrumi trattati conserva i prodotti antimuffa.",
+          "usi": [
+            "digestione"
+          ]
+        },
+        {
+          "id": "limone-miele",
+          "tipo": "Miele/Enolito",
+          "titolo": "Acqua calda, limone e miele",
+          "immagine": "img/preparazioni/infuso-dorato.svg",
+          "parte": "Succo",
+          "stato": "Fresco",
+          "dose_popolare": "Il succo di mezzo limone e un cucchiaino di miele in una tazza d'acqua calda",
+          "dose_standard": "circa 20 ml di succo e 10 g di miele in 200 ml d'acqua",
+          "solvente": "Acqua e miele",
+          "temperatura": "Calda ma non bollente (sotto i 60 °C)",
+          "procedimento": [
+            {
+              "testo": "Scaldare l'acqua senza farla bollire."
+            },
+            {
+              "testo": "Aggiungere il succo di limone appena spremuto e il miele, mescolando."
+            },
+            {
+              "testo": "Bere a piccoli sorsi."
+            }
+          ],
+          "conservazione": "Preparare al momento.",
+          "note_sicurezza": "Il miele non va dato ai bambini sotto i 12 mesi. L'acidità può irritare lo stomaco e lo smalto dei denti: sciacquare la bocca dopo.",
+          "usi": [
+            "raffreddore",
+            "mal di gola"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Il frutto è sicuro.",
+        "controindicazioni": [
+          "Gli oli della buccia possono macchiare la pelle esposta al sole (fotosensibilizzazione).",
+          "L'acidità può peggiorare bruciori di stomaco e reflusso."
+        ],
+        "confusioni": [
+          "Nessun sosia pericoloso."
+        ]
+      }
+    },
+    {
+      "id": "arancio-amaro",
+      "nome_comune": "Arancio amaro",
+      "nomi_dialettali": [
+        {
+          "nome": "Melangolo",
+          "area": "nome antico, Centro-Nord"
+        },
+        {
+          "nome": "Arancio forte",
+          "area": "Sicilia"
+        }
+      ],
+      "nome_scientifico": "Citrus × aurantium L.",
+      "famiglia": "Rutaceae",
+      "immagine": "img/piante/arancio-amaro.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Fiori",
+        "Frutti"
+      ],
+      "regioni": [
+        "Sicilia",
+        "Calabria",
+        "Lazio"
+      ],
+      "usi_tradizionali": [
+        "sonno",
+        "nervosismo",
+        "digestione",
+        "appetito",
+        "zagara"
+      ],
+      "habitat": {
+        "dove": "Coltivato come pianta ornamentale nei cortili, nei chiostri e nei viali del Sud; usato come portinnesto per gli altri agrumi.",
+        "periodo_raccolta": "Fiori (zagara) in primavera, appena aperti; frutti in inverno.",
+        "riconoscimento": [
+          "Albero sempreverde, spinoso.",
+          "Foglie con picciolo alato (con una piccola 'ala' a forma di cuore).",
+          "Fiori bianchi profumatissimi; frutti arancioni a buccia rugosa, polpa acida e amara."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Il profumo della zagara riempie in primavera le città siciliane. I fiori d'arancio erano il simbolo delle spose e la loro tisana un rimedio dolce per il nervosismo e il sonno; la buccia amara aromatizzava liquori e canditi.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Sicilia",
+            "testo": "L'acqua di fiori d'arancio, ottenuta per distillazione, profuma la pastiera e altri dolci tradizionali."
+          },
+          {
+            "regione": "Lazio",
+            "testo": "Il giardino degli aranci sull'Aventino a Roma è dedicato all'arancio amaro."
+          }
+        ],
+        "curiosita": [
+          "La coroncina di fiori d'arancio era l'ornamento tradizionale delle spose."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "arancio-amaro-fiori",
+          "tipo": "Infuso",
+          "titolo": "Tisana di fiori d'arancio",
+          "immagine": "img/preparazioni/infuso-dorato.svg",
+          "parte": "Fiori",
+          "stato": "Essiccati",
+          "dose_popolare": "1 cucchiaino di fiori per tazza",
+          "dose_standard": "1–2 g in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            {
+              "testo": "Versare l'acqua bollente sulla pianta (fiori)."
+            },
+            {
+              "testo": "Coprire con un piattino e lasciare in infusione.",
+              "timer_min": 8,
+              "timer_label": "Infusione"
+            },
+            {
+              "testo": "Filtrare e bere la sera, eventualmente con un cucchiaino di miele."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "",
+          "usi": [
+            "sonno",
+            "nervosismo"
+          ]
+        },
+        {
+          "id": "arancio-amaro-scorza",
+          "tipo": "Infuso",
+          "titolo": "Infuso di scorza prima dei pasti",
+          "immagine": "img/preparazioni/infuso-dorato.svg",
+          "parte": "Scorza",
+          "stato": "Essiccata",
+          "dose_popolare": "1 cucchiaino di scorza essiccata a pezzetti per tazza",
+          "dose_standard": "1,5–2 g in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            {
+              "testo": "Versare l'acqua bollente sulla pianta (scorza)."
+            },
+            {
+              "testo": "Coprire con un piattino e lasciare in infusione.",
+              "timer_min": 10,
+              "timer_label": "Infusione"
+            },
+            {
+              "testo": "Filtrare e bere tiepido."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "Usare frutti non trattati.",
+          "usi": [
+            "appetito",
+            "digestione"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Fiori e scorza sono sicuri alle dosi tradizionali.",
+        "controindicazioni": [
+          "Il succo di arancio amaro (come il pompelmo) può alterare il metabolismo di alcuni farmaci.",
+          "Gli estratti concentrati di arancio amaro venduti come dimagranti contengono sinefrina e sono da evitare con problemi di cuore e pressione."
+        ],
+        "confusioni": [
+          "Nessun sosia pericoloso."
+        ]
+      }
+    },
+    {
+      "id": "mirtillo",
+      "nome_comune": "Mirtillo nero",
+      "nomi_dialettali": [
+        {
+          "nome": "Giàsene",
+          "area": "Trentino, Veneto"
+        }
+      ],
+      "nome_scientifico": "Vaccinium myrtillus L.",
+      "famiglia": "Ericaceae",
+      "immagine": "img/piante/mirtillo.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Frutti",
+        "Foglie"
+      ],
+      "regioni": [
+        "Arco alpino",
+        "Appennino",
+        "Trentino-Alto Adige",
+        "Piemonte"
+      ],
+      "usi_tradizionali": [
+        "diarrea",
+        "occhi",
+        "marmellata",
+        "gengive"
+      ],
+      "habitat": {
+        "dove": "Sottobosco di conifere e faggete, brughiere acide di montagna, tra 600 e 2.200 m.",
+        "periodo_raccolta": "Bacche da luglio a settembre, ben mature.",
+        "riconoscimento": [
+          "Piccolo arbusto alto 20–50 cm con rametti verdi spigolosi.",
+          "Foglie piccole, ovali, finemente seghettate, che cadono in inverno.",
+          "Bacche blu-nere pruinose, con una piccola corona all'apice, a polpa VIOLA che macchia."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Raccogliere i mirtilli era una festa estiva delle famiglie di montagna, con il 'pettine' di legno che strappava le bacche dai cespugli. Fresche finivano in marmellate e torte; secche erano il rimedio della nonna per la diarrea.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Arco alpino",
+            "testo": "Le bacche essiccate al sole si conservavano tutto l'anno in sacchetti di tela."
+          },
+          {
+            "regione": "Appennino",
+            "testo": "La raccolta dei frutti del sottobosco integrava il reddito delle famiglie, oggi è regolamentata da leggi regionali."
+          }
+        ],
+        "curiosita": [
+          "Si racconta che i piloti inglesi nella Seconda guerra mondiale mangiassero marmellata di mirtilli per vedere meglio di notte: la storia non ha conferme."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "mirtillo-decotto",
+          "tipo": "Decotto",
+          "titolo": "Decotto di bacche secche",
+          "immagine": "img/preparazioni/infuso-viola.svg",
+          "parte": "Bacche",
+          "stato": "ESSICCATE",
+          "dose_popolare": "1 cucchiaio di bacche secche per tazza",
+          "dose_standard": "5–10 g in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Bollore leggero",
+          "procedimento": [
+            {
+              "testo": "Mettere le bacche secche in acqua fredda."
+            },
+            {
+              "testo": "Portare a bollore e sobbollire.",
+              "timer_min": 10,
+              "timer_label": "Bollitura"
+            },
+            {
+              "testo": "Filtrare schiacciando le bacche; bere tiepido a sorsi."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "Solo le bacche SECCHE erano usate per la diarrea: quelle fresche in quantità hanno effetto opposto. Diarrea con febbre, sangue, nei bambini piccoli o negli anziani richiede il medico.",
+          "usi": [
+            "diarrea"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Bacche sicure.",
+        "controindicazioni": [
+          "L'uso prolungato del decotto di foglie è sconsigliato.",
+          "Rispettare le norme regionali sulla raccolta (limiti di quantità, divieto di pettini in alcune zone)."
+        ],
+        "confusioni": [
+          "PERICOLO MORTALE: la belladonna (Atropa belladonna) ha bacche nere lucide, grandi come ciliegine, singole e appoggiate su una stella verde di sepali; la pianta è alta oltre 1 m.",
+          "Il falso mirtillo (Vaccinium uliginosum) ha polpa BIANCA. L'uva di volpe (Paris quadrifolia), tossica, ha una sola bacca nera su 4 foglie a croce."
+        ]
+      }
+    },
+    {
+      "id": "fico",
+      "nome_comune": "Fico",
+      "nomi_dialettali": [
+        {
+          "nome": "Ficu",
+          "area": "Sicilia, Calabria"
+        },
+        {
+          "nome": "Figo",
+          "area": "Veneto"
+        }
+      ],
+      "nome_scientifico": "Ficus carica L.",
+      "famiglia": "Moraceae",
+      "immagine": "img/piante/fico.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Frutti",
+        "Altro"
+      ],
+      "regioni": [
+        "Puglia",
+        "Calabria",
+        "Campania",
+        "Sicilia",
+        "Tutta Italia"
+      ],
+      "usi_tradizionali": [
+        "tosse",
+        "mal di gola",
+        "stitichezza",
+        "verruche",
+        "fichi secchi"
+      ],
+      "habitat": {
+        "dove": "Coltivato ovunque nel Mediterraneo, spesso spontaneo su muri, ruderi e rupi.",
+        "periodo_raccolta": "Fioroni a giugno, fichi veri da agosto a settembre; si essiccano al sole su graticci.",
+        "riconoscimento": [
+          "Albero dal tronco grigio liscio.",
+          "Foglie grandi, ruvide, con 3–5 lobi.",
+          "Rami e frutti acerbi emettono un lattice bianco irritante."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "I fichi secchi erano lo zucchero dei poveri e la scorta dell'inverno nel Sud: infornati con mandorle e scorze, intrecciati in corone, cotti nel vino. Bolliti in acqua davano un decotto dolce per la tosse dei bambini, e il latte dei rami era il rimedio di campagna per le verruche.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Calabria",
+            "testo": "I fichi secchi di Cosenza (DOP) si preparano 'a crocetta' o 'a treccia', ripieni di noci e mandorle."
+          },
+          {
+            "regione": "Puglia",
+            "testo": "Il 'cotto di fichi', sciroppo denso ottenuto dalla lunga cottura dei frutti, dolcificava i dolci natalizi."
+          },
+          {
+            "regione": "Tutta Italia",
+            "testo": "Una goccia di lattice sulla verruca, ogni giorno, è uno dei rimedi popolari più diffusi."
+          }
+        ],
+        "curiosita": [
+          "Le foglie di fico erano usate per avvolgere formaggi e pesce da cuocere."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "fico-decotto",
+          "tipo": "Decotto",
+          "titolo": "Decotto di fichi secchi per la tosse",
+          "immagine": "img/preparazioni/infuso-rosso.svg",
+          "parte": "Frutti",
+          "stato": "Essiccati",
+          "dose_popolare": "4–5 fichi secchi in mezzo litro d'acqua",
+          "dose_standard": "circa 60–80 g in 500 ml",
+          "solvente": "Acqua",
+          "temperatura": "Bollore leggero",
+          "procedimento": [
+            {
+              "testo": "Tagliare i fichi a pezzetti."
+            },
+            {
+              "testo": "Metterli in acqua fredda e portare a bollore."
+            },
+            {
+              "testo": "Sobbollire coperto.",
+              "timer_min": 15,
+              "timer_label": "Bollitura"
+            },
+            {
+              "testo": "Filtrare e bere caldo durante la giornata; i fichi cotti si possono mangiare."
+            }
+          ],
+          "conservazione": "In frigorifero, entro 24 ore.",
+          "note_sicurezza": "Dolce e zuccherino: prudenza in chi deve limitare gli zuccheri.",
+          "usi": [
+            "tosse",
+            "mal di gola",
+            "stitichezza"
+          ]
+        },
+        {
+          "id": "fico-latice",
+          "tipo": "Impacco/Cataplasma",
+          "titolo": "Lattice sulle verruche (uso popolare)",
+          "immagine": "img/preparazioni/impacco.svg",
+          "parte": "Lattice dei rami",
+          "stato": "Fresco",
+          "dose_popolare": "Una goccia di lattice",
+          "dose_standard": "una goccia, solo sulla verruca",
+          "solvente": "Nessuno",
+          "temperatura": "Temperatura ambiente",
+          "procedimento": [
+            {
+              "testo": "Proteggere la pelle sana intorno alla verruca con un velo di olio o vaselina."
+            },
+            {
+              "testo": "Spezzare un rametto o un picciolo e far cadere UNA goccia di lattice solo sulla verruca."
+            },
+            {
+              "testo": "Lasciare asciugare, poi coprire con un cerotto. La tradizione lo ripeteva ogni giorno per alcune settimane."
+            }
+          ],
+          "conservazione": "Estemporaneo.",
+          "note_sicurezza": "Il lattice è irritante e, alla luce del sole, può provocare ustioni e macchie scure (fitofotodermatite). Mai su viso, mucose, pelle sana o nei bambini. Una lesione che cambia aspetto va vista dal dermatologo.",
+          "usi": [
+            "verruche"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Il lattice è caustico e fotosensibilizzante: chi pota o raccoglie fichi d'estate dovrebbe usare guanti e maniche lunghe.",
+        "controindicazioni": [
+          "Allergia al lattice di gomma: possibili reazioni crociate."
+        ],
+        "confusioni": [
+          "Nessun sosia pericoloso."
+        ]
+      }
+    },
+    {
+      "id": "melograno",
+      "nome_comune": "Melograno",
+      "nomi_dialettali": [
+        {
+          "nome": "Pomo granato",
+          "area": "nome antico"
+        },
+        {
+          "nome": "Granatu",
+          "area": "Sicilia"
+        }
+      ],
+      "nome_scientifico": "Punica granatum L.",
+      "famiglia": "Lythraceae",
+      "immagine": "img/piante/melograno.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Frutti",
+        "Fiori"
+      ],
+      "regioni": [
+        "Sicilia",
+        "Puglia",
+        "Sardegna",
+        "Tutta Italia"
+      ],
+      "usi_tradizionali": [
+        "diarrea",
+        "gengive",
+        "mal di gola"
+      ],
+      "habitat": {
+        "dove": "Coltivato e talvolta inselvatichito nelle zone calde, nei giardini e lungo le siepi del Centro-Sud.",
+        "periodo_raccolta": "Frutti maturi in ottobre-novembre; la scorza si essicca al sole.",
+        "riconoscimento": [
+          "Arbusto o piccolo albero spinoso.",
+          "Foglie lucide, allungate.",
+          "Fiori rosso-arancio carnosi; frutto tondo con corona, pieno di arilli rossi."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Simbolo di fertilità e abbondanza per i tanti chicchi, il melograno si regalava a Capodanno e alle spose. La scorza del frutto, molto astringente, si faceva bollire come rimedio per la diarrea e per sciacqui delle gengive.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Sud Italia",
+            "testo": "Mangiare chicchi di melograno a Capodanno era augurio di ricchezza."
+          },
+          {
+            "regione": "Tutta Italia",
+            "testo": "La scorza essiccata si conservava in dispensa come rimedio astringente."
+          }
+        ],
+        "curiosita": [
+          "Il nome 'granato' (la pietra preziosa) deriva dal colore dei suoi chicchi."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "melograno-decotto-scorza",
+          "tipo": "Decotto",
+          "titolo": "Decotto di scorza",
+          "immagine": "img/preparazioni/infuso-rosso.svg",
+          "parte": "Scorza del frutto",
+          "stato": "Essiccata",
+          "dose_popolare": "Un pezzo di scorza grande come mezzo palmo per tazza",
+          "dose_standard": "circa 3–5 g in 250 ml",
+          "solvente": "Acqua",
+          "temperatura": "Bollore leggero",
+          "procedimento": [
+            {
+              "testo": "Spezzettare la scorza secca."
+            },
+            {
+              "testo": "Metterla in acqua fredda e portare a bollore."
+            },
+            {
+              "testo": "Sobbollire.",
+              "timer_min": 10,
+              "timer_label": "Bollitura"
+            },
+            {
+              "testo": "Filtrare. Si beveva a piccoli sorsi o si usava tiepido per sciacqui della bocca."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "Usare SOLO la scorza del frutto: corteccia e radice dell'albero sono tossiche. Diarrea persistente o con febbre richiede il medico.",
+          "usi": [
+            "diarrea",
+            "gengive",
+            "mal di gola"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Frutto sicuro; corteccia e radice contengono alcaloidi tossici.",
+        "controindicazioni": [
+          "Il succo può interferire con alcuni farmaci (come il pompelmo, ma in misura minore)."
+        ],
+        "confusioni": [
+          "Nessun sosia pericoloso."
+        ]
+      }
+    },
+    {
+      "id": "castagno",
+      "nome_comune": "Castagno",
+      "nomi_dialettali": [
+        {
+          "nome": "Marrone",
+          "area": "nome delle varietà pregiate a frutto grosso"
+        }
+      ],
+      "nome_scientifico": "Castanea sativa Mill.",
+      "famiglia": "Fagaceae",
+      "immagine": "img/piante/castagno.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Foglie",
+        "Frutti",
+        "Corteccia"
+      ],
+      "regioni": [
+        "Toscana",
+        "Emilia-Romagna",
+        "Piemonte",
+        "Campania",
+        "Calabria",
+        "Appennino"
+      ],
+      "usi_tradizionali": [
+        "tosse",
+        "diarrea",
+        "farina di castagne"
+      ],
+      "habitat": {
+        "dove": "Boschi di media montagna e collina (300–1.000 m) su suoli acidi, spesso piantati e curati dall'uomo (castagneti da frutto).",
+        "periodo_raccolta": "Foglie in estate; frutti (ricci) a ottobre.",
+        "riconoscimento": [
+          "Grande albero dalla corteccia fessurata a spirale.",
+          "Foglie lunghe, lanceolate, con margine a denti acuti regolari.",
+          "Frutti in ricci spinosissimi contenenti 1–3 castagne."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Il castagno è stato per secoli 'l'albero del pane' delle montagne italiane: la farina di castagne sfamava intere vallate. Nelle case si teneva anche un infuso di foglie, usato per la tosse ostinata dei bambini.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Toscana ed Emilia",
+            "testo": "Castagnaccio, necci e polenta dolce di farina di castagne erano il cibo dell'inverno."
+          },
+          {
+            "regione": "Piemonte e Campania",
+            "testo": "Le castagne secche (biancheline, castagne del prete) si conservavano essiccate nei metati, piccoli edifici con il fuoco acceso sotto un graticcio."
+          },
+          {
+            "regione": "Tutta Italia",
+            "testo": "L'infuso di foglie di castagno era un rimedio popolare per la tosse 'convulsa'."
+          }
+        ],
+        "curiosita": [
+          "Il castagno dei Cento Cavalli, sull'Etna, è uno degli alberi più vecchi d'Europa."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "castagno-infuso-foglie",
+          "tipo": "Infuso",
+          "titolo": "Infuso di foglie per la tosse",
+          "immagine": "img/preparazioni/infuso-verde.svg",
+          "parte": "Foglie",
+          "stato": "Essiccate",
+          "dose_popolare": "1 cucchiaio di foglie sbriciolate per tazza",
+          "dose_standard": "2–3 g in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            {
+              "testo": "Versare l'acqua bollente sulla pianta (foglie)."
+            },
+            {
+              "testo": "Coprire con un piattino e lasciare in infusione.",
+              "timer_min": 10,
+              "timer_label": "Infusione"
+            },
+            {
+              "testo": "Filtrare e dolcificare con miele."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "Sapore astringente per i tannini. Tosse persistente nei bambini, o con difficoltà a respirare, va vista dal medico.",
+          "usi": [
+            "tosse"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Foglie e frutti sicuri.",
+        "controindicazioni": [
+          "I tannini possono irritare lo stomaco se assunti in quantità."
+        ],
+        "confusioni": [
+          "PERICOLO: le 'castagne matte' dell'ippocastano sono tossiche. L'ippocastano ha foglie palmate (come una mano aperta) e ricci con poche spine corte; la castagna vera ha una punta e ricci fittamente spinosi."
+        ]
+      }
+    },
+    {
+      "id": "ulivo",
+      "nome_comune": "Ulivo",
+      "nomi_dialettali": [
+        {
+          "nome": "Aulivo",
+          "area": "Toscana (antico)"
+        },
+        {
+          "nome": "Aliva",
+          "area": "Sicilia, Calabria (il frutto)"
+        }
+      ],
+      "nome_scientifico": "Olea europaea L.",
+      "famiglia": "Oleaceae",
+      "immagine": "img/piante/ulivo.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Foglie",
+        "Frutti"
+      ],
+      "regioni": [
+        "Puglia",
+        "Toscana",
+        "Liguria",
+        "Calabria",
+        "Sicilia",
+        "Umbria",
+        "Tutta Italia"
+      ],
+      "usi_tradizionali": [
+        "pressione",
+        "olio",
+        "malocchio",
+        "pelle secca"
+      ],
+      "habitat": {
+        "dove": "Coltivato in tutta l'Italia a clima mediterraneo; l'oleastro (forma selvatica) cresce nella macchia.",
+        "periodo_raccolta": "Foglie tutto l'anno (spesso dalle potature di fine inverno); olive da ottobre a dicembre.",
+        "riconoscimento": [
+          "Albero sempreverde dal tronco contorto.",
+          "Foglie strette e lanceolate, verde-grigio sopra e argentee sotto.",
+          "Frutti (olive) verdi poi neri."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "L'ulivo è la pianta che più di ogni altra definisce il paesaggio e la cultura italiana: olio per cucinare, per le lampade, per i massaggi e per i sacramenti. Il decotto di foglie era un rimedio popolare per 'abbassare la pressione', e nel Sud alcune gocce d'olio nell'acqua servivano a 'leggere' e togliere il malocchio.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Puglia",
+            "testo": "Gli ulivi secolari e monumentali sono tutelati per legge."
+          },
+          {
+            "regione": "Centro-Sud",
+            "testo": "Il rito del malocchio: gocce d'olio versate in un piatto d'acqua, accompagnate da formule segrete tramandate la notte di Natale."
+          },
+          {
+            "regione": "Tutta Italia",
+            "testo": "La Domenica delle Palme si distribuiscono rametti d'ulivo benedetti da conservare in casa."
+          }
+        ],
+        "curiosita": [
+          "L'olio extravergine era usato puro per massaggiare la pelle dei neonati e le mani screpolate."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "ulivo-decotto-foglie",
+          "tipo": "Decotto",
+          "titolo": "Decotto di foglie (uso popolare)",
+          "immagine": "img/preparazioni/infuso-verde.svg",
+          "parte": "Foglie",
+          "stato": "Essiccate",
+          "dose_popolare": "10–15 foglie per tazza",
+          "dose_standard": "circa 3–5 g in 250 ml",
+          "solvente": "Acqua",
+          "temperatura": "Bollore leggero",
+          "procedimento": [
+            {
+              "testo": "Spezzettare le foglie e metterle in acqua fredda."
+            },
+            {
+              "testo": "Portare a bollore e sobbollire.",
+              "timer_min": 15,
+              "timer_label": "Bollitura"
+            },
+            {
+              "testo": "Filtrare. È molto amaro."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "La pressione alta è una condizione da seguire con il medico: il decotto è documentato qui come uso storico e può sommarsi ai farmaci per la pressione e per il diabete.",
+          "usi": [
+            "pressione"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Foglie e olio sicuri.",
+        "controindicazioni": [
+          "Possibile effetto additivo con farmaci antipertensivi e ipoglicemizzanti."
+        ],
+        "confusioni": [
+          "L'oleandro (Nerium oleander), velenosissimo, ha foglie più lunghe, coriacee, verdi su entrambe le facce e in gruppi di 3: non ha la pagina inferiore argentata dell'ulivo."
+        ]
+      }
+    },
+    {
+      "id": "fico-india",
+      "nome_comune": "Fico d'India",
+      "nomi_dialettali": [
+        {
+          "nome": "Ficudinnia",
+          "area": "Sicilia"
+        }
+      ],
+      "nome_scientifico": "Opuntia ficus-indica (L.) Mill.",
+      "famiglia": "Cactaceae",
+      "immagine": "img/piante/fico-india.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Fiori",
+        "Frutti",
+        "Altro"
+      ],
+      "regioni": [
+        "Sicilia",
+        "Calabria",
+        "Sardegna",
+        "Puglia"
+      ],
+      "usi_tradizionali": [
+        "vie urinarie",
+        "diuretico",
+        "contusioni"
+      ],
+      "habitat": {
+        "dove": "Naturalizzato su rupi, muri a secco e terreni aridi del Sud e delle isole; coltivato per i frutti (Etna, San Cono, Santa Margherita di Belice).",
+        "periodo_raccolta": "Fiori a maggio-giugno; frutti da agosto a novembre (i 'bastardoni' tardivi in autunno).",
+        "riconoscimento": [
+          "Pianta succulenta con fusti appiattiti a 'pale' (cladodi).",
+          "Spine e ciuffi di minuscole spine (glochidi) che si staccano al contatto.",
+          "Fiori gialli grandi; frutti ovali giallo-arancio o rossi, spinosi."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Arrivato dalle Americhe, il fico d'India è diventato il simbolo della Sicilia. Dei fiori secchi si faceva una tisana per le vie urinarie e i 'calcoli'; le pale aperte e scaldate erano usate come impacco su botte e gonfiori.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Sicilia",
+            "testo": "La sagra del ficodindia di San Cono e il frutto IGP dell'Etna."
+          },
+          {
+            "regione": "Sicilia e Sud",
+            "testo": "Le pale si usavano come foraggio per gli animali nei mesi secchi e come siepe impenetrabile."
+          }
+        ],
+        "curiosita": [
+          "Mangiarne troppi può bloccare l'intestino per i tanti semi: un detto contadino lo ricorda."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "fico-india-fiori",
+          "tipo": "Infuso",
+          "titolo": "Tisana di fiori",
+          "immagine": "img/preparazioni/infuso-dorato.svg",
+          "parte": "Fiori",
+          "stato": "Essiccati",
+          "dose_popolare": "1 cucchiaio di fiori secchi per tazza",
+          "dose_standard": "2–3 g in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            {
+              "testo": "Versare l'acqua bollente sulla pianta (fiori)."
+            },
+            {
+              "testo": "Coprire con un piattino e lasciare in infusione.",
+              "timer_min": 10,
+              "timer_label": "Infusione"
+            },
+            {
+              "testo": "Filtrare e bere tiepido."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "Bruciore urinario con febbre, sangue nelle urine o dolore al fianco richiede il medico.",
+          "usi": [
+            "vie urinarie",
+            "diuretico"
+          ]
+        },
+        {
+          "id": "fico-india-pala",
+          "tipo": "Impacco/Cataplasma",
+          "titolo": "Impacco di pala aperta",
+          "immagine": "img/preparazioni/impacco.svg",
+          "parte": "Pala (cladodio)",
+          "stato": "Fresca",
+          "dose_popolare": "Una pala giovane",
+          "dose_standard": "una pala di circa 15–20 cm",
+          "solvente": "Nessuno (la polpa mucillaginosa)",
+          "temperatura": "Tiepida",
+          "procedimento": [
+            {
+              "testo": "Con guanti spessi, togliere spine e glochidi raschiando la pala con un coltello."
+            },
+            {
+              "testo": "Tagliarla a metà nello spessore, mostrando la polpa."
+            },
+            {
+              "testo": "Intiepidirla brevemente in forno o su una piastra."
+            },
+            {
+              "testo": "Appoggiare la polpa sulla zona contusa, fissando con un panno.",
+              "timer_min": 20,
+              "timer_label": "Posa"
+            }
+          ],
+          "conservazione": "Estemporaneo.",
+          "note_sicurezza": "I glochidi si infilano nella pelle e sono difficili da togliere: maneggiare sempre con guanti e pinze.",
+          "usi": [
+            "contusioni",
+            "dolori muscolari"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Le spine sottili sono la principale insidia.",
+        "controindicazioni": [
+          "Il frutto in grandi quantità può causare stitichezza per i semi."
+        ],
+        "confusioni": [
+          "Nessun sosia pericoloso."
+        ]
+      }
+    },
+    {
+      "id": "ginepro",
+      "nome_comune": "Ginepro",
+      "nomi_dialettali": [],
+      "nome_scientifico": "Juniperus communis L.",
+      "famiglia": "Cupressaceae",
+      "immagine": "img/piante/ginepro.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Semi/Bacche"
+      ],
+      "regioni": [
+        "Arco alpino",
+        "Appennino",
+        "Trentino-Alto Adige",
+        "Valle d'Aosta"
+      ],
+      "usi_tradizionali": [
+        "digestione",
+        "gonfiore",
+        "selvaggina",
+        "grappa"
+      ],
+      "habitat": {
+        "dove": "Pascoli, brughiere e radure di collina e montagna; forma nana sulle Alpi oltre il limite del bosco.",
+        "periodo_raccolta": "Galbule ('bacche') blu-nere mature in autunno; maturano in 2–3 anni.",
+        "riconoscimento": [
+          "Arbusto o piccolo albero sempreverde.",
+          "Foglie aghiformi pungenti, a gruppi di 3, con una striscia bianca sopra.",
+          "Galbule tonde, blu-nere pruinose."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Le bacche di ginepro aromatizzavano la selvaggina, i crauti e le grappe di montagna. Masticate o in tisana erano un digestivo; i rami bruciati in casa purificavano l'aria nelle stanze dei malati.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Arco alpino",
+            "testo": "La grappa al ginepro e i crauti con bacche sono tradizione delle valli."
+          },
+          {
+            "regione": "Appennino",
+            "testo": "Si bruciavano rametti di ginepro nelle stalle e nelle case per 'cacciare' i cattivi odori e i mali."
+          }
+        ],
+        "curiosita": [
+          "Il nome 'gin' deriva dall'olandese 'jenever', ginepro."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "ginepro-infuso",
+          "tipo": "Infuso",
+          "titolo": "Infuso di bacche pestate",
+          "immagine": "img/preparazioni/infuso-dorato.svg",
+          "parte": "Bacche",
+          "stato": "Essiccate",
+          "dose_popolare": "4–5 bacche schiacciate per tazza",
+          "dose_standard": "1–2 g in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            {
+              "testo": "Versare l'acqua bollente sulla pianta (bacche)."
+            },
+            {
+              "testo": "Coprire con un piattino e lasciare in infusione.",
+              "timer_min": 10,
+              "timer_label": "Infusione"
+            },
+            {
+              "testo": "Filtrare e bere tiepido."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "Non superare qualche settimana di uso (vedi Avvertenze).",
+          "usi": [
+            "digestione",
+            "gonfiore"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Uso breve: dosi alte o prolungate irritano i reni.",
+        "controindicazioni": [
+          "Da evitare in gravidanza e in caso di malattie renali."
+        ],
+        "confusioni": [
+          "PERICOLO: la sabina (Juniperus sabina) è molto tossica; ha foglie a scaglie appressate e odore sgradevole.",
+          "Il ginepro coccolone (Juniperus oxycedrus) ha bacche rosso-brune e due strisce bianche sugli aghi."
+        ]
+      }
+    },
+    {
+      "id": "carrubo",
+      "nome_comune": "Carrubo",
+      "nomi_dialettali": [
+        {
+          "nome": "Carrua",
+          "area": "Sicilia"
+        },
+        {
+          "nome": "Carrubbo",
+          "area": "Puglia"
+        }
+      ],
+      "nome_scientifico": "Ceratonia siliqua L.",
+      "famiglia": "Fabaceae",
+      "immagine": "img/piante/carrubo.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Frutti"
+      ],
+      "regioni": [
+        "Sicilia",
+        "Puglia",
+        "Sardegna",
+        "Calabria"
+      ],
+      "usi_tradizionali": [
+        "diarrea",
+        "tosse",
+        "farina di carrube"
+      ],
+      "habitat": {
+        "dove": "Coltivato e spontaneo nelle zone più calde: monti Iblei (Ragusa), Puglia, Sardegna e coste meridionali.",
+        "periodo_raccolta": "Baccelli bruni maturi in agosto-settembre.",
+        "riconoscimento": [
+          "Grande albero sempreverde dalla chioma ampia.",
+          "Foglie composte da foglioline tonde, coriacee e lucide.",
+          "Frutti: lunghi baccelli marroni, dolci, con semi durissimi."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Le carrube erano mangime per gli animali e dolce per i bambini; in tempo di guerra e di fame erano cibo per tutti. La farina, cotta in acqua, era una pappa contro la diarrea, e un decotto di carrube e fichi secchi si dava per la tosse.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Sicilia",
+            "testo": "Il carrubo segna il paesaggio degli Iblei, tra muri a secco e masserie."
+          },
+          {
+            "regione": "Puglia",
+            "testo": "Le carrube si masticavano come caramelle dai ragazzi di campagna."
+          }
+        ],
+        "curiosita": [
+          "I semi, di peso molto regolare, erano usati come unità di misura per l'oro e le gemme: da qui la parola 'carato'."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "carrubo-pappa",
+          "tipo": "Decotto",
+          "titolo": "Pappa di farina di carrube",
+          "immagine": "img/preparazioni/decotto.svg",
+          "parte": "Polpa dei baccelli (farina)",
+          "stato": "Essiccata e macinata",
+          "dose_popolare": "1 cucchiaio di farina in una tazza d'acqua",
+          "dose_standard": "10–15 g in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Bollore leggero",
+          "procedimento": [
+            {
+              "testo": "Stemperare la farina in acqua fredda senza grumi."
+            },
+            {
+              "testo": "Cuocere mescolando a fuoco basso finché si addensa.",
+              "timer_min": 5,
+              "timer_label": "Cottura"
+            },
+            {
+              "testo": "Lasciare intiepidire e mangiare a cucchiaiate."
+            }
+          ],
+          "conservazione": "Preparare al momento.",
+          "note_sicurezza": "Nella diarrea la cosa più importante è bere molto per non disidratarsi. Nei bambini piccoli e negli anziani, o con febbre e sangue, rivolgersi al medico.",
+          "usi": [
+            "diarrea"
+          ]
+        },
+        {
+          "id": "carrubo-decotto",
+          "tipo": "Decotto",
+          "titolo": "Decotto di carrube e fichi secchi",
+          "immagine": "img/preparazioni/infuso-rosso.svg",
+          "parte": "Baccelli",
+          "stato": "Essiccati",
+          "dose_popolare": "2–3 carrube spezzate e 2 fichi secchi in mezzo litro d'acqua",
+          "dose_standard": "circa 30 g di carrube e 30 g di fichi in 500 ml",
+          "solvente": "Acqua",
+          "temperatura": "Bollore leggero",
+          "procedimento": [
+            {
+              "testo": "Spezzare i baccelli e tagliare i fichi."
+            },
+            {
+              "testo": "Mettere in acqua fredda, portare a bollore e sobbollire.",
+              "timer_min": 20,
+              "timer_label": "Bollitura"
+            },
+            {
+              "testo": "Filtrare e bere caldo durante la giornata."
+            }
+          ],
+          "conservazione": "Frigorifero, 24 ore.",
+          "note_sicurezza": "Molto dolce.",
+          "usi": [
+            "tosse",
+            "mal di gola"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Sicuro.",
+        "controindicazioni": [
+          "La farina riduce l'assorbimento di alcuni farmaci: distanziarli."
+        ],
+        "confusioni": [
+          "Nessun sosia pericoloso."
+        ]
+      }
+    },
+    {
+      "id": "quercia",
+      "nome_comune": "Quercia",
+      "nomi_dialettali": [
+        {
+          "nome": "Rovere / Farnia",
+          "area": "nomi delle specie"
+        },
+        {
+          "nome": "Cerqua",
+          "area": "Centro-Sud"
+        }
+      ],
+      "nome_scientifico": "Quercus robur L.",
+      "famiglia": "Fagaceae",
+      "immagine": "img/piante/quercia.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Corteccia",
+        "Frutti"
+      ],
+      "regioni": [
+        "Tutta Italia",
+        "Pianura Padana",
+        "Appennino"
+      ],
+      "usi_tradizionali": [
+        "gengive",
+        "piedi sudati",
+        "pelle",
+        "lavaggi",
+        "diarrea"
+      ],
+      "habitat": {
+        "dove": "Boschi di pianura e collina; la roverella (Q. pubescens) e il cerro (Q. cerris) sono diffusi in tutto l'Appennino.",
+        "periodo_raccolta": "Corteccia dei rami giovani in primavera.",
+        "riconoscimento": [
+          "Grande albero longevo.",
+          "Foglie lobate con lobi arrotondati.",
+          "Frutti: ghiande in una cupola squamosa."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Albero sacro e della forza, la quercia dava ghiande per i maiali, legno, carbone e tannino per conciare le pelli. La corteccia bollita, molto astringente, serviva per sciacqui delle gengive, lavaggi della pelle e pediluvi per i piedi che sudano.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Centro-Sud",
+            "testo": "Le 'cerque' ai margini dei campi offrivano ombra e ghiande per l'allevamento del maiale allo stato brado."
+          },
+          {
+            "regione": "Tutta Italia",
+            "testo": "In tempi di carestia le ghiande tostate erano un surrogato del caffè."
+          }
+        ],
+        "curiosita": [
+          "La 'quercia delle streghe' di Capannori (Lucca) è uno degli alberi monumentali più famosi d'Italia."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "quercia-decotto",
+          "tipo": "Decotto",
+          "titolo": "Decotto di corteccia per pediluvi e sciacqui",
+          "immagine": "img/preparazioni/decotto.svg",
+          "parte": "Corteccia",
+          "stato": "Essiccata e sminuzzata",
+          "dose_popolare": "2 manciate di corteccia in 1 litro d'acqua (per pediluvio)",
+          "dose_standard": "20–30 g in 1 l d'acqua (per sciacqui: 5 g in 250 ml)",
+          "solvente": "Acqua",
+          "temperatura": "Bollore",
+          "procedimento": [
+            {
+              "testo": "Mettere la corteccia in acqua fredda e lasciarla in ammollo."
+            },
+            {
+              "testo": "Portare a bollore e far bollire.",
+              "timer_min": 15,
+              "timer_label": "Bollitura"
+            },
+            {
+              "testo": "Filtrare e lasciar intiepidire."
+            },
+            {
+              "testo": "Usare per pediluvio, sciacqui delle gengive (senza ingerire) o lavaggi esterni.",
+              "timer_min": 15,
+              "timer_label": "Pediluvio"
+            }
+          ],
+          "conservazione": "Frigorifero, 2–3 giorni.",
+          "note_sicurezza": "Solo uso esterno o per sciacqui. Non su ampie lesioni della pelle. Macchia tessuti e vasche.",
+          "usi": [
+            "piedi sudati",
+            "gengive",
+            "pelle"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Molto ricca di tannini.",
+        "controindicazioni": [
+          "L'uso interno prolungato irrita lo stomaco e riduce l'assorbimento di ferro e farmaci."
+        ],
+        "confusioni": [
+          "Le diverse querce hanno usi analoghi."
+        ]
+      }
+    },
+    {
+      "id": "frassino-manna",
+      "nome_comune": "Frassino da manna",
+      "nomi_dialettali": [
+        {
+          "nome": "Orniello",
+          "area": "nome comune italiano"
+        }
+      ],
+      "nome_scientifico": "Fraxinus ornus L.",
+      "famiglia": "Oleaceae",
+      "immagine": "img/piante/frassino-manna.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Altro"
+      ],
+      "regioni": [
+        "Sicilia"
+      ],
+      "usi_tradizionali": [
+        "stitichezza",
+        "manna",
+        "bambini"
+      ],
+      "habitat": {
+        "dove": "Boschi termofili di collina in tutta Italia; coltivato per la manna solo sulle Madonie, a Castelbuono e Pollina.",
+        "periodo_raccolta": "La manna si ricava d'estate (luglio-agosto) incidendo la corteccia: la linfa cola e si solidifica in 'cannoli' bianchi.",
+        "riconoscimento": [
+          "Albero di 6–10 m.",
+          "Foglie composte da 5–9 foglioline.",
+          "Fiori bianchi, piumosi e profumati in maggio."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "La manna delle Madonie è un'eccezione mondiale: la linfa zuccherina del frassino, raccolta a mano da chi incide la corteccia nelle notti d'estate. Era il lassativo dolce per eccellenza, dato anche ai bambini sciolto nel latte.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Sicilia",
+            "testo": "A Castelbuono e Pollina la raccolta della manna è un sapere tramandato, oggi Presidio Slow Food."
+          },
+          {
+            "regione": "Tutta Italia",
+            "testo": "Fino al Novecento la manna si comprava in farmacia come purgante delicato."
+          }
+        ],
+        "curiosita": [
+          "I 'cannoli' di manna si formano lungo i fili tesi sotto le incisioni."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "manna-latte",
+          "tipo": "Infuso",
+          "titolo": "Manna sciolta nel latte o nell'acqua calda",
+          "immagine": "img/preparazioni/miele.svg",
+          "parte": "Manna (linfa solidificata)",
+          "stato": "Secca (acquistata)",
+          "dose_popolare": "Un 'cannolo' di manna (o 2 cucchiaini di scaglie) in una tazza di latte caldo",
+          "dose_standard": "10–20 g per l'adulto in 200 ml",
+          "solvente": "Latte o acqua",
+          "temperatura": "Caldo, non bollente",
+          "procedimento": [
+            {
+              "testo": "Scaldare il latte o l'acqua."
+            },
+            {
+              "testo": "Sciogliere la manna mescolando."
+            },
+            {
+              "testo": "Bere la sera o al mattino a digiuno."
+            }
+          ],
+          "conservazione": "Preparare al momento; la manna si conserva in barattolo chiuso al riparo dall'umidità.",
+          "note_sicurezza": "Per i bambini la tradizione usava dosi molto più basse: chiedere sempre al pediatra. Non usare in caso di dolore addominale di origine sconosciuta.",
+          "usi": [
+            "stitichezza"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Lassativo osmotico: dosi eccessive danno gonfiore e diarrea.",
+        "controindicazioni": [
+          "Contiene mannitolo: da evitare in caso di intolleranze agli zuccheri (dieta a basso FODMAP)."
+        ],
+        "confusioni": [
+          "Il frassino maggiore (F. excelsior) non produce manna."
+        ]
+      }
+    },
+    {
+      "id": "pino-mugo",
+      "nome_comune": "Pino mugo",
+      "nomi_dialettali": [
+        {
+          "nome": "Mugo / Baranci",
+          "area": "Alpi orientali (Dolomiti)"
+        },
+        {
+          "nome": "Pin mugo",
+          "area": "Trentino"
+        }
+      ],
+      "nome_scientifico": "Pinus mugo Turra",
+      "famiglia": "Pinaceae",
+      "immagine": "img/piante/pino-mugo.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Gemme"
+      ],
+      "regioni": [
+        "Trentino-Alto Adige",
+        "Veneto",
+        "Friuli-Venezia Giulia",
+        "Arco alpino",
+        "Abruzzo"
+      ],
+      "usi_tradizionali": [
+        "tosse",
+        "raffreddore",
+        "naso chiuso",
+        "mugolio"
+      ],
+      "habitat": {
+        "dove": "Forma fitte boscaglie striscianti (mughete) sopra il limite del bosco, tra 1.500 e 2.500 m, sulle Alpi e in Abruzzo (Majella).",
+        "periodo_raccolta": "Gemme (germogli) a maggio-giugno, quando sono lunghe pochi centimetri e ancora tenere.",
+        "riconoscimento": [
+          "Arbusto contorto e strisciante.",
+          "Aghi a coppie, rigidi, verde scuro.",
+          "Piccole pigne simmetriche."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Il 'mugolio' è lo sciroppo resinoso delle Dolomiti, preparato con le gemme del pino mugo e zucchero lasciati al sole; si scioglieva un cucchiaino in acqua calda per la tosse e il raffreddore. I rami servivano per suffumigi balsamici.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Trentino-Alto Adige",
+            "testo": "Il mugolio è oggi un prodotto tipico, venduto nei rifugi e nei negozi delle valli."
+          },
+          {
+            "regione": "Abruzzo",
+            "testo": "Il pino mugo della Majella è una popolazione relitta all'estremo sud della specie."
+          }
+        ],
+        "curiosita": [
+          "I 'baranci' danno il nome a molti toponimi alpini."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "pino-mugo-sciroppo",
+          "tipo": "Miele/Enolito",
+          "titolo": "Mugolio (sciroppo di gemme)",
+          "immagine": "img/preparazioni/sciroppo.svg",
+          "parte": "Gemme",
+          "stato": "Fresche",
+          "dose_popolare": "Un barattolo a strati: una manciata di gemme, una di zucchero, fino all'orlo",
+          "dose_standard": "circa 1 parte di gemme e 1 di zucchero in peso",
+          "solvente": "Zucchero",
+          "temperatura": "Al sole",
+          "procedimento": [
+            {
+              "testo": "Raccogliere poche gemme da molte piante diverse, senza spogliarne nessuna."
+            },
+            {
+              "testo": "In un barattolo di vetro alternare strati di gemme e strati di zucchero, chiudere."
+            },
+            {
+              "testo": "Lasciare al sole per circa 40 giorni, scuotendo ogni tanto: lo zucchero si scioglie in uno sciroppo."
+            },
+            {
+              "testo": "Filtrare. Un cucchiaino in acqua calda o in una tisana."
+            }
+          ],
+          "tempo_totale": "40 giorni",
+          "conservazione": "In barattolo chiuso al buio per 1 anno.",
+          "note_sicurezza": "Molto zuccherino. Raccogliere solo dove è consentito: in molte aree protette è vietato.",
+          "usi": [
+            "tosse",
+            "raffreddore"
+          ]
+        },
+        {
+          "id": "pino-mugo-suffumigi",
+          "tipo": "Infuso",
+          "titolo": "Suffumigi di gemme e aghi",
+          "immagine": "img/preparazioni/decotto.svg",
+          "parte": "Gemme e aghi",
+          "stato": "Freschi o secchi",
+          "dose_popolare": "Una manciata in una pentola d'acqua",
+          "dose_standard": "10–15 g in 1 l d'acqua",
+          "solvente": "Acqua (vapore)",
+          "temperatura": "Acqua appena tolta dal bollore",
+          "procedimento": [
+            {
+              "testo": "Versare gemme e aghi nell'acqua appena bollita, a fuoco spento."
+            },
+            {
+              "testo": "Posare la pentola su un piano stabile."
+            },
+            {
+              "testo": "Respirare il vapore coprendosi con un asciugamano, ad almeno 30 cm di distanza e a occhi chiusi.",
+              "timer_min": 8,
+              "timer_label": "Suffumigi"
+            }
+          ],
+          "conservazione": "Estemporaneo.",
+          "note_sicurezza": "RISCHIO USTIONI: mai con bambini piccoli. Gli oli resinosi possono irritare chi soffre d'asma.",
+          "usi": [
+            "naso chiuso",
+            "raffreddore"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Le resine possono provocare allergie cutanee e respiratorie.",
+        "controindicazioni": [
+          "Prudenza in caso d'asma.",
+          "Specie protetta in diverse regioni: rispettare i divieti di raccolta."
+        ],
+        "confusioni": [
+          "Altri pini (silvestre, cembro) hanno gemme con usi simili."
+        ]
+      }
+    },
+    {
+      "id": "ippocastano",
+      "nome_comune": "Ippocastano",
+      "nomi_dialettali": [
+        {
+          "nome": "Castagno matto / Castagna matta",
+          "area": "Tutta Italia"
+        }
+      ],
+      "nome_scientifico": "Aesculus hippocastanum L.",
+      "famiglia": "Sapindaceae",
+      "immagine": "img/piante/ippocastano.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Corteccia",
+        "Semi/Bacche"
+      ],
+      "regioni": [
+        "Tutta Italia"
+      ],
+      "usi_tradizionali": [
+        "gambe pesanti",
+        "vene",
+        "reumatismi"
+      ],
+      "habitat": {
+        "dove": "Albero ornamentale dei viali, dei parchi e delle piazze, originario dei Balcani.",
+        "periodo_raccolta": "Corteccia dei rami giovani in primavera; semi in autunno.",
+        "riconoscimento": [
+          "Grande albero con gemme grosse e appiccicose.",
+          "Foglie PALMATE, composte da 5–7 foglioline disposte come le dita di una mano.",
+          "Fiori bianchi in pannocchie erette; ricci con poche spine corte, con 1–2 grossi semi lucidi e piatti."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Nelle tasche di molti nonni c'era una 'castagna matta' contro i reumatismi: un amuleto più che un rimedio. La corteccia e i semi, usati solo all'esterno, servivano per bagni e impacchi alle gambe gonfie e pesanti.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Tutta Italia",
+            "testo": "Tenere un seme di ippocastano in tasca o sotto il materasso 'contro i dolori' è una credenza diffusa."
+          },
+          {
+            "regione": "Nord Italia",
+            "testo": "I bambini giocavano con le castagne matte infilate su uno spago."
+          }
+        ],
+        "curiosita": [
+          "Il nome 'hippocastanum' ricorda l'uso dei semi in Oriente per curare la tosse dei cavalli."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "ippocastano-impacco",
+          "tipo": "Impacco/Cataplasma",
+          "titolo": "Impacco di corteccia per le gambe",
+          "immagine": "img/preparazioni/impacco.svg",
+          "parte": "Corteccia",
+          "stato": "Essiccata",
+          "dose_popolare": "1 manciata di corteccia in un litro d'acqua",
+          "dose_standard": "20 g in 1 l d'acqua",
+          "solvente": "Acqua",
+          "temperatura": "Freddo o appena tiepido",
+          "procedimento": [
+            {
+              "testo": "Far bollire la corteccia nell'acqua.",
+              "timer_min": 15,
+              "timer_label": "Bollitura"
+            },
+            {
+              "testo": "Lasciar raffreddare completamente e filtrare."
+            },
+            {
+              "testo": "Bagnare dei teli di cotone, strizzarli e avvolgere le gambe dal basso verso l'alto, con le gambe sollevate.",
+              "timer_min": 20,
+              "timer_label": "Posa"
+            }
+          ],
+          "conservazione": "Frigorifero, 2–3 giorni.",
+          "note_sicurezza": "SOLO USO ESTERNO. Gonfiore improvviso di una sola gamba, con dolore o calore, va visto subito dal medico (possibile trombosi).",
+          "usi": [
+            "gambe pesanti",
+            "vene"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "SEMI, corteccia e foglie sono TOSSICI se ingeriti (vomito, diarrea, disturbi gravi nei bambini).",
+        "controindicazioni": [
+          "Mai uso interno casalingo.",
+          "Tenere i semi lontano dai bambini, che li scambiano per castagne."
+        ],
+        "confusioni": [
+          "PERICOLO: confusione con le castagne vere. La castagna commestibile ha una punta (la 'torcia') e sta in un riccio fittamente spinoso; il seme dell'ippocastano è tondo, senza punta, e il riccio ha poche spine corte."
+        ]
+      }
+    },
+    {
+      "id": "equiseto",
+      "nome_comune": "Equiseto",
+      "nomi_dialettali": [
+        {
+          "nome": "Coda cavallina",
+          "area": "nome popolare diffuso"
+        }
+      ],
+      "nome_scientifico": "Equisetum arvense L.",
+      "famiglia": "Equisetaceae",
+      "immagine": "img/piante/equiseto.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Altro"
+      ],
+      "regioni": [
+        "Tutta Italia"
+      ],
+      "usi_tradizionali": [
+        "capelli",
+        "unghie",
+        "diuretico",
+        "pentole"
+      ],
+      "habitat": {
+        "dove": "Terreni umidi, argini, fossi, bordi di campi e massicciate ferroviarie.",
+        "periodo_raccolta": "Fusti sterili verdi in estate (maggio-luglio).",
+        "riconoscimento": [
+          "In primavera spuntano fusti fertili bruni con una 'pigna' in cima.",
+          "Poi compaiono fusti sterili verdi, cavi, con verticilli regolari di rametti sottili: sembrano piccole code di cavallo.",
+          "Al tatto sono ruvidi per la silice."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Ruvido di silice, l'equiseto era la paglietta delle massaie, usata per lucidare peltri e pentole. Nella tradizione il decotto si usava per rinforzare capelli e unghie e come diuretico.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Tutta Italia",
+            "testo": "Un mazzetto di equiseto serviva a pulire stoviglie e utensili."
+          },
+          {
+            "regione": "Nord Italia",
+            "testo": "I giovani germogli fertili si mangiavano un tempo fritti o in frittata."
+          }
+        ],
+        "curiosita": [
+          "Gli equiseti sono 'fossili viventi': loro parenti giganti formavano foreste nel Carbonifero."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "equiseto-decotto",
+          "tipo": "Decotto",
+          "titolo": "Decotto di fusti sterili",
+          "immagine": "img/preparazioni/infuso-verde.svg",
+          "parte": "Fusti sterili verdi",
+          "stato": "Essiccati",
+          "dose_popolare": "1 cucchiaio di fusti sminuzzati per tazza grande",
+          "dose_standard": "2–3 g in 250 ml",
+          "solvente": "Acqua",
+          "temperatura": "Bollore prolungato",
+          "procedimento": [
+            {
+              "testo": "Mettere i fusti in acqua fredda."
+            },
+            {
+              "testo": "Portare a bollore e far bollire a fuoco basso (serve a estrarre la silice).",
+              "timer_min": 20,
+              "timer_label": "Bollitura"
+            },
+            {
+              "testo": "Filtrare."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "Non prolungare l'uso oltre qualche settimana.",
+          "usi": [
+            "capelli",
+            "unghie",
+            "diuretico"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Contiene un enzima che distrugge la vitamina B1: uso prolungato sconsigliato.",
+        "controindicazioni": [
+          "Da evitare in caso di edemi da insufficienza cardiaca o renale.",
+          "Può far perdere potassio, soprattutto insieme a diuretici."
+        ],
+        "confusioni": [
+          "PERICOLO: l'equiseto palustre (Equisetum palustre) è tossico per uomo e bestiame. Ha il primo internodo dei rametti PIÙ CORTO della guaina del fusto; nell'arvense è più lungo."
+        ]
+      }
+    },
+    {
+      "id": "gramigna",
+      "nome_comune": "Gramigna",
+      "nomi_dialettali": [
+        {
+          "nome": "Gramegna",
+          "area": "Nord Italia"
+        },
+        {
+          "nome": "Gramigna dei medici",
+          "area": "nome degli speziali"
+        }
+      ],
+      "nome_scientifico": "Elymus repens (L.) Gould",
+      "famiglia": "Poaceae",
+      "immagine": "img/piante/gramigna.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Radici"
+      ],
+      "regioni": [
+        "Tutta Italia"
+      ],
+      "usi_tradizionali": [
+        "vie urinarie",
+        "diuretico",
+        "cistite"
+      ],
+      "habitat": {
+        "dove": "Infestante tenacissima di campi, orti e incolti in tutta Italia.",
+        "periodo_raccolta": "Rizomi in primavera o autunno, durante la lavorazione della terra.",
+        "riconoscimento": [
+          "Graminacea perenne alta 30–100 cm.",
+          "Lunghi rizomi bianco-giallastri, sottili e nodosi, che strisciano sotto terra.",
+          "Spiga piatta con spighette alternate."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Odiata dai contadini come erbaccia impossibile da estirpare, la gramigna era però la 'tisana dei reni' della tradizione: con i suoi rizomi lavati si preparava un decotto per bruciori e infiammazioni delle vie urinarie.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Tutta Italia",
+            "testo": "I rizomi estirpati dall'orto si lavavano e si mettevano a seccare invece di buttarli."
+          },
+          {
+            "regione": "Campagne",
+            "testo": "I cani e i gatti mangiano la gramigna per purgarsi: da qui una delle sue fame popolari."
+          }
+        ],
+        "curiosita": [
+          "'Attaccarsi come la gramigna' è un modo di dire per chi non si lascia scacciare."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "gramigna-decotto",
+          "tipo": "Decotto",
+          "titolo": "Decotto di rizomi",
+          "immagine": "img/preparazioni/infuso-dorato.svg",
+          "parte": "Rizomi",
+          "stato": "Essiccati o freschi",
+          "dose_popolare": "1 cucchiaio di rizomi tagliuzzati per tazza grande",
+          "dose_standard": "5 g in 250 ml",
+          "solvente": "Acqua",
+          "temperatura": "Bollore leggero",
+          "procedimento": [
+            {
+              "testo": "Lavare bene i rizomi e tagliarli a pezzetti."
+            },
+            {
+              "testo": "Metterli in acqua fredda, portare a bollore, buttare questa prima acqua (toglie il sapore amaro, come si faceva tradizionalmente)."
+            },
+            {
+              "testo": "Coprire con acqua fresca e far sobbollire.",
+              "timer_min": 10,
+              "timer_label": "Bollitura"
+            },
+            {
+              "testo": "Filtrare e bere durante la giornata."
+            }
+          ],
+          "conservazione": "Frigorifero, 24 ore.",
+          "note_sicurezza": "Bruciore urinario con febbre, sangue nelle urine, dolore al fianco o in gravidanza richiede il medico.",
+          "usi": [
+            "vie urinarie",
+            "diuretico"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Considerata sicura.",
+        "controindicazioni": [
+          "Da evitare in caso di edemi da insufficienza cardiaca o renale."
+        ],
+        "confusioni": [
+          "La gramigna rossa (Cynodon dactylon) ha usi simili nel Sud."
+        ]
+      }
+    },
+    {
+      "id": "mais",
+      "nome_comune": "Mais (stigmi)",
+      "nomi_dialettali": [
+        {
+          "nome": "Barbe di granturco",
+          "area": "nome popolare diffuso"
+        },
+        {
+          "nome": "Formenton / Meliga",
+          "area": "Veneto / Piemonte (la pianta)"
+        }
+      ],
+      "nome_scientifico": "Zea mays L.",
+      "famiglia": "Poaceae",
+      "immagine": "img/piante/mais.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Altro"
+      ],
+      "regioni": [
+        "Veneto",
+        "Lombardia",
+        "Friuli-Venezia Giulia",
+        "Pianura Padana"
+      ],
+      "usi_tradizionali": [
+        "vie urinarie",
+        "diuretico",
+        "polenta"
+      ],
+      "habitat": {
+        "dove": "Coltivato in tutta la Pianura Padana e in molte altre zone.",
+        "periodo_raccolta": "Stigmi ('barbe') a luglio-agosto, quando la pannocchia è ancora verde e le barbe sono chiare.",
+        "riconoscimento": [
+          "Grande graminacea annuale.",
+          "Pannocchie avvolte in brattee verdi, da cui escono lunghi filamenti setosi (gli stigmi).",
+          "In cima alla pianta il pennacchio dei fiori maschili."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Il granturco è la pianta della polenta, che per secoli ha sfamato il Nord Italia. Nulla della pianta si buttava: le brattee riempivano i materassi ('paion'), i tutoli si bruciavano, e le barbe essiccate davano una tisana diuretica per le vie urinarie.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Veneto e Friuli",
+            "testo": "Le brattee secche ('scartòssi') riempivano i pagliericci e servivano per intrecciare borse e sporte."
+          },
+          {
+            "regione": "Pianura Padana",
+            "testo": "La 'scartocciatura' delle pannocchie era un lavoro collettivo serale, con canti e racconti."
+          }
+        ],
+        "curiosita": [
+          "La pellagra, malattia della povertà legata a una dieta di sola polenta, fu molto diffusa nell'Ottocento."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "mais-infuso",
+          "tipo": "Infuso",
+          "titolo": "Tisana di barbe di mais",
+          "immagine": "img/preparazioni/infuso-dorato.svg",
+          "parte": "Stigmi",
+          "stato": "Essiccati",
+          "dose_popolare": "1 cucchiaio di barbe sminuzzate per tazza",
+          "dose_standard": "2–3 g in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            {
+              "testo": "Versare l'acqua bollente sulla pianta (stigmi)."
+            },
+            {
+              "testo": "Coprire con un piattino e lasciare in infusione.",
+              "timer_min": 10,
+              "timer_label": "Infusione"
+            },
+            {
+              "testo": "Filtrare e bere tiepido."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "Usare barbe di mais non trattato. Bruciore urinario con febbre o sangue richiede il medico.",
+          "usi": [
+            "vie urinarie",
+            "diuretico"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Sicuro.",
+        "controindicazioni": [
+          "Prudenza insieme a farmaci diuretici (perdita di potassio)."
+        ],
+        "confusioni": [
+          "Nessun sosia pericoloso."
+        ]
+      }
+    },
+    {
+      "id": "borragine",
+      "nome_comune": "Borragine",
+      "nomi_dialettali": [
+        {
+          "nome": "Vurrània",
+          "area": "Sicilia"
+        }
+      ],
+      "nome_scientifico": "Borago officinalis L.",
+      "famiglia": "Boraginaceae",
+      "immagine": "img/piante/borragine.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Fiori",
+        "Foglie"
+      ],
+      "regioni": [
+        "Liguria",
+        "Campania",
+        "Sicilia",
+        "Calabria",
+        "Tutta Italia"
+      ],
+      "usi_tradizionali": [
+        "tosse",
+        "febbre",
+        "raffreddore",
+        "ravioli",
+        "preboggion"
+      ],
+      "habitat": {
+        "dove": "Incolti, orti, bordi dei campi, soprattutto vicino al mare, dal Nord al Sud.",
+        "periodo_raccolta": "Foglie giovani in primavera; fiori da aprile a luglio.",
+        "riconoscimento": [
+          "Pianta annuale alta 30–60 cm, tutta coperta di peli ispidi e pungenti.",
+          "Foglie ovali, rugose, ruvide al tatto.",
+          "Fiori a stella azzurro intenso con un cono di antere nere al centro."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "In Liguria la borragine è l'erba principale del 'preboggion', il mazzo di erbe selvatiche per ripieni di ravioli e torte. I fiori azzurri si mettevano in infusione per tosse e raffreddore, e la tisana calda si beveva per sudare durante le febbri.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Liguria",
+            "testo": "Pansoti, torte di verdura e frittelle con borragine e preboggion."
+          },
+          {
+            "regione": "Campania e Sicilia",
+            "testo": "Le foglie lessate o in pastella fanno parte della cucina delle erbe di campo."
+          }
+        ],
+        "curiosita": [
+          "Il detto latino 'ego borago gaudia semper ago' (io, borragine, porto sempre allegria) celebrava la sua fama di erba del buonumore."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "borragine-infuso",
+          "tipo": "Infuso",
+          "titolo": "Tisana di fiori per sudare",
+          "immagine": "img/preparazioni/infuso-viola.svg",
+          "parte": "Fiori",
+          "stato": "Essiccati",
+          "dose_popolare": "1 cucchiaino di fiori per tazza",
+          "dose_standard": "1–1,5 g in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            {
+              "testo": "Versare l'acqua bollente sulla pianta (fiori)."
+            },
+            {
+              "testo": "Coprire con un piattino e lasciare in infusione.",
+              "timer_min": 10,
+              "timer_label": "Infusione"
+            },
+            {
+              "testo": "Filtrare con cura (i peli irritano la gola) e bere calda."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "Uso solo occasionale (vedi Avvertenze).",
+          "usi": [
+            "tosse",
+            "febbre",
+            "raffreddore"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Contiene alcaloidi pirrolizidinici, tossici per il fegato in caso di uso regolare e prolungato.",
+        "controindicazioni": [
+          "Non usare in gravidanza, allattamento, nei bambini e in caso di malattie del fegato.",
+          "Il consumo come verdura cotta è tradizionale ma va mantenuto occasionale."
+        ],
+        "confusioni": [
+          "PERICOLO MORTALE: la mandragora (Mandragora autumnalis) forma rosette simili in inverno e ha causato avvelenamenti gravi in Italia, venduta per errore come borragine o spinacio. La mandragora ha foglie lisce, lucide e senza peli; la borragine è ruvida e pelosa.",
+          "Anche le rosette giovani di digitale possono confondersi: ha foglie morbide e vellutate."
+        ]
+      }
+    },
+    {
+      "id": "cipolla",
+      "nome_comune": "Cipolla",
+      "nomi_dialettali": [
+        {
+          "nome": "Cipuddra",
+          "area": "Sicilia, Calabria"
+        },
+        {
+          "nome": "Seola",
+          "area": "Veneto"
+        }
+      ],
+      "nome_scientifico": "Allium cepa L.",
+      "famiglia": "Amaryllidaceae",
+      "immagine": "img/piante/cipolla.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Bulbi/Tuberi"
+      ],
+      "regioni": [
+        "Calabria",
+        "Toscana",
+        "Tutta Italia"
+      ],
+      "usi_tradizionali": [
+        "tosse",
+        "foruncoli",
+        "geloni",
+        "sciroppo"
+      ],
+      "habitat": {
+        "dove": "Coltivata in tutti gli orti d'Italia; famose la rossa di Tropea, la cipolla di Certaldo e la ramata di Montoro.",
+        "periodo_raccolta": "Bulbi in estate.",
+        "riconoscimento": [
+          "Pianta bulbosa con foglie cave e cilindriche.",
+          "Bulbo a tuniche sovrapposte.",
+          "Fiori bianchi in un'ombrella sferica in cima a uno stelo cavo."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "La cipolla era la medicina della cucina: lo sciroppo di cipolla e zucchero per la tosse dei bambini, la cipolla cotta calda sopra i foruncoli per 'farli maturare', e mezza cipolla strofinata sulla pelle punta da insetti o sui geloni.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Calabria",
+            "testo": "La cipolla rossa di Tropea, dolce, si mangia anche cruda e nelle marmellate."
+          },
+          {
+            "regione": "Toscana",
+            "testo": "Certaldo ha la cipolla nello stemma, e la carabaccia è un'antica zuppa di cipolle."
+          },
+          {
+            "regione": "Tutta Italia",
+            "testo": "Lo sciroppo di cipolla ricavato con lo zucchero durante la notte è uno dei rimedi casalinghi più ricordati."
+          }
+        ],
+        "curiosita": [
+          "Si diceva che tagliare una cipolla e lasciarla in una stanza 'assorbisse' i malanni."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "cipolla-sciroppo",
+          "tipo": "Miele/Enolito",
+          "titolo": "Sciroppo di cipolla e zucchero",
+          "immagine": "img/preparazioni/sciroppo.svg",
+          "parte": "Bulbo",
+          "stato": "Fresco",
+          "dose_popolare": "1 cipolla affettata e 2–3 cucchiai di zucchero (o miele)",
+          "dose_standard": "circa 150 g di cipolla e 40 g di zucchero",
+          "solvente": "Zucchero o miele",
+          "temperatura": "A temperatura ambiente",
+          "procedimento": [
+            {
+              "testo": "Affettare la cipolla a rondelle sottili."
+            },
+            {
+              "testo": "In una ciotola alternare strati di cipolla e di zucchero (o miele), coprire."
+            },
+            {
+              "testo": "Lasciare riposare 8–12 ore (una notte): si forma un liquido denso."
+            },
+            {
+              "testo": "Filtrare e prendere un cucchiaino più volte al giorno."
+            }
+          ],
+          "tempo_totale": "8–12 ore",
+          "conservazione": "In frigorifero, 2–3 giorni.",
+          "note_sicurezza": "Con il miele: non sotto i 12 mesi di età. Tosse persistente, con febbre alta o fatica a respirare richiede il medico.",
+          "usi": [
+            "tosse"
+          ]
+        },
+        {
+          "id": "cipolla-cataplasma",
+          "tipo": "Impacco/Cataplasma",
+          "titolo": "Cipolla cotta sui foruncoli",
+          "immagine": "img/preparazioni/impacco.svg",
+          "parte": "Bulbo",
+          "stato": "Fresco",
+          "dose_popolare": "Mezza cipolla",
+          "dose_standard": "circa 50 g",
+          "solvente": "Nessuno (cottura al forno o in padella)",
+          "temperatura": "Tiepida",
+          "procedimento": [
+            {
+              "testo": "Cuocere mezza cipolla al forno o in padella finché è morbida.",
+              "timer_min": 15,
+              "timer_label": "Cottura"
+            },
+            {
+              "testo": "Lasciarla intiepidire e PROVARE la temperatura sul polso."
+            },
+            {
+              "testo": "Appoggiare uno strato di cipolla sul foruncolo, fermarlo con una garza.",
+              "timer_min": 30,
+              "timer_label": "Posa"
+            }
+          ],
+          "conservazione": "Estemporaneo.",
+          "note_sicurezza": "Non spremere i foruncoli. Foruncoli sul viso, grandi, con febbre o striature rosse attorno vanno visti dal medico.",
+          "usi": [
+            "foruncoli"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Sicura.",
+        "controindicazioni": [
+          "Può irritare la pelle sensibile e gli occhi."
+        ],
+        "confusioni": [
+          "Nessun sosia pericoloso."
+        ]
+      }
+    },
+    {
+      "id": "patata",
+      "nome_comune": "Patata",
+      "nomi_dialettali": [
+        {
+          "nome": "Pomi de tera",
+          "area": "Trentino"
+        }
+      ],
+      "nome_scientifico": "Solanum tuberosum L.",
+      "famiglia": "Solanaceae",
+      "immagine": "img/piante/patata.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Bulbi/Tuberi"
+      ],
+      "regioni": [
+        "Tutta Italia"
+      ],
+      "usi_tradizionali": [
+        "mal di testa",
+        "scottature",
+        "occhi gonfi",
+        "fette di patata"
+      ],
+      "habitat": {
+        "dove": "Coltivata ovunque, specie in montagna e nelle pianure del Nord e del Centro.",
+        "periodo_raccolta": "Tuberi in estate e autunno.",
+        "riconoscimento": [
+          "Pianta erbacea annuale.",
+          "Foglie composte.",
+          "Fiori bianchi o lilla con antere gialle; bacche verdi tossiche."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Le fette di patata cruda erano il 'ghiaccio' delle case contadine: appoggiate sulla fronte per il mal di testa, sulle piccole scottature della cucina e sulle palpebre gonfie al mattino.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Tutta Italia",
+            "testo": "Fette di patata sulla fronte fermate da un fazzoletto: un'immagine dei rimedi delle nonne."
+          },
+          {
+            "regione": "Arco alpino e Appennino",
+            "testo": "La patata divenne cibo di base nell'Ottocento, sostituendo spesso castagne e cereali."
+          }
+        ],
+        "curiosita": [
+          "In Trentino si diceva 'pomi de tera', come il francese 'pomme de terre'."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "patata-fette",
+          "tipo": "Impacco/Cataplasma",
+          "titolo": "Fette di patata cruda",
+          "immagine": "img/preparazioni/impacco.svg",
+          "parte": "Tubero",
+          "stato": "Fresco",
+          "dose_popolare": "Qualche fetta sottile di patata cruda",
+          "dose_standard": "2–3 fette",
+          "solvente": "Nessuno",
+          "temperatura": "Fresca (anche tenuta in frigorifero)",
+          "procedimento": [
+            {
+              "testo": "Lavare e sbucciare una patata, scartando le parti verdi e i germogli."
+            },
+            {
+              "testo": "Tagliarla a fette sottili."
+            },
+            {
+              "testo": "Appoggiarle sulla fronte, sulla piccola scottatura o sulle palpebre chiuse, cambiandole quando si scaldano.",
+              "timer_min": 15,
+              "timer_label": "Posa"
+            }
+          ],
+          "conservazione": "Estemporaneo.",
+          "note_sicurezza": "Solo su piccole scottature arrossate, senza bolle aperte. Scottature estese, con bolle o su viso e mani vanno sempre fatte vedere al medico; il primo soccorso resta l'acqua corrente fresca.",
+          "usi": [
+            "mal di testa",
+            "scottature",
+            "occhi stanchi"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Le parti verdi della buccia, i germogli, le foglie e le bacche contengono solanina, tossica.",
+        "controindicazioni": [
+          "Non usare patate verdi o germogliate."
+        ],
+        "confusioni": [
+          "Le bacche della patata, verdi e rotonde, sono velenose e non vanno confuse con pomodorini."
+        ]
+      }
+    },
+    {
+      "id": "cavolo",
+      "nome_comune": "Cavolo",
+      "nomi_dialettali": [
+        {
+          "nome": "Verza / Cappuccio",
+          "area": "nomi delle varietà"
+        }
+      ],
+      "nome_scientifico": "Brassica oleracea L.",
+      "famiglia": "Brassicaceae",
+      "immagine": "img/piante/cavolo.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Foglie"
+      ],
+      "regioni": [
+        "Tutta Italia",
+        "Lombardia",
+        "Toscana"
+      ],
+      "usi_tradizionali": [
+        "dolori articolari",
+        "contusioni",
+        "impacco di foglie"
+      ],
+      "habitat": {
+        "dove": "Coltivato in tutti gli orti in molte varietà (verza, cappuccio, cavolo nero); la forma selvatica cresce sulle scogliere del Mediterraneo.",
+        "periodo_raccolta": "Tutto l'inverno; il gelo rende le foglie più tenere e dolci.",
+        "riconoscimento": [
+          "Foglie grandi, spesse, cerose.",
+          "Fiori gialli a 4 petali in croce."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Il cavolo era 'il medico dei poveri' fin dai tempi di Catone il Censore, che lo lodava come rimedio per tutto. Nelle campagne le foglie schiacciate e intiepidite si avvolgevano attorno alle ginocchia e alle articolazioni doloranti durante la notte.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Toscana",
+            "testo": "Il cavolo nero è l'anima della ribollita."
+          },
+          {
+            "regione": "Lombardia",
+            "testo": "La cassoeula, piatto invernale con verza e carne di maiale."
+          }
+        ],
+        "curiosita": [
+          "Catone il Censore dedicò al cavolo un lungo elogio nel suo trattato sull'agricoltura."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "cavolo-impacco",
+          "tipo": "Impacco/Cataplasma",
+          "titolo": "Foglie di cavolo sulle articolazioni",
+          "immagine": "img/preparazioni/impacco.svg",
+          "parte": "Foglie",
+          "stato": "Fresche",
+          "dose_popolare": "2–3 foglie grandi di verza",
+          "dose_standard": "quante bastano a coprire la zona",
+          "solvente": "Nessuno",
+          "temperatura": "Tiepide",
+          "procedimento": [
+            {
+              "testo": "Lavare le foglie e togliere la costola centrale più dura."
+            },
+            {
+              "testo": "Passarle con il mattarello finché esce un po' di succo."
+            },
+            {
+              "testo": "Intiepidirle brevemente con il ferro da stiro tiepido (attraverso un panno) o sul termosifone."
+            },
+            {
+              "testo": "Avvolgerle attorno all'articolazione e fissarle con una benda.",
+              "timer_min": 60,
+              "timer_label": "Posa"
+            }
+          ],
+          "conservazione": "Estemporaneo.",
+          "note_sicurezza": "Non applicare su pelle lesa. Un'articolazione gonfia, calda e arrossata, o dopo un trauma, va vista dal medico.",
+          "usi": [
+            "dolori articolari",
+            "contusioni"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Sicuro.",
+        "controindicazioni": [
+          "Possibili irritazioni cutanee con applicazioni prolungate."
+        ],
+        "confusioni": [
+          "Nessun sosia pericoloso negli orti."
+        ]
+      }
+    },
+    {
+      "id": "elicriso",
+      "nome_comune": "Elicriso",
+      "nomi_dialettali": [
+        {
+          "nome": "Uscradeddu",
+          "area": "Sardegna"
+        }
+      ],
+      "nome_scientifico": "Helichrysum italicum (Roth) G.Don",
+      "famiglia": "Asteraceae",
+      "immagine": "img/piante/elicriso.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Sommità",
+        "Fiori"
+      ],
+      "regioni": [
+        "Sardegna",
+        "Toscana",
+        "Liguria",
+        "Sicilia"
+      ],
+      "usi_tradizionali": [
+        "tosse",
+        "pelle",
+        "screpolature"
+      ],
+      "habitat": {
+        "dove": "Garighe, dune, rupi e terreni aridi e sassosi vicino al mare; tipico dell'Isola d'Elba, della Sardegna e delle coste tirreniche.",
+        "periodo_raccolta": "Sommità fiorite a giugno-luglio.",
+        "riconoscimento": [
+          "Piccolo arbusto argentato, alto 20–50 cm.",
+          "Foglie strette, lineari, grigio-argentee.",
+          "Fiori giallo oro in piccoli capolini secchi che non appassiscono, con un forte odore di curry."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "L'elicriso profuma le estati delle isole con il suo odore di curry e liquirizia. I fiori secchi, che non perdono colore, si mettevano negli armadi e nei mazzi per la Madonna; l'infuso si beveva per la tosse e l'oleolito si usava sulla pelle screpolata dal sole e dal vento.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Sardegna",
+            "testo": "I mazzi di elicriso secco ornavano le case e le chiese nelle feste estive."
+          },
+          {
+            "regione": "Isola d'Elba e Toscana",
+            "testo": "L'elicriso è tra le piante simbolo della macchia costiera."
+          }
+        ],
+        "curiosita": [
+          "Il nome viene dal greco 'sole d'oro'."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "elicriso-infuso",
+          "tipo": "Infuso",
+          "titolo": "Infuso di sommità fiorite",
+          "immagine": "img/preparazioni/infuso-dorato.svg",
+          "parte": "Sommità fiorite",
+          "stato": "Essiccate",
+          "dose_popolare": "1 cucchiaino per tazza",
+          "dose_standard": "1,5 g in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            {
+              "testo": "Versare l'acqua bollente sulla pianta (sommità fiorite)."
+            },
+            {
+              "testo": "Coprire con un piattino e lasciare in infusione.",
+              "timer_min": 10,
+              "timer_label": "Infusione"
+            },
+            {
+              "testo": "Filtrare e bere tiepido."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "",
+          "usi": [
+            "tosse"
+          ]
+        },
+        {
+          "id": "elicriso-oleolito",
+          "tipo": "Oleolito",
+          "titolo": "Oleolito di elicriso",
+          "immagine": "img/preparazioni/oleolito-giallo.svg",
+          "parte": "Sommità fiorite",
+          "stato": "Essiccate",
+          "dose_popolare": "Un barattolo riempito a metà, colmato d'olio",
+          "dose_standard": "1 parte di pianta secca ogni 5 di olio",
+          "solvente": "Olio extravergine d'oliva",
+          "temperatura": "Al buio",
+          "procedimento": [
+            {
+              "testo": "Coprire le sommità secche con olio."
+            },
+            {
+              "testo": "Lasciare macerare 3 settimane al buio, agitando ogni giorno."
+            },
+            {
+              "testo": "Filtrare e conservare in vetro scuro."
+            }
+          ],
+          "tempo_totale": "21 giorni",
+          "conservazione": "Al buio, entro 12 mesi.",
+          "note_sicurezza": "Solo uso esterno; provare prima su una piccola zona.",
+          "usi": [
+            "pelle secca",
+            "screpolature"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Considerato sicuro.",
+        "controindicazioni": [
+          "Allergie in chi è sensibile alle Asteraceae."
+        ],
+        "confusioni": [
+          "La santolina, anch'essa grigia e aromatica, ha capolini sferici senza le brattee dorate."
+        ]
+      }
+    },
+    {
+      "id": "origano",
+      "nome_comune": "Origano",
+      "nomi_dialettali": [
+        {
+          "nome": "Riganu",
+          "area": "Sicilia, Calabria"
+        }
+      ],
+      "nome_scientifico": "Origanum vulgare L.",
+      "famiglia": "Lamiaceae",
+      "immagine": "img/piante/origano.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Sommità",
+        "Foglie"
+      ],
+      "regioni": [
+        "Sicilia",
+        "Calabria",
+        "Puglia",
+        "Campania"
+      ],
+      "usi_tradizionali": [
+        "tosse",
+        "digestione",
+        "gonfiore",
+        "cucina"
+      ],
+      "habitat": {
+        "dove": "Pendii aridi, garighe, margini di boschi e pascoli soleggiati; nel Sud cresce la sottospecie più aromatica (O. vulgare subsp. viridulum).",
+        "periodo_raccolta": "Sommità fiorite in piena estate, legate a mazzi e seccate all'ombra.",
+        "riconoscimento": [
+          "Pianta perenne alta 30–60 cm, aromatica.",
+          "Foglie ovali, piccole, opposte.",
+          "Fiori rosa o bianchi in piccoli glomeruli con brattee porporine."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Nel Sud i mazzi di origano appesi a seccare sono un'immagine dell'estate. Oltre che sulla pizza e nei condimenti, l'origano si metteva in infusione per la tosse e per la pancia gonfia.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Sicilia",
+            "testo": "Il 'riganu' selvatico dei Nebrodi e degli Iblei è tra i più aromatici del Mediterraneo."
+          },
+          {
+            "regione": "Puglia e Campania",
+            "testo": "L'origano è irrinunciabile su pizza, bruschette e nel condimento delle olive."
+          }
+        ],
+        "curiosita": [
+          "Il nome deriva dal greco 'gioia della montagna'."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "origano-infuso",
+          "tipo": "Infuso",
+          "titolo": "Infuso di origano",
+          "immagine": "img/preparazioni/infuso-verde.svg",
+          "parte": "Sommità",
+          "stato": "Essiccate",
+          "dose_popolare": "1 cucchiaino per tazza",
+          "dose_standard": "1–2 g in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            {
+              "testo": "Versare l'acqua bollente sulla pianta (sommità)."
+            },
+            {
+              "testo": "Coprire con un piattino e lasciare in infusione.",
+              "timer_min": 10,
+              "timer_label": "Infusione"
+            },
+            {
+              "testo": "Filtrare e dolcificare con miele."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "",
+          "usi": [
+            "tosse",
+            "digestione",
+            "gonfiore"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Sicuro alle dosi alimentari; l'olio essenziale è molto irritante.",
+        "controindicazioni": [
+          "Dosi elevate sconsigliate in gravidanza."
+        ],
+        "confusioni": [
+          "La maggiorana (Origanum majorana) è parente stretta con usi simili."
+        ]
+      }
+    },
+    {
+      "id": "viola",
+      "nome_comune": "Viola mammola",
+      "nomi_dialettali": [
+        {
+          "nome": "Viola marzola",
+          "area": "Centro Italia"
+        },
+        {
+          "nome": "Violetta",
+          "area": "Tutta Italia"
+        }
+      ],
+      "nome_scientifico": "Viola odorata L.",
+      "famiglia": "Violaceae",
+      "immagine": "img/piante/viola.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Fiori",
+        "Foglie"
+      ],
+      "regioni": [
+        "Toscana",
+        "Liguria",
+        "Tutta Italia"
+      ],
+      "usi_tradizionali": [
+        "tosse",
+        "mal di gola",
+        "sciroppo"
+      ],
+      "habitat": {
+        "dove": "Siepi, margini dei boschi, prati ombrosi, bordi dei sentieri in pianura e collina.",
+        "periodo_raccolta": "Fiori a fine inverno e inizio primavera (febbraio-aprile).",
+        "riconoscimento": [
+          "Piccola pianta perenne con stoloni.",
+          "Foglie cuoriformi a rosetta.",
+          "Fiori viola profumatissimi, con sperone, su steli sottili."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Prima annunciatrice della primavera, la viola mammola dava un delicato sciroppo per la tosse dei bambini e un infuso per il mal di gola. Le violette candite e i mazzolini erano doni d'amore.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Liguria e Toscana",
+            "testo": "Coltivate per i mazzi venduti nei mercati dei fiori."
+          },
+          {
+            "regione": "Tutta Italia",
+            "testo": "I fiori raccolti dai bambini a marzo si portavano a casa per la tisana."
+          }
+        ],
+        "curiosita": [
+          "'Mammola' significa timida, modesta: i fiori stanno nascosti tra le foglie."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "viola-infuso",
+          "tipo": "Infuso",
+          "titolo": "Infuso di fiori",
+          "immagine": "img/preparazioni/infuso-viola.svg",
+          "parte": "Fiori",
+          "stato": "Essiccati o freschi",
+          "dose_popolare": "1 cucchiaio di fiori per tazza",
+          "dose_standard": "1,5–2 g in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            {
+              "testo": "Versare l'acqua bollente sulla pianta (fiori)."
+            },
+            {
+              "testo": "Coprire con un piattino e lasciare in infusione.",
+              "timer_min": 10,
+              "timer_label": "Infusione"
+            },
+            {
+              "testo": "Filtrare e dolcificare con miele."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "",
+          "usi": [
+            "tosse",
+            "mal di gola"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Fiori e foglie sicuri.",
+        "controindicazioni": [
+          "Radici e semi contengono sostanze emetiche e non vanno usati."
+        ],
+        "confusioni": [
+          "Altre viole senza profumo (Viola reichenbachiana, V. riviniana) non erano usate."
+        ]
+      }
+    },
+    {
+      "id": "bardana",
+      "nome_comune": "Bardana",
+      "nomi_dialettali": [
+        {
+          "nome": "Lappola / Lappa",
+          "area": "nome popolare dei frutti uncinati"
+        }
+      ],
+      "nome_scientifico": "Arctium lappa L.",
+      "famiglia": "Asteraceae",
+      "immagine": "img/piante/bardana.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Radici",
+        "Foglie"
+      ],
+      "regioni": [
+        "Tutta Italia"
+      ],
+      "usi_tradizionali": [
+        "pelle",
+        "foruncoli",
+        "brufoli",
+        "depurativo"
+      ],
+      "habitat": {
+        "dove": "Incolti, bordi di strade e sentieri, ruderi, terreni ricchi di azoto.",
+        "periodo_raccolta": "Radici di piante al primo anno, in autunno o all'inizio della primavera.",
+        "riconoscimento": [
+          "Pianta biennale robusta, alta fino a 1,5 m.",
+          "Foglie basali enormi, cuoriformi, bianco-feltrose sotto.",
+          "Capolini viola globosi, con brattee uncinate che si attaccano a vestiti e pelo (le 'lappole')."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Le lappole che si attaccano ai calzini dopo una passeggiata hanno ispirato il velcro. La radice in decotto era il rimedio popolare per 'purificare il sangue' e per la pelle con foruncoli e brufoli.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Tutta Italia",
+            "testo": "Il decotto di radice era una 'cura di primavera' per la pelle impura."
+          },
+          {
+            "regione": "Campagne",
+            "testo": "I bambini si lanciavano le lappole sui vestiti per gioco."
+          }
+        ],
+        "curiosita": [
+          "L'inventore svizzero del velcro, George de Mestral, si ispirò proprio ai frutti di bardana rimasti attaccati al suo cane."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "bardana-decotto",
+          "tipo": "Decotto",
+          "titolo": "Decotto di radice per la pelle",
+          "immagine": "img/preparazioni/decotto.svg",
+          "parte": "Radice",
+          "stato": "Essiccata e sminuzzata",
+          "dose_popolare": "1 cucchiaio di radice sminuzzata per tazza grande",
+          "dose_standard": "3–4 g in 250 ml",
+          "solvente": "Acqua",
+          "temperatura": "Bollore leggero",
+          "procedimento": [
+            {
+              "testo": "Mettere la radice in acqua fredda per mezz'ora."
+            },
+            {
+              "testo": "Portare a bollore e far sobbollire.",
+              "timer_min": 10,
+              "timer_label": "Bollitura"
+            },
+            {
+              "testo": "Filtrare. Si beveva o si usava tiepido per lavare la pelle."
+            }
+          ],
+          "conservazione": "Frigorifero, 24 ore.",
+          "note_sicurezza": "Acne grave o foruncoli ricorrenti vanno valutati dal medico o dal dermatologo.",
+          "usi": [
+            "foruncoli",
+            "brufoli",
+            "pelle",
+            "depurativo"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Considerata sicura.",
+        "controindicazioni": [
+          "Allergie nei sensibili alle Asteraceae.",
+          "Prudenza con farmaci per il diabete."
+        ],
+        "confusioni": [
+          "PERICOLO: in passato radici di bardana sono state contaminate con radici di belladonna, causando avvelenamenti. Acquistare radice controllata e, se raccolta, riconoscere la pianta intera."
+        ]
+      }
+    },
+    {
+      "id": "centaurea",
+      "nome_comune": "Centaurea minore",
+      "nomi_dialettali": [
+        {
+          "nome": "Erba della febbre / Cacciafebbre",
+          "area": "nomi popolari diffusi"
+        },
+        {
+          "nome": "Biondella",
+          "area": "Toscana"
+        }
+      ],
+      "nome_scientifico": "Centaurium erythraea Rafn",
+      "famiglia": "Gentianaceae",
+      "immagine": "img/piante/centaurea.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Sommità"
+      ],
+      "regioni": [
+        "Tutta Italia",
+        "Toscana"
+      ],
+      "usi_tradizionali": [
+        "febbre",
+        "appetito",
+        "digestione",
+        "amaro"
+      ],
+      "habitat": {
+        "dove": "Prati aridi, radure, margini di boschi, scarpate dalla pianura alla bassa montagna.",
+        "periodo_raccolta": "Sommità fiorite in luglio-agosto.",
+        "riconoscimento": [
+          "Piccola pianta erbacea alta 10–40 cm.",
+          "Rosetta basale di foglie ovali e fusto eretto con foglie opposte.",
+          "Fiori rosa a stella in un corimbo piatto, aperti solo col sole."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Il nome popolare 'cacciafebbre' racconta il suo uso storico contro le febbri delle zone malariche. Amarissima, la tisana si beveva anche prima dei pasti per stimolare l'appetito.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Toscana e Maremma",
+            "testo": "Nelle zone paludose era uno dei rimedi contadini per le febbri intermittenti."
+          },
+          {
+            "regione": "Tutta Italia",
+            "testo": "Entrava nei liquori amari casalinghi e negli 'elisir di lunga vita'."
+          }
+        ],
+        "curiosita": [
+          "Il nome ricorda il centauro Chirone, mitico guaritore."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "centaurea-infuso",
+          "tipo": "Infuso",
+          "titolo": "Tisana amara di sommità",
+          "immagine": "img/preparazioni/infuso-verde.svg",
+          "parte": "Sommità fiorite",
+          "stato": "Essiccate",
+          "dose_popolare": "1 cucchiaino raso per tazza",
+          "dose_standard": "1–2 g in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            {
+              "testo": "Versare l'acqua bollente sulla pianta (sommità fiorite)."
+            },
+            {
+              "testo": "Coprire con un piattino e lasciare in infusione.",
+              "timer_min": 10,
+              "timer_label": "Infusione"
+            },
+            {
+              "testo": "Filtrare; si beveva a sorsi, non zuccherata, prima dei pasti."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "Molto amara. La febbre alta o persistente richiede il medico.",
+          "usi": [
+            "febbre",
+            "appetito",
+            "digestione"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Sicura alle dosi tradizionali.",
+        "controindicazioni": [
+          "Da evitare in caso di ulcera e gastrite.",
+          "In alcune regioni la raccolta è limitata."
+        ],
+        "confusioni": [
+          "Non confondere con le centauree delle Asteraceae (fiordaliso), che hanno capolini e non fiori a stella."
+        ]
+      }
+    },
+    {
+      "id": "vite",
+      "nome_comune": "Vite",
+      "nomi_dialettali": [
+        {
+          "nome": "Vigna / Vida",
+          "area": "varianti regionali"
+        },
+        {
+          "nome": "Vite rossa",
+          "area": "foglie autunnali delle uve a bacca rossa"
+        }
+      ],
+      "nome_scientifico": "Vitis vinifera L.",
+      "famiglia": "Vitaceae",
+      "immagine": "img/piante/vite.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Foglie",
+        "Frutti"
+      ],
+      "regioni": [
+        "Tutta Italia",
+        "Piemonte",
+        "Toscana",
+        "Veneto",
+        "Arco alpino"
+      ],
+      "usi_tradizionali": [
+        "gambe pesanti",
+        "vene",
+        "raffreddore",
+        "vin brulé"
+      ],
+      "habitat": {
+        "dove": "Coltivata in tutta Italia; la vite selvatica (Vitis sylvestris) sopravvive in boschi umidi e lungo i fiumi.",
+        "periodo_raccolta": "Foglie rosse in autunno (dalle varietà a bacca nera); uva a settembre-ottobre.",
+        "riconoscimento": [
+          "Liana legnosa con viticci.",
+          "Foglie palmato-lobate, che in autunno diventano rosse in molte varietà.",
+          "Grappoli d'uva."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Dalla vite viene il vino, compagno di ogni rito italiano. Nelle sere fredde di montagna il vino scaldato con spezie e zucchero (vin brulé) si beveva ai primi brividi di raffreddore. Le foglie rosse d'autunno, in decotto, si usavano per bagni e impacchi alle gambe pesanti.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Arco alpino",
+            "testo": "Il vin brulé è la bevanda calda delle feste invernali e dei mercatini."
+          },
+          {
+            "regione": "Tutta Italia",
+            "testo": "Le foglie di vite servivano anche per avvolgere formaggi e conservare le olive."
+          }
+        ],
+        "curiosita": [
+          "I tralci potati si bruciavano nei camini e servivano per legare le viti."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "vite-decotto-foglie",
+          "tipo": "Decotto",
+          "titolo": "Decotto di foglie rosse per le gambe",
+          "immagine": "img/preparazioni/infuso-rosso.svg",
+          "parte": "Foglie rosse",
+          "stato": "Essiccate",
+          "dose_popolare": "2 manciate di foglie in un litro d'acqua",
+          "dose_standard": "30 g in 1 l d'acqua",
+          "solvente": "Acqua",
+          "temperatura": "Bollore",
+          "procedimento": [
+            {
+              "testo": "Far bollire le foglie nell'acqua.",
+              "timer_min": 10,
+              "timer_label": "Bollitura"
+            },
+            {
+              "testo": "Lasciar riposare coperto.",
+              "timer_min": 15,
+              "timer_label": "Riposo"
+            },
+            {
+              "testo": "Filtrare e lasciar raffreddare."
+            },
+            {
+              "testo": "Usare per impacchi freschi o pediluvi, con le gambe sollevate.",
+              "timer_min": 20,
+              "timer_label": "Posa"
+            }
+          ],
+          "conservazione": "Frigorifero, 2–3 giorni.",
+          "note_sicurezza": "Gonfiore improvviso, doloroso e caldo di una sola gamba va visto subito dal medico.",
+          "usi": [
+            "gambe pesanti",
+            "vene"
+          ]
+        },
+        {
+          "id": "vite-vin-brule",
+          "tipo": "Miele/Enolito",
+          "titolo": "Vin brulé",
+          "immagine": "img/preparazioni/enolito-rosso.svg",
+          "parte": "Vino",
+          "stato": "—",
+          "dose_popolare": "Una bottiglia di vino rosso, mezzo bicchiere di zucchero, buccia d'arancia, cannella, chiodi di garofano",
+          "dose_standard": "750 ml di vino, 80–100 g di zucchero, spezie a piacere",
+          "solvente": "Vino rosso",
+          "temperatura": "Caldo, senza bollire a lungo",
+          "procedimento": [
+            {
+              "testo": "Mettere vino, zucchero e spezie in pentola."
+            },
+            {
+              "testo": "Scaldare a fuoco basso fino a sfiorare il bollore, mescolando.",
+              "timer_min": 10,
+              "timer_label": "Riscaldamento"
+            },
+            {
+              "testo": "Filtrare e servire caldo in tazze."
+            }
+          ],
+          "conservazione": "Da bere subito.",
+          "note_sicurezza": "Contiene alcol anche dopo il riscaldamento: non per bambini, in gravidanza, per chi guida o assume farmaci incompatibili.",
+          "usi": [
+            "raffreddore"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Foglie sicure.",
+        "controindicazioni": [
+          "Il vino: valgono tutte le cautele dell'alcol."
+        ],
+        "confusioni": [
+          "La vite americana e la vite del Canada (ornamentale) hanno foglie simili ma non erano usate."
+        ]
+      }
+    },
+    {
+      "id": "valeriana",
+      "nome_comune": "Valeriana",
+      "nomi_dialettali": [
+        {
+          "nome": "Amantilla",
+          "area": "nome antico"
+        }
+      ],
+      "nome_scientifico": "Valeriana officinalis L.",
+      "famiglia": "Caprifoliaceae",
+      "immagine": "img/piante/valeriana.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Radici"
+      ],
+      "regioni": [
+        "Tutta Italia",
+        "Arco alpino"
+      ],
+      "usi_tradizionali": [
+        "sonno",
+        "nervosismo",
+        "ansia"
+      ],
+      "habitat": {
+        "dove": "Prati umidi, bordi di fossi, boschi ripariali e radure, dalla pianura alla montagna.",
+        "periodo_raccolta": "Radici in autunno, da piante di almeno 2 anni.",
+        "riconoscimento": [
+          "Pianta perenne alta fino a 1,5 m.",
+          "Foglie composte da foglioline lanceolate dentate, opposte.",
+          "Fiori rosati piccolissimi in corimbi; la radice essiccata ha un odore forte e sgradevole."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "L'odore pungente della radice di valeriana, che fa impazzire i gatti, era il segno della sua forza. Era il calmante delle farmacie e delle case prima dei farmaci moderni, preso la sera per dormire.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Tutta Italia",
+            "testo": "Le gocce di valeriana nell'acqua erano il rimedio per lo spavento e l'agitazione."
+          },
+          {
+            "regione": "Arco alpino",
+            "testo": "La valeriana selvatica dei prati umidi si raccoglieva e si essiccava in autunno."
+          }
+        ],
+        "curiosita": [
+          "Si racconta che il Pifferaio di Hamelin attirasse i topi anche con la radice di valeriana in tasca."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "valeriana-macerato",
+          "tipo": "Macerato a freddo",
+          "titolo": "Macerato serale di radice",
+          "immagine": "img/preparazioni/macerato.svg",
+          "parte": "Radice",
+          "stato": "Essiccata e sminuzzata",
+          "dose_popolare": "1 cucchiaino di radice per tazza d'acqua fredda",
+          "dose_standard": "2–3 g in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Fredda",
+          "procedimento": [
+            {
+              "testo": "Mettere la radice in acqua fredda in un vasetto pulito, coprire."
+            },
+            {
+              "testo": "Lasciare macerare 8–10 ore (dal mattino alla sera)."
+            },
+            {
+              "testo": "Filtrare e bere la sera, un'ora prima di dormire."
+            }
+          ],
+          "tempo_totale": "8–10 ore",
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "Il freddo non sterilizza: igiene scrupolosa. Può dare sonnolenza al mattino.",
+          "usi": [
+            "sonno",
+            "nervosismo"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Può causare sonnolenza.",
+        "controindicazioni": [
+          "Non guidare o usare macchinari dopo l'assunzione.",
+          "Non associare ad alcol, sonniferi o ansiolitici.",
+          "Sconsigliata in gravidanza e nei bambini piccoli."
+        ],
+        "confusioni": [
+          "PERICOLO: prima della fioritura le foglie possono ricordare quelle di Apiaceae tossiche. Riconoscerla con sicurezza dai fiori e dall'odore della radice."
+        ]
+      }
+    },
+    {
+      "id": "luppolo",
+      "nome_comune": "Luppolo",
+      "nomi_dialettali": [
+        {
+          "nome": "Bruscandoli / Bruscàndoi",
+          "area": "Veneto (i germogli)"
+        },
+        {
+          "nome": "Lovertis",
+          "area": "Lombardia (i germogli)"
+        }
+      ],
+      "nome_scientifico": "Humulus lupulus L.",
+      "famiglia": "Cannabaceae",
+      "immagine": "img/piante/luppolo.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Fiori",
+        "Gemme"
+      ],
+      "regioni": [
+        "Veneto",
+        "Lombardia",
+        "Friuli-Venezia Giulia",
+        "Tutta Italia"
+      ],
+      "usi_tradizionali": [
+        "sonno",
+        "nervosismo",
+        "risotto",
+        "birra"
+      ],
+      "habitat": {
+        "dove": "Liana spontanea di siepi, boschi umidi e rive dei fiumi in tutta Italia.",
+        "periodo_raccolta": "Germogli in aprile-maggio; coni (infiorescenze femminili) a fine estate.",
+        "riconoscimento": [
+          "Liana rampicante che si avvolge in senso orario, con fusti ruvidi.",
+          "Foglie opposte con 3–5 lobi, ruvide.",
+          "Infiorescenze femminili a forma di piccole pigne verdi-giallastre (coni) profumate."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "In Veneto i germogli di luppolo, i 'bruscandoli', sono una delizia di primavera nel risotto e nelle frittate. I coni, usati per la birra, si mettevano in infusione o in un cuscinetto sotto il guanciale per dormire meglio.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Veneto",
+            "testo": "Il risotto coi bruscandoli è un piatto tipico di aprile."
+          },
+          {
+            "regione": "Lombardia",
+            "testo": "Le 'lovertis' si raccolgono lungo siepi e fossi."
+          },
+          {
+            "regione": "Tutta Italia",
+            "testo": "Il cuscino di luppolo era un rimedio per l'insonnia."
+          }
+        ],
+        "curiosita": [
+          "Si notava che le raccoglitrici di luppolo si stancavano e assopivano facilmente durante il lavoro."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "luppolo-infuso",
+          "tipo": "Infuso",
+          "titolo": "Infuso di coni per la sera",
+          "immagine": "img/preparazioni/infuso-dorato.svg",
+          "parte": "Coni (infiorescenze)",
+          "stato": "Essiccati",
+          "dose_popolare": "1 cucchiaino di coni sbriciolati per tazza",
+          "dose_standard": "0,5–1 g in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            {
+              "testo": "Versare l'acqua bollente sulla pianta (coni (infiorescenze))."
+            },
+            {
+              "testo": "Coprire con un piattino e lasciare in infusione.",
+              "timer_min": 10,
+              "timer_label": "Infusione"
+            },
+            {
+              "testo": "Filtrare e bere la sera, con miele."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "Molto amaro. Usare coni recenti: invecchiando cambiano odore.",
+          "usi": [
+            "sonno",
+            "nervosismo"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Può dare sonnolenza.",
+        "controindicazioni": [
+          "Non associare a sonniferi e alcol.",
+          "Sconsigliato in caso di depressione e nelle condizioni sensibili agli ormoni."
+        ],
+        "confusioni": [
+          "I germogli di tamaro (Dioscorea communis, 'viticcio') sono anch'essi raccolti, ma le bacche rosse sono tossiche."
+        ]
+      }
+    },
+    {
+      "id": "arnica",
+      "nome_comune": "Arnica",
+      "nomi_dialettali": [
+        {
+          "nome": "Tabacco di montagna",
+          "area": "nome popolare alpino"
+        }
+      ],
+      "nome_scientifico": "Arnica montana L.",
+      "famiglia": "Asteraceae",
+      "immagine": "img/piante/arnica.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Fiori"
+      ],
+      "regioni": [
+        "Arco alpino",
+        "Trentino-Alto Adige",
+        "Piemonte",
+        "Valle d'Aosta"
+      ],
+      "usi_tradizionali": [
+        "contusioni",
+        "lividi",
+        "dolori muscolari",
+        "storte"
+      ],
+      "habitat": {
+        "dove": "Pascoli e prati magri su suoli acidi delle Alpi, tra 800 e 2.500 m; rara e protetta.",
+        "periodo_raccolta": "Capolini a giugno-luglio (oggi si usa arnica coltivata).",
+        "riconoscimento": [
+          "Pianta perenne alta 20–50 cm.",
+          "Rosetta di foglie ovali appoggiate al suolo; sul fusto 1–2 coppie di foglie opposte.",
+          "Capolini giallo-arancio con ligule un po' sfrangiate."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Per i montanari l'arnica era il rimedio per cadute, botte e storte: fiori macerati nella grappa o nell'olio da massaggiare sui lividi.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Arco alpino",
+            "testo": "La 'grappa all'arnica' si teneva in casa e in malga, solo per frizioni."
+          },
+          {
+            "regione": "Valli alpine",
+            "testo": "Le foglie secche si fumavano a volte come surrogato del tabacco."
+          }
+        ],
+        "curiosita": [
+          "Oggi l'arnica è specie protetta in molte regioni."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "arnica-oleolito",
+          "tipo": "Oleolito",
+          "titolo": "Oleolito di arnica per lividi (solo esterno)",
+          "immagine": "img/preparazioni/oleolito-giallo.svg",
+          "parte": "Capolini",
+          "stato": "Essiccati (coltivati, acquistati)",
+          "dose_popolare": "Un barattolo riempito per un terzo di fiori, colmato d'olio",
+          "dose_standard": "1 parte di fiori ogni 10 di olio (es. 20 g in 200 ml)",
+          "solvente": "Olio extravergine d'oliva o di girasole",
+          "temperatura": "Al buio",
+          "procedimento": [
+            {
+              "testo": "Coprire i capolini secchi con l'olio."
+            },
+            {
+              "testo": "Lasciare macerare 3 settimane al buio, agitando ogni giorno."
+            },
+            {
+              "testo": "Filtrare con cura e conservare in vetro scuro."
+            },
+            {
+              "testo": "Si massaggiava delicatamente su lividi e contusioni a pelle integra."
+            }
+          ],
+          "tempo_totale": "21 giorni",
+          "conservazione": "Al buio, entro 12 mesi.",
+          "note_sicurezza": "SOLO USO ESTERNO su pelle INTEGRA: mai su ferite aperte o mucose. Tenere lontano dai bambini.",
+          "usi": [
+            "contusioni",
+            "lividi",
+            "dolori muscolari"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "TOSSICA se ingerita (disturbi gastrointestinali, cardiaci e nervosi). Può provocare dermatiti allergiche.",
+        "controindicazioni": [
+          "Mai per bocca (fanno eccezione solo i preparati omeopatici ultradiluiti, che non contengono la pianta in quantità misurabile).",
+          "Specie protetta: non raccogliere in natura."
+        ],
+        "confusioni": [
+          "Il doronico (Doronicum) e altre Asteraceae gialle di montagna le somigliano, ma hanno foglie alterne sul fusto."
+        ]
+      }
+    },
+    {
+      "id": "cicoria",
+      "nome_comune": "Cicoria selvatica",
+      "nomi_dialettali": [
+        {
+          "nome": "Cicoria matta / Radicchio selvatico",
+          "area": "Centro-Nord"
+        }
+      ],
+      "nome_scientifico": "Cichorium intybus L.",
+      "famiglia": "Asteraceae",
+      "immagine": "img/piante/cicoria.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Radici",
+        "Foglie"
+      ],
+      "regioni": [
+        "Puglia",
+        "Lazio",
+        "Toscana",
+        "Tutta Italia"
+      ],
+      "usi_tradizionali": [
+        "depurativo",
+        "digestione",
+        "stitichezza",
+        "caffè di cicoria"
+      ],
+      "habitat": {
+        "dove": "Prati aridi, incolti, bordi di strade e campi in tutta Italia.",
+        "periodo_raccolta": "Foglie a fine inverno-primavera; radici in autunno.",
+        "riconoscimento": [
+          "Rosetta di foglie lanceolate, dentate, con lattice amaro.",
+          "Fusti rigidi e ramificati in estate.",
+          "Fiori AZZURRO cielo che si aprono al mattino e si chiudono a mezzogiorno."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Le 'cicorie' sono le erbe amare per eccellenza della cucina popolare: lessate e ripassate con aglio e peperoncino, con le fave in Puglia, con la pancetta nel Lazio. La radice tostata era il 'caffè dei poveri', e il decotto di radice un rimedio per il fegato pigro.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Puglia",
+            "testo": "Fave e cicorie: purè di fave secche con cicorie lessate, piatto simbolo della regione."
+          },
+          {
+            "regione": "Lazio",
+            "testo": "Le 'cicorie ripassate' in padella sono un contorno romano tradizionale."
+          },
+          {
+            "regione": "Tutta Italia",
+            "testo": "Il caffè di cicoria tostata si beveva nelle economie di guerra."
+          }
+        ],
+        "curiosita": [
+          "Dalla cicoria coltivata derivano i radicchi rossi di Treviso e Chioggia."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "cicoria-decotto",
+          "tipo": "Decotto",
+          "titolo": "Decotto di radice",
+          "immagine": "img/preparazioni/decotto.svg",
+          "parte": "Radice",
+          "stato": "Essiccata",
+          "dose_popolare": "1 cucchiaio di radice sminuzzata per tazza",
+          "dose_standard": "3–4 g in 250 ml",
+          "solvente": "Acqua",
+          "temperatura": "Bollore leggero",
+          "procedimento": [
+            {
+              "testo": "Mettere la radice in acqua fredda."
+            },
+            {
+              "testo": "Portare a bollore e sobbollire.",
+              "timer_min": 10,
+              "timer_label": "Bollitura"
+            },
+            {
+              "testo": "Filtrare. Amarognolo; si beveva prima dei pasti."
+            }
+          ],
+          "conservazione": "Frigorifero, 24 ore.",
+          "note_sicurezza": "Raccogliere solo in zone non trattate e non frequentate da animali.",
+          "usi": [
+            "depurativo",
+            "digestione",
+            "stitichezza"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Sicura.",
+        "controindicazioni": [
+          "Sconsigliata in caso di calcoli biliari.",
+          "Allergie nei sensibili alle Asteraceae."
+        ],
+        "confusioni": [
+          "Le rosette giovani somigliano a quelle del tarassaco e di altre Asteraceae, in genere innocue; nel dubbio attendere la fioritura azzurra."
+        ]
+      }
+    },
+    {
+      "id": "verbasco",
+      "nome_comune": "Verbasco",
+      "nomi_dialettali": [
+        {
+          "nome": "Tasso barbasso",
+          "area": "nome popolare diffuso"
+        },
+        {
+          "nome": "Candela regia",
+          "area": "nome popolare"
+        }
+      ],
+      "nome_scientifico": "Verbascum thapsus L.",
+      "famiglia": "Scrophulariaceae",
+      "immagine": "img/piante/verbasco.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Fiori",
+        "Foglie"
+      ],
+      "regioni": [
+        "Tutta Italia"
+      ],
+      "usi_tradizionali": [
+        "tosse",
+        "mal di gola",
+        "raucedine"
+      ],
+      "habitat": {
+        "dove": "Incolti sassosi, greti dei fiumi, scarpate soleggiate, radure.",
+        "periodo_raccolta": "Fiori a giugno-agosto, raccolti uno a uno appena aperti.",
+        "riconoscimento": [
+          "Pianta biennale: il primo anno una grande rosetta di foglie lanose grigie, il secondo uno stelo alto fino a 2 m.",
+          "Foglie spesse e morbidissime, coperte di feltro bianco.",
+          "Fiori gialli lungo una spiga densa come una candela."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Con le sue foglie di velluto il verbasco era la 'carta igienica dei pastori' e lo stoppino delle lucerne; gli steli secchi, intinti nel sego, facevano da torce: da qui 'candela regia'. I fiori davano una tisana per la tosse e la raucedine.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Tutta Italia",
+            "testo": "Le foglie lanose si mettevano nelle scarpe per scaldare i piedi."
+          },
+          {
+            "regione": "Campagne",
+            "testo": "I semi, tossici per i pesci, erano usati per la pesca di frodo (oggi vietata)."
+          }
+        ],
+        "curiosita": [
+          "'Tasso barbasso' sembra derivare dal latino 'thapsus barbatus', il tapso barbuto."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "verbasco-infuso",
+          "tipo": "Infuso",
+          "titolo": "Infuso di fiori per la tosse",
+          "immagine": "img/preparazioni/infuso-dorato.svg",
+          "parte": "Fiori",
+          "stato": "Essiccati",
+          "dose_popolare": "1 cucchiaio di fiori per tazza",
+          "dose_standard": "1,5–2 g in 200 ml",
+          "solvente": "Acqua",
+          "temperatura": "Acqua appena bollita, a fuoco spento",
+          "procedimento": [
+            {
+              "testo": "Versare l'acqua bollente sulla pianta (fiori)."
+            },
+            {
+              "testo": "Coprire con un piattino e lasciare in infusione.",
+              "timer_min": 10,
+              "timer_label": "Infusione"
+            },
+            {
+              "testo": "Filtrare due volte e dolcificare con miele."
+            }
+          ],
+          "conservazione": "Da consumare in giornata.",
+          "note_sicurezza": "FILTRARE con un filtro di carta o un telo fitto: i peli dei fiori irritano la gola.",
+          "usi": [
+            "tosse",
+            "mal di gola"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Fiori e foglie sicuri; i SEMI sono tossici.",
+        "controindicazioni": [
+          "Non usare i semi."
+        ],
+        "confusioni": [
+          "Altri verbaschi (V. densiflorum, V. phlomoides) avevano usi uguali.",
+          "La digitale lanosa ha foglie meno feltrose e fiori a campana: tossica."
+        ]
+      }
+    },
+    {
+      "id": "ciliegio",
+      "nome_comune": "Ciliegio (gambi)",
+      "nomi_dialettali": [
+        {
+          "nome": "Cirasa",
+          "area": "Sud Italia (il frutto)"
+        }
+      ],
+      "nome_scientifico": "Prunus avium (L.) L.",
+      "famiglia": "Rosaceae",
+      "immagine": "img/piante/ciliegio.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Altro",
+        "Frutti"
+      ],
+      "regioni": [
+        "Emilia-Romagna",
+        "Puglia",
+        "Veneto",
+        "Campania",
+        "Tutta Italia"
+      ],
+      "usi_tradizionali": [
+        "diuretico",
+        "vie urinarie",
+        "gambi di ciliegia"
+      ],
+      "habitat": {
+        "dove": "Coltivato in tutta Italia (Vignola, Marostica, Bari, Campania); il ciliegio selvatico cresce nei boschi di latifoglie.",
+        "periodo_raccolta": "Peduncoli ('gambi') a maggio-giugno, staccati dalle ciliegie mature e messi a seccare.",
+        "riconoscimento": [
+          "Albero con corteccia lucida che si sfoglia ad anelli orizzontali.",
+          "Foglie ovali seghettate.",
+          "Fiori bianchi in primavera; frutti rossi su lunghi gambi."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "Nulla si buttava: dopo aver mangiato le ciliegie, i gambi si mettevano a seccare al sole in un cesto. D'inverno il loro decotto era la tisana diuretica della nonna.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Emilia-Romagna",
+            "testo": "La ciliegia di Vignola IGP e le feste della fioritura."
+          },
+          {
+            "regione": "Veneto",
+            "testo": "La ciliegia di Marostica IGP."
+          },
+          {
+            "regione": "Puglia",
+            "testo": "La 'Ferrovia' di Turi, varietà simbolo del Sud."
+          }
+        ],
+        "curiosita": [
+          "Le ciliegie appese alle orecchie come orecchini sono un gioco infantile di ogni generazione."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "ciliegio-decotto-gambi",
+          "tipo": "Decotto",
+          "titolo": "Decotto di gambi di ciliegia",
+          "immagine": "img/preparazioni/infuso-rosso.svg",
+          "parte": "Peduncoli",
+          "stato": "Essiccati",
+          "dose_popolare": "Una manciata di gambi per tazza grande",
+          "dose_standard": "4–5 g in 250 ml",
+          "solvente": "Acqua",
+          "temperatura": "Bollore leggero",
+          "procedimento": [
+            {
+              "testo": "Mettere i gambi in acqua fredda per qualche ora."
+            },
+            {
+              "testo": "Portare a bollore e sobbollire.",
+              "timer_min": 10,
+              "timer_label": "Bollitura"
+            },
+            {
+              "testo": "Filtrare e bere durante la giornata."
+            }
+          ],
+          "conservazione": "Frigorifero, 24 ore.",
+          "note_sicurezza": "Bruciore urinario con febbre o sangue nelle urine richiede il medico.",
+          "usi": [
+            "diuretico",
+            "vie urinarie"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Gambi e frutti sicuri.",
+        "controindicazioni": [
+          "I noccioli frantumati e le foglie contengono composti cianogenetici: non usarli.",
+          "Prudenza con farmaci diuretici."
+        ],
+        "confusioni": [
+          "Il lauroceraso ha ciliegine nere velenose: non confonderle con ciliegie o amarene."
+        ]
+      }
+    },
+    {
+      "id": "peperoncino",
+      "nome_comune": "Peperoncino",
+      "nomi_dialettali": [
+        {
+          "nome": "Diavulicchiu / Pipi",
+          "area": "Calabria"
+        },
+        {
+          "nome": "Diavolillo",
+          "area": "Campania"
+        }
+      ],
+      "nome_scientifico": "Capsicum annuum L.",
+      "famiglia": "Solanaceae",
+      "immagine": "img/piante/peperoncino.svg",
+      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "parti_usate": [
+        "Frutti"
+      ],
+      "regioni": [
+        "Calabria",
+        "Basilicata",
+        "Campania",
+        "Abruzzo"
+      ],
+      "usi_tradizionali": [
+        "dolori muscolari",
+        "dolori articolari",
+        "reumatismi",
+        "cucina"
+      ],
+      "habitat": {
+        "dove": "Coltivato negli orti di tutta Italia, con varietà tipiche nel Sud.",
+        "periodo_raccolta": "Frutti rossi maturi a fine estate, legati in trecce ('serte') e seccati al sole.",
+        "riconoscimento": [
+          "Pianta annuale alta 30–80 cm.",
+          "Foglie ovali, lucide.",
+          "Fiori bianchi; frutti conici rossi, molto piccanti."
+        ]
+      },
+      "contesto_culturale": {
+        "testo": "In Calabria il peperoncino è identità: in tutte le pietanze, nelle trecce appese sui balconi e come portafortuna. L'olio di peperoncino, oltre che condimento, si usava in frizioni per i dolori 'da freddo' e i reumatismi.",
+        "tradizioni_regionali": [
+          {
+            "regione": "Calabria",
+            "testo": "A Diamante si tiene ogni anno il Peperoncino Festival."
+          },
+          {
+            "regione": "Basilicata",
+            "testo": "I peperoni cruschi sono la versione dolce e secca, fritta in olio."
+          },
+          {
+            "regione": "Sud Italia",
+            "testo": "Il cornetto rosso del peperoncino, come il corno, era un amuleto contro il malocchio."
+          }
+        ],
+        "curiosita": [
+          "Arrivato dalle Americhe nel Cinquecento, conquistò per primi gli orti dei poveri perché poteva sostituire il costoso pepe."
+        ]
+      },
+      "preparazioni": [
+        {
+          "id": "peperoncino-oleolito",
+          "tipo": "Oleolito",
+          "titolo": "Olio di peperoncino per frizioni",
+          "immagine": "img/preparazioni/oleolito-rosso.svg",
+          "parte": "Frutti",
+          "stato": "Essiccati",
+          "dose_popolare": "3–4 peperoncini secchi sbriciolati in un vasetto d'olio",
+          "dose_standard": "circa 10 g in 250 ml",
+          "solvente": "Olio extravergine d'oliva",
+          "temperatura": "Al buio",
+          "procedimento": [
+            {
+              "testo": "Indossare guanti. Sbriciolare i peperoncini ben secchi."
+            },
+            {
+              "testo": "Coprirli con olio e lasciar macerare 2 settimane al buio, agitando."
+            },
+            {
+              "testo": "Filtrare con un telo fitto."
+            },
+            {
+              "testo": "Si massaggiavano poche gocce sulla zona dolorante, lavando subito le mani."
+            }
+          ],
+          "tempo_totale": "14 giorni",
+          "conservazione": "Al buio, entro 12 mesi.",
+          "note_sicurezza": "Brucia: mai su pelle lesa, mucose, occhi; non sui bambini. Lavare bene le mani dopo l'uso e non toccarsi gli occhi. Se brucia troppo, togliere con olio o latte, non con acqua.",
+          "usi": [
+            "dolori muscolari",
+            "dolori articolari"
+          ]
+        }
+      ],
+      "avvertenze": {
+        "tossicita": "Molto irritante per pelle, occhi e mucose.",
+        "controindicazioni": [
+          "Può peggiorare emorroidi, gastrite e reflusso se consumato in eccesso."
+        ],
+        "confusioni": [
+          "Le bacche rosse di piante ornamentali (come il falso pepe o la dulcamara) non sono peperoncini: raccogliere solo dalle piante coltivate."
         ]
       }
     }
