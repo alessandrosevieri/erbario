@@ -36,7 +36,7 @@ erbario/
 │   ├── storage.js          preferiti e disclaimer in localStorage
 │   ├── metodi.js           testi della Guida ai metodi base
 │   └── util.js             funzioni di supporto
-├── data/plants.json        IL DATABASE (27 piante, 56 preparazioni)
+├── data/plants.json        IL DATABASE (61 piante, 99 preparazioni)
 ├── img/piante/             immagini principali delle piante (SVG segnaposto)
 ├── img/preparazioni/       aspetto dei risultati (infusi, oleoliti, impacchi…)
 ├── img/icone/              icone dell'app
@@ -55,7 +55,7 @@ erbario/
 | `nome_scientifico_ricerca` | *facoltativo*: nome usato per Wikimedia (utile se il nome ufficiale è cambiato, es. rosmarino) |
 | `nomi_dialettali` | `[{ "nome": "...", "area": "..." }]` |
 | `immagine`, `immagine_credito` | percorso locale (es. `img/piante/achillea.jpg`) e autore/licenza |
-| `parti_usate` | valori tra: `Fiori`, `Foglie`, `Radici`, `Semi/Bacche`, `Corteccia`, `Sommità` |
+| `parti_usate` | valori tra: `Fiori`, `Foglie`, `Sommità`, `Radici`, `Corteccia`, `Semi/Bacche`, `Frutti`, `Gemme`, `Bulbi/Tuberi`, `Altro` (resine, linfa, stigmi, gambi…) |
 | `regioni` | liste libere; compaiono automaticamente nei filtri |
 | `usi_tradizionali` | parole chiave per la ricerca |
 | `habitat` | `dove`, `periodo_raccolta`, `riconoscimento` (array) |
@@ -106,7 +106,7 @@ La ricerca capisce frasi come «ho il mal di testa, come si preparava?». Il diz
 - Metti la foto in `img/piante/` o `img/preparazioni/` (JPG/WebP, circa 800–1200 px di lato, sotto i 200 KB).
 - Aggiorna il percorso in `plants.json` e il campo `immagine_credito` (autore e licenza).
 - Il service worker mette in cache **automaticamente** tutte le immagini `img/...` citate nel JSON: non devi elencarle a mano.
-- Per rigenerare le illustrazioni segnaposto: `python3 tools/genera-svg.py`.
+- Per rigenerare le illustrazioni segnaposto: `python3 tools/genera-svg.py`. Per una nuova pianta basta aggiungere una riga a `PIANTE_GENERICHE` (tipo di foglie, di fiori/frutti e colori).
 
 ## Foto online (Wikimedia Commons)
 
