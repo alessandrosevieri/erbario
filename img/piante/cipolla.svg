@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Cipolla">
+  <defs>
+    <radialGradient id="carta" cx="50%" cy="45%" r="70%">
+      <stop offset="0" stop-color="#FFFDF9"/><stop offset="1" stop-color="#EFE8DC"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#carta)"/>
+  <rect x="12" y="12" width="376" height="376" fill="none" stroke="#2D4A3E" stroke-opacity=".35" stroke-width="1.5"/>
+  <rect x="18" y="18" width="364" height="364" fill="none" stroke="#2D4A3E" stroke-opacity=".18"/>
+  <path d="M200,335 C160,330 165,280 200,262 C235,280 240,330 200,335Z" fill="#A8405C" stroke="#7A3B4E"/><path d="M200,262 q-6,-60 -10,-130" stroke="#5E8A4E" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M200,262 q-2,-60 -4,-130" stroke="#5E8A4E" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M200,262 q2,-60 2,-130" stroke="#5E8A4E" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M200,262 q6,-60 8,-130" stroke="#5E8A4E" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="218.0" cy="118.0" r="3" fill="#F2EEE6"/><circle cx="214.85604106837422" cy="128.16356452111063" r="3" fill="#F2EEE6"/><circle cx="206.5224395805801" cy="134.77670354741008" r="3" fill="#F2EEE6"/><circle cx="195.91036229552444" cy="135.52925735580752" r="3" fill="#F2EEE6"/><circle cx="186.7269131202576" cy="130.15833724992072" r="3" fill="#F2EEE6"/><circle cx="182.18013506119198" cy="120.5401601450776" r="3" fill="#F2EEE6"/><circle cx="183.85834850598536" cy="110.03463202069267" r="3" fill="#F2EEE6"/><circle cx="191.1753052158674" cy="102.31163609655542" r="3" fill="#F2EEE6"/><circle cx="201.57498170191005" cy="100.06903704095487" r="3" fill="#F2EEE6"/><circle cx="211.4244717669674" cy="104.09023922399223" r="3" fill="#F2EEE6"/><circle cx="217.28306515970658" cy="112.97052103241933" r="3" fill="#F2EEE6"/>
+  <text x="200.0" y="356" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#2D4A3E">Cipolla</text>
+  <text x="200.0" y="376" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#B86B4B">Allium cepa</text>
+</svg>
