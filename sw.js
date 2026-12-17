@@ -7,7 +7,7 @@
 // ⚠ Quando modifichi plants.json o aggiungi immagini, aumenta VERSIONE:
 //    il browser scaricherà il nuovo contenuto al prossimo avvio.
 
-const VERSIONE = 'erbario-v1.2.0';
+const VERSIONE = 'erbario-v1.3.0';
 const CACHE_APP = `${VERSIONE}-app`;
 const CACHE_FOTO = 'erbario-foto-online';
 const MAX_FOTO_ONLINE = 120;
