@@ -333,6 +333,28 @@ def _fiori(tipo, col, centro="#F2D16B"):
         for (x, y) in [(170, 120), (232, 110), (200, 90)]:
             out += f'<rect x="{x-5}" y="{y-18}" width="10" height="36" rx="5" fill="{col}"/>' + \
                    "".join(f'<circle cx="{x + (k%2)*4 - 2}" cy="{y - 14 + k*4}" r="1.4" fill="#fff" opacity=".7"/>' for k in range(8))
+    elif tipo == "frutti":
+        for (x, y, r) in [(170, 125, 17), (228, 118, 19), (200, 92, 15)]:
+            out += f'<line x1="200" y1="150" x2="{x}" y2="{y}" stroke="#6B4E3A" stroke-width="1.5"/><circle cx="{x}" cy="{y}" r="{r}" fill="{col}"/><ellipse cx="{x-r*.35}" cy="{y-r*.35}" rx="{r*.25}" ry="{r*.35}" fill="#fff" opacity=".35"/>'
+    elif tipo == "agrumi":
+        for (x, y) in [(172, 128), (230, 120)]:
+            out += f'<ellipse cx="{x}" cy="{y}" rx="19" ry="23" fill="{col}"/><circle cx="{x}" cy="{y-24}" r="3" fill="{col}"/><ellipse cx="{x-6}" cy="{y-8}" rx="4" ry="7" fill="#fff" opacity=".35"/>'
+        out += fiore5(200, 92, 11, "#FFFFFF", "#F2D16B", 0.8, "#D9D0BE")
+    elif tipo == "coni":
+        for (x, y) in [(172, 125), (230, 118), (200, 92)]:
+            out += f'<line x1="200" y1="150" x2="{x}" y2="{y}" stroke="#6E8F5E" stroke-width="1.2"/>' + "".join(
+                f'<ellipse cx="{x}" cy="{y - 9 + k*6}" rx="{9 - abs(k-1.5)*1.5}" ry="5" fill="{col}" stroke="#8C9A4A" stroke-width=".6"/>' for k in range(4))
+    elif tipo == "ricci":
+        for (x, y) in [(172, 125), (230, 118)]:
+            out += f'<circle cx="{x}" cy="{y}" r="17" fill="{col}"/>' + "".join(
+                f'<line x1="{x + 15*math.cos(j*0.42)}" y1="{y + 15*math.sin(j*0.42)}" x2="{x + 24*math.cos(j*0.42)}" y2="{y + 24*math.sin(j*0.42)}" stroke="{col}" stroke-width="1.3"/>' for j in range(15))
+    elif tipo == "pannocchia":
+        out += '<path d="M200,150 C176,120 180,70 200,55 C220,70 224,120 200,150Z" fill="#6F9A4E"/>'
+        out += "".join(f'<circle cx="{192 + (k%3)*8}" cy="{80 + (k//3)*9}" r="3.6" fill="{col}"/>' for k in range(18))
+        out += "".join(f'<path d="M200,58 q{-12+i*6},-22 {-18+i*9},-30" stroke="#D9B98A" stroke-width="1.2" fill="none"/>' for i in range(5))
+    elif tipo == "baccelli":
+        for (x, y, a) in [(175, 120, 15), (225, 118, -15), (200, 100, 0)]:
+            out += f'<g transform="translate({x},{y}) rotate({a})"><rect x="-5" y="0" width="10" height="48" rx="5" fill="{col}"/></g>'
     elif tipo == "noci":
         for (x, y) in [(175, 120), (225, 115)]:
             out += f'<ellipse cx="{x}" cy="{y}" rx="20" ry="23" fill="{col}"/><ellipse cx="{x-6}" cy="{y-8}" rx="5" ry="7" fill="#fff" opacity=".25"/>'
@@ -340,7 +362,23 @@ def _fiori(tipo, col, centro="#F2D16B"):
 
 
 def generica(foglie, col_foglie, fiori, col_fiori, centro="#F2D16B", fusto="#4F6B4A"):
-    return stelo(200, 335, 200, 120, 6, fusto, 3) + _foglie(foglie, col_foglie) + _fiori(fiori, col_fiori, centro)
+    if foglie == "pale":  # fico d'India: pale ovali sovrapposte
+        out = ""
+        for (x, y, a, w, h) in [(200, 280, 0, 46, 62), (160, 205, -25, 36, 50), (240, 200, 25, 36, 50), (200, 160, 0, 30, 42)]:
+            out += f'<ellipse cx="{x}" cy="{y}" rx="{w}" ry="{h}" transform="rotate({a} {x} {y})" fill="{col_foglie}" stroke="#4E6E3A"/>' + \
+                   "".join(f'<circle cx="{x + w*0.6*math.cos(j*1.3)}" cy="{y + h*0.6*math.sin(j*1.3)}" r="1.3" fill="#F3E9C6"/>' for j in range(8))
+        for (x, y) in [(170, 150), (232, 146), (200, 112)]:
+            out += f'<ellipse cx="{x}" cy="{y}" rx="10" ry="14" fill="{col_fiori}"/>'
+        return out
+    out = stelo(200, 335, 200, 120, 6, fusto, 3) + _foglie(foglie, col_foglie) + _fiori(fiori, col_fiori, centro)
+    if fiori == "tuberi":
+        out += '<rect x="40" y="296" width="320" height="2" fill="#B59A74"/>' + "".join(
+            f'<ellipse cx="{x}" cy="{y}" rx="18" ry="12" fill="#C9A26B" stroke="#9C7A48"/>' for (x, y) in [(165, 312), (238, 314), (200, 322)])
+    if fiori == "bulbo":
+        out = '<path d="M200,335 C160,330 165,280 200,262 C235,280 240,330 200,335Z" fill="' + col_fiori + '" stroke="#7A3B4E"/>' + \
+              "".join(f'<path d="M200,262 q{-6+i*4},-60 {-10+i*6},-130" stroke="#5E8A4E" stroke-width="5" fill="none" stroke-linecap="round"/>' for i in range(4)) + \
+              "".join(f'<circle cx="{200 + 18*math.cos(j*0.6)}" cy="{118 + 18*math.sin(j*0.6)}" r="3" fill="#F2EEE6"/>' for j in range(11))
+    return out
 
 
 PIANTE_GENERICHE = {
@@ -363,6 +401,40 @@ PIANTE_GENERICHE = {
     "liquirizia": ("Liquirizia", "Glycyrrhiza glabra", ("composte", "#6C9558", "spiga", "#8D7FC8")),
     "mirto": ("Mirto", "Myrtus communis", ("ovate", "#3F6B44", "bacche", "#2E2A55")),
     "rosa-canina": ("Rosa canina", "Rosa canina", ("composte", "#5E8A4E", "bacche", "#D2321F")),
+    "limone": ("Limone", "Citrus × limon", ("ovate", "#3F7A3F", "agrumi", "#F2D33A")),
+    "arancio-amaro": ("Arancio amaro", "Citrus × aurantium", ("ovate", "#3B6E3A", "agrumi", "#EE8A1E")),
+    "mirtillo": ("Mirtillo nero", "Vaccinium myrtillus", ("ovate", "#6E9A4A", "bacche", "#2F3368")),
+    "fico": ("Fico", "Ficus carica", ("cuore", "#6C8F48", "frutti", "#6B3D5C")),
+    "melograno": ("Melograno", "Punica granatum", ("lanceolate", "#4E7E3E", "frutti", "#B3262A")),
+    "castagno": ("Castagno", "Castanea sativa", ("lanceolate", "#557F3E", "ricci", "#8FA83C")),
+    "ulivo": ("Ulivo", "Olea europaea", ("lanceolate", "#8FA28E", "bacche", "#4A5A2A")),
+    "fico-india": ("Fico d'India", "Opuntia ficus-indica", ("pale", "#7FA35A", "", "#E8892A")),
+    "ginepro": ("Ginepro", "Juniperus communis", ("aghi", "#557A5E", "bacche", "#3A4E78")),
+    "carrubo": ("Carrubo", "Ceratonia siliqua", ("composte", "#3F6B3A", "baccelli", "#5A3A22")),
+    "quercia": ("Quercia", "Quercus robur", ("ovate", "#4E7A3C", "frutti", "#9C7A3C")),
+    "frassino-manna": ("Frassino da manna", "Fraxinus ornus", ("composte", "#5E8A4E", "corimbo", "#F6F2E2", "#E2D8B8")),
+    "pino-mugo": ("Pino mugo", "Pinus mugo", ("aghi", "#2F5A3A", "coni", "#9C7A4A")),
+    "ippocastano": ("Ippocastano", "Aesculus hippocastanum", ("ovate", "#5E8A4E", "ricci", "#9DB65A")),
+    "equiseto": ("Equiseto", "Equisetum arvense", ("filiformi", "#6E9A4A", "", "#000")),
+    "gramigna": ("Gramigna", "Elymus repens", ("lanceolate", "#8AAA6A", "spiga", "#B5B06A")),
+    "mais": ("Mais (stigmi)", "Zea mays", ("lanceolate", "#6F9A4E", "pannocchia", "#F0C640")),
+    "borragine": ("Borragine", "Borago officinalis", ("ovate", "#6E8F5E", "cinque", "#3F73D6", "#2A2A2A")),
+    "cipolla": ("Cipolla", "Allium cepa", ("lanceolate", "#5E8A4E", "bulbo", "#A8405C")),
+    "patata": ("Patata", "Solanum tuberosum", ("composte", "#5E8A4E", "tuberi", "#fff")),
+    "cavolo": ("Cavolo", "Brassica oleracea", ("cuore", "#7FA0A0", "cinque", "#F0D23A", "#E0B020")),
+    "elicriso": ("Elicriso", "Helichrysum italicum", ("aghi", "#A9B3A6", "corimbo", "#E8B92A", "#D19A1A")),
+    "origano": ("Origano", "Origanum vulgare", ("ovate", "#5E8A4E", "corimbo", "#E2B0D2", "#B07AA8")),
+    "viola": ("Viola mammola", "Viola odorata", ("rosetta", "#4E7E3E", "cinque", "#6A3FA8", "#F2D16B")),
+    "bardana": ("Bardana", "Arctium lappa", ("cuore", "#6E8F5E", "ricci", "#8A5A9A")),
+    "centaurea": ("Centaurea minore", "Centaurium erythraea", ("lanceolate", "#6E9A4A", "corimbo", "#E46A9A", "#F2D16B")),
+    "vite": ("Vite", "Vitis vinifera", ("cuore", "#B0402E", "bacche", "#4A2A5A")),
+    "valeriana": ("Valeriana", "Valeriana officinalis", ("composte", "#5E8A4E", "corimbo", "#F2C8D6", "#E8A8BE")),
+    "luppolo": ("Luppolo", "Humulus lupulus", ("cuore", "#5E8A4E", "coni", "#C9D27A")),
+    "arnica": ("Arnica", "Arnica montana", ("ovate", "#6E9A4A", "margherita", "#F2A61C", "#D98A12")),
+    "cicoria": ("Cicoria selvatica", "Cichorium intybus", ("rosetta", "#6A9255", "margherita", "#7FA6E8", "#5A86D0")),
+    "verbasco": ("Verbasco", "Verbascum thapsus", ("ovate", "#B5BFAE", "spiga", "#F2D23A")),
+    "ciliegio": ("Ciliegio", "Prunus avium", ("ovate", "#5E8A4E", "frutti", "#B81E2A")),
+    "peperoncino": ("Peperoncino", "Capsicum annuum", ("ovate", "#4E8A3E", "baccelli", "#D3261C")),
 }
 
 PREPARAZIONI_EXTRA = {
@@ -371,6 +443,7 @@ PREPARAZIONI_EXTRA = {
     "sciroppo": ("Sciroppo di fiori", "acqua, zucchero e fiori", lambda: bottiglia("#EAD9A0", "Sciroppo")),
     "liquore-scuro": ("Nocino", "noci verdi in alcol", lambda: bottiglia("#2E1E12", "Nocino")),
     "liquore-mirto": ("Liquore di mirto", "bacche in alcol", lambda: bottiglia("#3A1830", "Mirto")),
+    "enolito-rosso": ("Vino caldo", "vino rosso e spezie", lambda: bottiglia("#7A1E2A", "Vino")),
     "liquore-verde": ("Liquore di erbe", "fiori e semi in alcol", lambda: bottiglia("#B9C34A", "Liquore")),
 }
 
