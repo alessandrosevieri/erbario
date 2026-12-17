@@ -2,14 +2,14 @@
 // Nessuna IA: la ricerca è testuale e deterministica su un indice precalcolato.
 
 import { normalizza } from './util.js';
-import { analizzaDomanda, corrisponde, corrispondeAlcuno, SINONIMI } from './ricerca.js';
+import { analizzaDomanda, corrisponde, corrispondeAlcuno, alternativeDi, SINONIMI } from './ricerca.js';
 
 /** Valori fissi dei filtri, nell'ordine in cui vengono mostrati. */
 export const TIPI_PREPARAZIONE = [
   'Infuso', 'Decotto', 'Macerato a freddo', 'Oleolito',
   'Tintura/Alcolito', 'Impacco/Cataplasma', 'Miele/Enolito',
 ];
-export const PARTI_PIANTA = ['Fiori', 'Foglie', 'Radici', 'Semi/Bacche', 'Corteccia', 'Sommità'];
+export const PARTI_PIANTA = ['Fiori', 'Foglie', 'Sommità', 'Radici', 'Corteccia', 'Semi/Bacche', 'Frutti', 'Gemme', 'Bulbi/Tuberi', 'Altro'];
 
 /** Immagine predefinita per tipo di preparazione (se la preparazione non ne indica una). */
 export const IMMAGINE_TIPO = {
@@ -53,10 +53,10 @@ function preparaPianta(p) {
     ...p,
     immagine: p.immagine || IMMAGINE_SEGNAPOSTO,
     _tipi: tipi,
-    _indice: normalizza(testoIndice),
+    _indice: ` ${normalizza(testoIndice)} `, // spazi ai lati: servono al confronto per parole intere
     preparazioni: p.preparazioni.map((x) => ({
       ...x,
-      _indice: normalizza([x.tipo, x.titolo, x.parte, x.solvente, ...(x.usi ?? [])].join(' ')),
+      _indice: ` ${normalizza([x.tipo, x.titolo, x.parte, x.solvente, ...(x.usi ?? [])].join(' '))} `,
     })),
   };
 }
@@ -80,7 +80,7 @@ export function filtraPiante(piante, { testo = '', tipi = [], regioni = [], part
   let { concetti, concettiDisturbi, disturbi } = analizzaDomanda(testo);
   // disturbi scelti dalla lista: basta che la pianta ne tratti uno (OR nel gruppo)
   const gruppiScelti = SINONIMI.filter((g) => scelti.includes(g.etichetta));
-  const alternativeScelte = gruppiScelti.flatMap((g) => g.cerca.map(normalizza));
+  const alternativeScelte = gruppiScelti.flatMap(alternativeDi);
   if (alternativeScelte.length) {
     concetti.push(alternativeScelte);
     for (const g of gruppiScelti) if (!disturbi.includes(g.etichetta)) disturbi.push(g.etichetta);
@@ -113,7 +113,7 @@ export function filtraPiante(piante, { testo = '', tipi = [], regioni = [], part
 /** Disturbi della lista che hanno almeno una preparazione nell'archivio. */
 export function disturbiDisponibili(piante) {
   return SINONIMI.filter((g) => {
-    const alt = g.cerca.map(normalizza);
+    const alt = alternativeDi(g);
     return piante.some((p) => p.preparazioni.some((x) => alt.some((a) => x._indice.includes(a))));
   }).map((g) => g.etichetta);
 }

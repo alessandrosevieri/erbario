@@ -12,6 +12,9 @@
 
 import { normalizza } from './util.js';
 
+/** Alternative di un disturbo come parole intere (con spazi ai lati): "vene" non trova "Veneto". */
+export const alternativeDi = (g) => g.cerca.map((c) => ` ${normalizza(c)} `);
+
 export const SINONIMI = [
   { etichetta: 'mal di testa', frasi: ['mal di testa', 'mal di capo', 'dolore alla testa', 'testa che fa male', 'cefalea', 'emicrania'], cerca: ['mal di testa', 'cefalea'] },
   { etichetta: 'mal di gola', frasi: ['mal di gola', 'gola irritata', 'gola infiammata', 'faringite', 'raucedine', 'abbassamento di voce', 'gola'], cerca: ['gola'] },
@@ -26,19 +29,26 @@ export const SINONIMI = [
   { etichetta: 'nausea', frasi: ['nausea', 'vomito', 'mal d auto', 'mal di mare', 'voltastomaco'], cerca: ['nausea'] },
   { etichetta: 'stitichezza', frasi: ['stitichezza', 'stitico', 'stitica', 'stipsi', 'intestino pigro', 'non vado in bagno'], cerca: ['stitichezza'] },
   { etichetta: 'poco appetito', frasi: ['inappetenza', 'poco appetito', 'non ho fame', 'appetito', 'aperitivo'], cerca: ['appetito'] },
+  { etichetta: 'diarrea', frasi: ['diarrea', 'dissenteria', 'scariche', 'intestino irritato', 'mal di pancia con diarrea'], cerca: ['diarrea'] },
+  { etichetta: 'vie urinarie', frasi: ['cistite', 'bruciore a urinare', 'bruciore urinario', 'vie urinarie', 'vescica', 'urinare', 'pipi che brucia', 'calcoli renali', 'reni'], cerca: ['vie urinarie'] },
+  { etichetta: 'gambe pesanti e vene', frasi: ['gambe pesanti', 'gambe gonfie', 'vene varicose', 'varici', 'capillari', 'circolazione', 'vene'], cerca: ['gambe pesanti', 'vene'] },
+  { etichetta: 'verruche', frasi: ['verruche', 'verruca', 'porri sulla pelle'], cerca: ['verruche'] },
+  { etichetta: 'foruncoli e brufoli', frasi: ['foruncoli', 'foruncolo', 'brufoli', 'brufolo', 'acne', 'ascesso', 'pelle impura'], cerca: ['foruncoli', 'brufoli'] },
+  { etichetta: 'piedi sudati', frasi: ['piedi sudati', 'sudore dei piedi', 'piedi che puzzano', 'sudorazione dei piedi'], cerca: ['piedi sudati'] },
   { etichetta: 'dolori mestruali', frasi: ['dolori mestruali', 'mestruazioni', 'ciclo doloroso', 'ciclo'], cerca: ['dolori mestruali'] },
   { etichetta: 'scottature', frasi: ['scottature', 'scottatura', 'scottato', 'scottata', 'bruciature', 'bruciatura', 'ustione', 'eritema solare'], cerca: ['scottature'] },
   { etichetta: 'punture di insetto', frasi: ['punture di insetto', 'puntura di zanzara', 'punture di zanzara', 'puntura di vespa', 'puntura di ape', 'zanzare', 'zanzara', 'vespa', 'puntura', 'punture'], cerca: ['punture'] },
   { etichetta: 'piccoli tagli', frasi: ['taglio', 'tagli', 'tagliato', 'ferita', 'ferite', 'graffio', 'graffi', 'escoriazione', 'sbucciatura'], cerca: ['tagli', 'ferite'] },
   { etichetta: 'pelle arrossata o secca', frasi: ['pelle arrossata', 'pelle secca', 'pelle screpolata', 'screpolature', 'mani screpolate', 'labbra screpolate', 'geloni', 'arrossamento', 'irritazione', 'prurito', 'pelle'], cerca: ['pelle', 'screpolature'] },
-  { etichetta: 'dolori muscolari e articolari', frasi: ['dolori muscolari', 'dolori articolari', 'mal di schiena', 'torcicollo', 'reumatismi', 'artrosi', 'contusione', 'contusioni', 'botta', 'botte', 'lividi', 'dolori', 'dolore', 'muscoli', 'articolazioni'], cerca: ['dolori muscolari', 'dolori articolari', 'contusioni'] },
+  { etichetta: 'dolori muscolari e articolari', frasi: ['dolori muscolari', 'dolori articolari', 'mal di schiena', 'torcicollo', 'reumatismi', 'artrosi', 'contusione', 'contusioni', 'botta', 'botte', 'lividi', 'livido', 'storta', 'distorsione', 'dolori', 'dolore', 'muscoli', 'articolazioni'], cerca: ['dolori muscolari', 'dolori articolari', 'contusioni', 'lividi'] },
   { etichetta: 'stanchezza', frasi: ['stanchezza', 'stanco', 'stanca', 'spossatezza', 'debolezza', 'convalescenza', 'ricostituente'], cerca: ['stanchezza', 'ricostituente'] },
   { etichetta: 'bocca, gengive e alito', frasi: ['gengive', 'mal di denti', 'denti', 'alito cattivo', 'alito', 'afte', 'bocca'], cerca: ['gengive', 'denti', 'alito', 'afte'] },
-  { etichetta: 'capelli', frasi: ['capelli', 'forfora', 'caduta dei capelli'], cerca: ['capelli'] },
+  { etichetta: 'capelli', frasi: ['caduta dei capelli', 'capelli', 'forfora'], cerca: ['capelli'] },
+  { etichetta: 'unghie fragili', frasi: ['unghie fragili', 'unghie'], cerca: ['unghie'] },
   { etichetta: 'depurativo', frasi: ['depurare', 'depurativo', 'disintossicare', 'fegato', 'cura di primavera'], cerca: ['depurativo', 'fegato'] },
   { etichetta: 'diuretico', frasi: ['diuretico', 'ritenzione', 'gonfiore alle gambe', 'fare pipi'], cerca: ['diuretico'] },
   { etichetta: 'cuore', frasi: ['cuore', 'palpitazioni', 'batticuore'], cerca: ['cuore'] },
-  { etichetta: 'occhi stanchi', frasi: ['occhi stanchi', 'occhi', 'palpebre'], cerca: ['occhi'] },
+  { etichetta: 'occhi stanchi', frasi: ['occhi stanchi', 'occhi gonfi', 'borse sotto gli occhi', 'occhi', 'palpebre'], cerca: ['occhi'] },
 ];
 
 // Parole di contorno da ignorare nelle domande
@@ -75,8 +85,8 @@ export function analizzaDomanda(testo) {
       q = q.replaceAll(` ${f} `, ' ');
       if (!disturbi.includes(g.etichetta)) {
         disturbi.push(g.etichetta);
-        concetti.push(g.cerca.map(normalizza));
-        concettiDisturbi.push(g.cerca.map(normalizza));
+        concetti.push(alternativeDi(g));
+        concettiDisturbi.push(alternativeDi(g));
       }
     }
   }
@@ -84,12 +94,13 @@ export function analizzaDomanda(testo) {
   for (const parola of q.split(' ')) {
     if (!parola || PAROLE_VUOTE.has(parola) || parola.length < 2) continue;
     // tolleranza sulla desinenza: "scottatura" trova "scottature"
-    concetti.push([parola.length > 4 ? parola.slice(0, -1) : parola]);
+    // parola libera: deve INIZIARE una parola della scheda ("sardegn" trova "sardegna")
+    concetti.push([` ${parola.length > 4 ? parola.slice(0, -1) : parola}`]);
   }
   return { concetti, concettiDisturbi, disturbi };
 }
 
-/** true se il testo indicizzato contiene tutti i concetti. */
+/** true se il testo indicizzato (con spazi ai lati) contiene tutti i concetti. */
 export function corrisponde(indice, concetti) {
   return concetti.every((alternative) => alternative.some((a) => indice.includes(a)));
 }
