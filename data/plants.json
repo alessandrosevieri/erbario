@@ -18,7 +18,7 @@
       ],
       "nome_scientifico": "Malva sylvestris L.",
       "famiglia": "Malvaceae",
-      "immagine": "img/foto/malva.jpg",
+      "immagine": "img/foto/malva.webp",
       "immagine_credito": "Foto: Jean-Pol GRANDMONT — CC BY 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Fiori",
@@ -209,7 +209,7 @@
       ],
       "nome_scientifico": "Hypericum perforatum L.",
       "famiglia": "Hypericaceae",
-      "immagine": "img/foto/iperico.jpg",
+      "immagine": "img/foto/iperico.webp",
       "immagine_credito": "Foto: Olivier Pichard — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Sommità",
@@ -366,8 +366,8 @@
       "nome_scientifico": "Salvia rosmarinus Spenn. (sin. Rosmarinus officinalis L.)",
       "nome_scientifico_ricerca": "Rosmarinus officinalis",
       "famiglia": "Lamiaceae",
-      "immagine": "img/piante/rosmarino.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/rosmarino.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Foglie",
         "Sommità"
@@ -534,7 +534,8 @@
         "confusioni": [
           "Confusione rara; da giovane potrebbe ricordare l'erica o il ginepro, ma l'odore lo distingue subito."
         ]
-      }
+      },
+      "illustrazione": "img/piante/rosmarino.svg"
     },
     {
       "id": "camomilla",
@@ -551,7 +552,7 @@
       ],
       "nome_scientifico": "Matricaria chamomilla L.",
       "famiglia": "Asteraceae",
-      "immagine": "img/foto/camomilla.jpg",
+      "immagine": "img/foto/camomilla.webp",
       "immagine_credito": "Foto: Emőke Dénes — CC BY-SA 4.0, via Wikimedia Commons",
       "parti_usate": [
         "Fiori"
@@ -740,7 +741,7 @@
       "nome_scientifico": "Taraxacum officinale (L.) Weber ex F.H.Wigg.",
       "nome_scientifico_ricerca": "Taraxacum officinale",
       "famiglia": "Asteraceae",
-      "immagine": "img/foto/tarassaco.jpg",
+      "immagine": "img/foto/tarassaco.webp",
       "immagine_credito": "Foto: Vikiçizer — CC BY-SA 4.0, via Wikimedia Commons",
       "parti_usate": [
         "Radici",
@@ -910,7 +911,7 @@
       ],
       "nome_scientifico": "Salvia officinalis L.",
       "famiglia": "Lamiaceae",
-      "immagine": "img/foto/salvia.jpg",
+      "immagine": "img/foto/salvia.webp",
       "immagine_credito": "Foto: Walter Pöder, [1] — Public domain, via Wikimedia Commons",
       "parti_usate": [
         "Foglie",
@@ -1094,8 +1095,8 @@
       ],
       "nome_scientifico": "Urtica dioica L.",
       "famiglia": "Urticaceae",
-      "immagine": "img/foto/ortica.jpg",
-      "immagine_credito": "Foto: VerboseDreamer — CC BY-SA 3.0, via Wikimedia Commons",
+      "immagine": "img/foto/ortica.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Foglie",
         "Sommità",
@@ -1257,8 +1258,7 @@
           "Ortica minore (Urtica urens): annuale, più piccola, usi analoghi."
         ]
       },
-      "illustrazione": "img/piante/ortica.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:D%C3%A9tail_d%27une_ortie_%C3%A0_Grez-Doiceau_001.jpg"
+      "illustrazione": "img/piante/ortica.svg"
     },
     {
       "id": "biancospino",
@@ -1275,8 +1275,8 @@
       ],
       "nome_scientifico": "Crataegus monogyna Jacq.",
       "famiglia": "Rosaceae",
-      "immagine": "img/foto/biancospino.jpg",
-      "immagine_credito": "Foto: Ikmo-ned — CC BY-SA 3.0, via Wikimedia Commons",
+      "immagine": "img/foto/biancospino.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Sommità",
         "Fiori",
@@ -1435,8 +1435,7 @@
           "Biancospino comune (Crataegus laevigata, a 2–3 stili) ha usi tradizionali analoghi."
         ]
       },
-      "illustrazione": "img/piante/biancospino.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:FrancePaysDeLaLoireSaintMarsSurLaFutaieAubepine.jpg"
+      "illustrazione": "img/piante/biancospino.svg"
     },
     {
       "id": "lavanda",
@@ -1449,8 +1448,8 @@
       ],
       "nome_scientifico": "Lavandula angustifolia Mill.",
       "famiglia": "Lamiaceae",
-      "immagine": "img/foto/lavanda.jpg",
-      "immagine_credito": "Foto: Brice — CC BY-SA 3.0, via Wikimedia Commons",
+      "immagine": "img/foto/lavanda.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Fiori",
         "Sommità"
@@ -1580,8 +1579,7 @@
           "Lavandino (ibrido coltivato) ha profumo più canforato."
         ]
       },
-      "illustrazione": "img/piante/lavanda.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Abbaye_de_senanque_lavande.jpg"
+      "illustrazione": "img/piante/lavanda.svg"
     },
     {
       "id": "menta",
@@ -1598,7 +1596,7 @@
       ],
       "nome_scientifico": "Mentha × piperita L.",
       "famiglia": "Lamiaceae",
-      "immagine": "img/foto/menta.jpg",
+      "immagine": "img/foto/menta.webp",
       "immagine_credito": "Foto: Downtowngal — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Foglie",
@@ -1735,7 +1733,7 @@
       ],
       "nome_scientifico": "Melissa officinalis L.",
       "famiglia": "Lamiaceae",
-      "immagine": "img/foto/melissa.jpg",
+      "immagine": "img/foto/melissa.webp",
       "immagine_credito": "Foto: Semnoz — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Foglie",
@@ -1874,7 +1872,7 @@
       ],
       "nome_scientifico": "Foeniculum vulgare Mill.",
       "famiglia": "Apiaceae",
-      "immagine": "img/foto/finocchio.jpg",
+      "immagine": "img/foto/finocchio.webp",
       "immagine_credito": "Foto: FASTILY (TALK) — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Semi/Bacche",
@@ -2015,8 +2013,8 @@
       ],
       "nome_scientifico": "Laurus nobilis L.",
       "famiglia": "Lauraceae",
-      "immagine": "img/foto/alloro.jpg",
-      "immagine_credito": "Foto: Karduelis — Public domain, via Wikimedia Commons",
+      "immagine": "img/foto/alloro.webp",
+      "immagine_credito": "Foto: No machine-readable author provided. Keisotyo assumed (based on copyright claims). — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Foglie",
         "Semi/Bacche"
@@ -2139,7 +2137,7 @@
         ]
       },
       "illustrazione": "img/piante/alloro.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Akdeniz_defnesi-2.JPG"
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Ceroplastes_rubens_01.jpg"
     },
     {
       "id": "sambuco",
@@ -2152,8 +2150,8 @@
       ],
       "nome_scientifico": "Sambucus nigra L.",
       "famiglia": "Adoxaceae",
-      "immagine": "img/foto/sambuco.jpg",
-      "immagine_credito": "Foto: Rosser1954 Roger Griffith — Public domain, via Wikimedia Commons",
+      "immagine": "img/foto/sambuco.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Fiori",
         "Semi/Bacche",
@@ -2284,8 +2282,7 @@
           "Il sambuco rosso (Sambucus racemosa) di montagna ha bacche rosse con semi tossici."
         ]
       },
-      "illustrazione": "img/piante/sambuco.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Elder_growing_on_Sycamore,_Dalry,_Scotland.JPG"
+      "illustrazione": "img/piante/sambuco.svg"
     },
     {
       "id": "tiglio",
@@ -2293,8 +2290,8 @@
       "nomi_dialettali": [],
       "nome_scientifico": "Tilia cordata Mill.",
       "famiglia": "Malvaceae",
-      "immagine": "img/foto/tiglio.jpg",
-      "immagine_credito": "Foto: Jean-Pol GRANDMONT — CC BY 2.5, via Wikimedia Commons",
+      "immagine": "img/foto/tiglio.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Fiori"
       ],
@@ -2378,8 +2375,7 @@
           "I tigli ornamentali argentati (Tilia tomentosa) sono spesso raccolti allo stesso modo; scegliere alberi lontani dal traffico."
         ]
       },
-      "illustrazione": "img/piante/tiglio.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Barben%C3%A7on_AR1bJPG.jpg"
+      "illustrazione": "img/piante/tiglio.svg"
     },
     {
       "id": "calendula",
@@ -2396,7 +2392,7 @@
       ],
       "nome_scientifico": "Calendula officinalis L.",
       "famiglia": "Asteraceae",
-      "immagine": "img/foto/calendula.jpg",
+      "immagine": "img/foto/calendula.webp",
       "immagine_credito": "Foto: I took this photo in the dunes near Katwijk — Public domain, via Wikimedia Commons",
       "parti_usate": [
         "Fiori"
@@ -2534,7 +2530,7 @@
       ],
       "nome_scientifico": "Thymus vulgaris L.",
       "famiglia": "Lamiaceae",
-      "immagine": "img/foto/timo.jpg",
+      "immagine": "img/foto/timo.webp",
       "immagine_credito": "Foto: Isasza — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Foglie",
@@ -2680,7 +2676,7 @@
       ],
       "nome_scientifico": "Achillea millefolium L.",
       "famiglia": "Asteraceae",
-      "immagine": "img/foto/achillea.jpg",
+      "immagine": "img/foto/achillea.webp",
       "immagine_credito": "Foto: Sebastian Wallroth — CC BY 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Sommità",
@@ -2817,8 +2813,8 @@
       ],
       "nome_scientifico": "Plantago lanceolata L.",
       "famiglia": "Plantaginaceae",
-      "immagine": "img/foto/piantaggine.jpg",
-      "immagine_credito": "Foto: AnRo0002 — CC0, via Wikimedia Commons",
+      "immagine": "img/foto/piantaggine.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Foglie"
       ],
@@ -2929,8 +2925,7 @@
           "PERICOLO: le rosette giovani della digitale (Digitalis spp.), molto tossica, possono assomigliare a quelle della piantaggine maggiore. La digitale ha foglie morbide e vellutate, con nervature a rete, NON parallele."
         ]
       },
-      "illustrazione": "img/piante/piantaggine.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:20170602Plantago_lanceolata.jpg"
+      "illustrazione": "img/piante/piantaggine.svg"
     },
     {
       "id": "altea",
@@ -2947,7 +2942,7 @@
       ],
       "nome_scientifico": "Althaea officinalis L.",
       "famiglia": "Malvaceae",
-      "immagine": "img/foto/altea.jpg",
+      "immagine": "img/foto/altea.webp",
       "immagine_credito": "Foto: Kristian Peters -- Fabelfroh 12:58, 19 November 2006 (UTC) — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Radici",
@@ -3086,7 +3081,7 @@
       ],
       "nome_scientifico": "Linum usitatissimum L.",
       "famiglia": "Linaceae",
-      "immagine": "img/foto/lino.jpg",
+      "immagine": "img/foto/lino.webp",
       "immagine_credito": "Foto: Georges Seguin (Okki) — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Semi/Bacche"
@@ -3222,8 +3217,8 @@
       ],
       "nome_scientifico": "Gentiana lutea L.",
       "famiglia": "Gentianaceae",
-      "immagine": "img/foto/genziana.jpg",
-      "immagine_credito": "Foto: Böhringer Friedrich — CC BY-SA 2.5, via Wikimedia Commons",
+      "immagine": "img/foto/genziana.webp",
+      "immagine_credito": "Foto: Hedwig Storch — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Radici"
       ],
@@ -3340,7 +3335,7 @@
         ]
       },
       "illustrazione": "img/piante/genziana.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Gelber_Enzian,_Gentiana_lutea_02.JPG"
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Gelber_Enzian_(Gentiana_lutea)_5708.JPG"
     },
     {
       "id": "noce",
@@ -3357,8 +3352,8 @@
       ],
       "nome_scientifico": "Juglans regia L.",
       "famiglia": "Juglandaceae",
-      "immagine": "img/foto/noce.jpg",
-      "immagine_credito": "Foto: Johann Jaritz — CC BY-SA 3.0 at, via Wikimedia Commons",
+      "immagine": "img/foto/noce.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Semi/Bacche",
         "Foglie"
@@ -3481,8 +3476,7 @@
           "Non confondere con l'ailanto (Ailanthus altissima), infestante dalle foglie simili ma molto più lunghe e dall'odore sgradevole."
         ]
       },
-      "illustrazione": "img/piante/noce.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Ferlach_Bodental_Bodenbauer_Nussbaum_am_Wirtschaftsgebaeude_16102013_989.jpg"
+      "illustrazione": "img/piante/noce.svg"
     },
     {
       "id": "salice",
@@ -3499,7 +3493,7 @@
       ],
       "nome_scientifico": "Salix alba L.",
       "famiglia": "Salicaceae",
-      "immagine": "img/foto/salice.jpg",
+      "immagine": "img/foto/salice.webp",
       "immagine_credito": "Foto: Uwe Hermann — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Corteccia"
@@ -3613,8 +3607,8 @@
       ],
       "nome_scientifico": "Glycyrrhiza glabra L.",
       "famiglia": "Fabaceae",
-      "immagine": "img/foto/liquirizia.jpg",
-      "immagine_credito": "Foto: Georges Seguin (Okki) — CC BY-SA 3.0, via Wikimedia Commons",
+      "immagine": "img/foto/liquirizia.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Radici"
       ],
@@ -3702,8 +3696,7 @@
           "La liquirizia selvatica non ha sosia pericolosi comuni, ma la raccolta delle radici richiede di riconoscere la pianta in fioritura."
         ]
       },
-      "illustrazione": "img/piante/liquirizia.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Bambouseraie_de_Prafrance_20100904_012.jpg"
+      "illustrazione": "img/piante/liquirizia.svg"
     },
     {
       "id": "mirto",
@@ -3720,7 +3713,7 @@
       ],
       "nome_scientifico": "Myrtus communis L.",
       "famiglia": "Myrtaceae",
-      "immagine": "img/foto/mirto.jpg",
+      "immagine": "img/foto/mirto.webp",
       "immagine_credito": "Foto: Raffi Kojian — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Semi/Bacche",
@@ -3862,7 +3855,7 @@
       ],
       "nome_scientifico": "Rosa canina L.",
       "famiglia": "Rosaceae",
-      "immagine": "img/foto/rosa-canina.jpg",
+      "immagine": "img/foto/rosa-canina.webp",
       "immagine_credito": "Foto: Roberta F. — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Semi/Bacche",
@@ -3973,8 +3966,8 @@
       ],
       "nome_scientifico": "Citrus × limon (L.) Osbeck",
       "famiglia": "Rutaceae",
-      "immagine": "img/foto/limone.jpg",
-      "immagine_credito": "Foto: Philmarin — CC BY-SA 3.0, via Wikimedia Commons",
+      "immagine": "img/foto/limone.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Frutti"
       ],
@@ -4090,8 +4083,7 @@
           "Nessun sosia pericoloso."
         ]
       },
-      "illustrazione": "img/piante/limone.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Albatera_C._limon-1.jpg"
+      "illustrazione": "img/piante/limone.svg"
     },
     {
       "id": "arancio-amaro",
@@ -4108,7 +4100,7 @@
       ],
       "nome_scientifico": "Citrus × aurantium L.",
       "famiglia": "Rutaceae",
-      "immagine": "img/foto/arancio-amaro.jpg",
+      "immagine": "img/foto/arancio-amaro.webp",
       "immagine_credito": "Foto: Abrahami — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Fiori",
@@ -4239,7 +4231,7 @@
       ],
       "nome_scientifico": "Vaccinium myrtillus L.",
       "famiglia": "Ericaceae",
-      "immagine": "img/foto/mirtillo.jpg",
+      "immagine": "img/foto/mirtillo.webp",
       "immagine_credito": "Foto: Gocedelcevdh — Public domain, via Wikimedia Commons",
       "parti_usate": [
         "Frutti",
@@ -4343,8 +4335,8 @@
       ],
       "nome_scientifico": "Ficus carica L.",
       "famiglia": "Moraceae",
-      "immagine": "img/foto/fico.jpg",
-      "immagine_credito": "Foto: Vulcano — CC BY-SA 3.0, via Wikimedia Commons",
+      "immagine": "img/foto/fico.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Frutti",
         "Altro"
@@ -4466,8 +4458,7 @@
           "Nessun sosia pericoloso."
         ]
       },
-      "illustrazione": "img/piante/fico.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:La_figuera.JPG"
+      "illustrazione": "img/piante/fico.svg"
     },
     {
       "id": "melograno",
@@ -4484,7 +4475,7 @@
       ],
       "nome_scientifico": "Punica granatum L.",
       "famiglia": "Lythraceae",
-      "immagine": "img/foto/melograno.jpg",
+      "immagine": "img/foto/melograno.webp",
       "immagine_credito": "Foto: Ellywa at nl.wikipedia — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Frutti",
@@ -4586,8 +4577,8 @@
       ],
       "nome_scientifico": "Castanea sativa Mill.",
       "famiglia": "Fagaceae",
-      "immagine": "img/foto/castagno.jpg",
-      "immagine_credito": "Foto: Josemiriarte — CC BY-SA 3.0, via Wikimedia Commons",
+      "immagine": "img/foto/castagno.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Foglie",
         "Frutti",
@@ -4676,8 +4667,7 @@
           "PERICOLO: le 'castagne matte' dell'ippocastano sono tossiche. L'ippocastano ha foglie palmate (come una mano aperta) e ricci con poche spine corte; la castagna vera ha una punta e ricci fittamente spinosi."
         ]
       },
-      "illustrazione": "img/piante/castagno.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Castanea_sativa_(4).JPG"
+      "illustrazione": "img/piante/castagno.svg"
     },
     {
       "id": "ulivo",
@@ -4694,8 +4684,8 @@
       ],
       "nome_scientifico": "Olea europaea L.",
       "famiglia": "Oleaceae",
-      "immagine": "img/foto/ulivo.jpg",
-      "immagine_credito": "Foto: Alexander Ivanov — Public domain, via Wikimedia Commons",
+      "immagine": "img/foto/ulivo.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Foglie",
         "Frutti"
@@ -4785,8 +4775,7 @@
           "L'oleandro (Nerium oleander), velenosissimo, ha foglie più lunghe, coriacee, verdi su entrambe le facce e in gruppi di 3: non ha la pagina inferiore argentata dell'ulivo."
         ]
       },
-      "illustrazione": "img/piante/ulivo.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Alexander_Andrejewitsch_Iwanow_004.jpg"
+      "illustrazione": "img/piante/ulivo.svg"
     },
     {
       "id": "fico-india",
@@ -4799,7 +4788,7 @@
       ],
       "nome_scientifico": "Opuntia ficus-indica (L.) Mill.",
       "famiglia": "Cactaceae",
-      "immagine": "img/foto/fico-india.jpg",
+      "immagine": "img/foto/fico-india.webp",
       "immagine_credito": "Foto: autore sconosciuto — CC BY 2.5, via Wikimedia Commons",
       "parti_usate": [
         "Fiori",
@@ -4927,8 +4916,8 @@
       "nomi_dialettali": [],
       "nome_scientifico": "Juniperus communis L.",
       "famiglia": "Cupressaceae",
-      "immagine": "img/foto/ginepro.jpg",
-      "immagine_credito": "Foto: Chmee2 — CC BY-SA 3.0, via Wikimedia Commons",
+      "immagine": "img/foto/ginepro.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Semi/Bacche"
       ],
@@ -5012,8 +5001,7 @@
           "Il ginepro coccolone (Juniperus oxycedrus) ha bacche rosso-brune e due strisce bianche sugli aghi."
         ]
       },
-      "illustrazione": "img/piante/ginepro.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Bou%C5%99idla_(2).JPG"
+      "illustrazione": "img/piante/ginepro.svg"
     },
     {
       "id": "carrubo",
@@ -5030,8 +5018,8 @@
       ],
       "nome_scientifico": "Ceratonia siliqua L.",
       "famiglia": "Fabaceae",
-      "immagine": "img/foto/carrubo.jpg",
-      "immagine_credito": "Foto: autore sconosciuto — CC BY-SA 3.0, via Wikimedia Commons",
+      "immagine": "img/foto/carrubo.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Frutti"
       ],
@@ -5143,8 +5131,7 @@
           "Nessun sosia pericoloso."
         ]
       },
-      "illustrazione": "img/piante/carrubo.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Arcosu07.jpg"
+      "illustrazione": "img/piante/carrubo.svg"
     },
     {
       "id": "quercia",
@@ -5161,8 +5148,8 @@
       ],
       "nome_scientifico": "Quercus robur L.",
       "famiglia": "Fagaceae",
-      "immagine": "img/foto/quercia.jpg",
-      "immagine_credito": "Foto: Joseolgon — CC BY-SA 3.0, via Wikimedia Commons",
+      "immagine": "img/foto/quercia.webp",
+      "immagine_credito": "Foto: User:Romfordian — CC BY-SA 4.0, via Wikimedia Commons",
       "parti_usate": [
         "Corteccia",
         "Frutti"
@@ -5253,7 +5240,7 @@
         ]
       },
       "illustrazione": "img/piante/quercia.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Carvalho_de_Calvos_2.jpg"
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Chapel_Amble.jpg"
     },
     {
       "id": "frassino-manna",
@@ -5266,7 +5253,7 @@
       ],
       "nome_scientifico": "Fraxinus ornus L.",
       "famiglia": "Oleaceae",
-      "immagine": "img/foto/frassino-manna.jpg",
+      "immagine": "img/foto/frassino-manna.webp",
       "immagine_credito": "Foto: Claudio Gioseffi — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Altro"
@@ -5361,7 +5348,7 @@
       ],
       "nome_scientifico": "Pinus mugo Turra",
       "famiglia": "Pinaceae",
-      "immagine": "img/foto/pino-mugo.jpg",
+      "immagine": "img/foto/pino-mugo.webp",
       "immagine_credito": "Foto: David Balaban — CC BY 4.0, via Wikimedia Commons",
       "parti_usate": [
         "Gemme"
@@ -5494,8 +5481,8 @@
       ],
       "nome_scientifico": "Aesculus hippocastanum L.",
       "famiglia": "Sapindaceae",
-      "immagine": "img/foto/ippocastano.jpg",
-      "immagine_credito": "Foto: kmortimerjones — CC BY 4.0, via Wikimedia Commons",
+      "immagine": "img/foto/ippocastano.webp",
+      "immagine_credito": "Foto: Plumerianer — CC BY 4.0, via Wikimedia Commons",
       "parti_usate": [
         "Corteccia",
         "Semi/Bacche"
@@ -5579,7 +5566,7 @@
         ]
       },
       "illustrazione": "img/piante/ippocastano.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Aesculus_hippocastanum_654307707.jpg"
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Baumchirurgie_Klosterpark_Weende_20231219_152609.jpg"
     },
     {
       "id": "equiseto",
@@ -5592,8 +5579,8 @@
       ],
       "nome_scientifico": "Equisetum arvense L.",
       "famiglia": "Equisetaceae",
-      "immagine": "img/foto/equiseto.jpg",
-      "immagine_credito": "Foto: Enrico Blasutto — CC BY-SA 3.0, via Wikimedia Commons",
+      "immagine": "img/foto/equiseto.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Altro"
       ],
@@ -5675,8 +5662,7 @@
           "PERICOLO: l'equiseto palustre (Equisetum palustre) è tossico per uomo e bestiame. Ha il primo internodo dei rametti PIÙ CORTO della guaina del fusto; nell'arvense è più lungo."
         ]
       },
-      "illustrazione": "img/piante/equiseto.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Equisetum_arvense_ENBLA07.jpeg"
+      "illustrazione": "img/piante/equiseto.svg"
     },
     {
       "id": "gramigna",
@@ -5693,8 +5679,8 @@
       ],
       "nome_scientifico": "Elymus repens (L.) Gould",
       "famiglia": "Poaceae",
-      "immagine": "img/foto/gramigna.jpg",
-      "immagine_credito": "Foto: Javier martin — Public domain, via Wikimedia Commons",
+      "immagine": "img/foto/gramigna.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Radici"
       ],
@@ -5776,8 +5762,7 @@
           "La gramigna rossa (Cynodon dactylon) ha usi simili nel Sud."
         ]
       },
-      "illustrazione": "img/piante/gramigna.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Agropyrum_repens_2010-5-26_DehesaBoyaldePuertollano.jpg"
+      "illustrazione": "img/piante/gramigna.svg"
     },
     {
       "id": "mais",
@@ -5794,8 +5779,8 @@
       ],
       "nome_scientifico": "Zea mays L.",
       "famiglia": "Poaceae",
-      "immagine": "img/foto/mais.jpg",
-      "immagine_credito": "Foto: Ragunathkp — CC BY-SA 4.0, via Wikimedia Commons",
+      "immagine": "img/foto/mais.webp",
+      "immagine_credito": "Foto: cogdogblog — CC BY 2.0, via Wikimedia Commons",
       "parti_usate": [
         "Altro"
       ],
@@ -5878,7 +5863,7 @@
         ]
       },
       "illustrazione": "img/piante/mais.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:1_Maize01.jpg"
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:2013-365-177_Behold_THE_CORN_(9147807843).jpg"
     },
     {
       "id": "borragine",
@@ -5891,7 +5876,7 @@
       ],
       "nome_scientifico": "Borago officinalis L.",
       "famiglia": "Boraginaceae",
-      "immagine": "img/foto/borragine.jpg",
+      "immagine": "img/foto/borragine.webp",
       "immagine_credito": "Foto: Semnoz — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Fiori",
@@ -5999,8 +5984,8 @@
       ],
       "nome_scientifico": "Allium cepa L.",
       "famiglia": "Amaryllidaceae",
-      "immagine": "img/foto/cipolla.jpg",
-      "immagine_credito": "Foto: rarehero — CC BY 2.0, via Wikimedia Commons",
+      "immagine": "img/foto/cipolla.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Bulbi/Tuberi"
       ],
@@ -6119,8 +6104,7 @@
           "Nessun sosia pericoloso."
         ]
       },
-      "illustrazione": "img/piante/cipolla.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Ail_et_%C3%A9chalotte_au_march%C3%A9_de_Sorgues.jpg"
+      "illustrazione": "img/piante/cipolla.svg"
     },
     {
       "id": "patata",
@@ -6133,7 +6117,7 @@
       ],
       "nome_scientifico": "Solanum tuberosum L.",
       "famiglia": "Solanaceae",
-      "immagine": "img/foto/patata.jpg",
+      "immagine": "img/foto/patata.webp",
       "immagine_credito": "Foto: Juan de Vojníkov — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Bulbi/Tuberi"
@@ -6229,7 +6213,7 @@
       ],
       "nome_scientifico": "Brassica oleracea L.",
       "famiglia": "Brassicaceae",
-      "immagine": "img/foto/cavolo.jpg",
+      "immagine": "img/foto/cavolo.webp",
       "immagine_credito": "Foto: Coentor — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Foglie"
@@ -6327,7 +6311,7 @@
       ],
       "nome_scientifico": "Helichrysum italicum (Roth) G.Don",
       "famiglia": "Asteraceae",
-      "immagine": "img/foto/elicriso.jpg",
+      "immagine": "img/foto/elicriso.webp",
       "immagine_credito": "Foto: Kareha — CC BY 2.5, via Wikimedia Commons",
       "parti_usate": [
         "Sommità",
@@ -6454,8 +6438,8 @@
       ],
       "nome_scientifico": "Origanum vulgare L.",
       "famiglia": "Lamiaceae",
-      "immagine": "img/foto/origano.jpg",
-      "immagine_credito": "Foto: AnRo0002 — CC0, via Wikimedia Commons",
+      "immagine": "img/foto/origano.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Sommità",
         "Foglie"
@@ -6540,8 +6524,7 @@
           "La maggiorana (Origanum majorana) è parente stretta con usi simili."
         ]
       },
-      "illustrazione": "img/piante/origano.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:20130421Origanum_vulgare1.jpg"
+      "illustrazione": "img/piante/origano.svg"
     },
     {
       "id": "viola",
@@ -6558,7 +6541,7 @@
       ],
       "nome_scientifico": "Viola odorata L.",
       "famiglia": "Violaceae",
-      "immagine": "img/foto/viola.jpg",
+      "immagine": "img/foto/viola.webp",
       "immagine_credito": "Foto: AnRo0002 — CC0, via Wikimedia Commons",
       "parti_usate": [
         "Fiori",
@@ -6655,7 +6638,7 @@
       ],
       "nome_scientifico": "Arctium lappa L.",
       "famiglia": "Asteraceae",
-      "immagine": "img/foto/bardana.jpg",
+      "immagine": "img/foto/bardana.webp",
       "immagine_credito": "Foto: No machine-readable author provided. Bogdan assumed (based on copyright claims). — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Radici",
@@ -6758,7 +6741,7 @@
       ],
       "nome_scientifico": "Centaurium erythraea Rafn",
       "famiglia": "Gentianaceae",
-      "immagine": "img/foto/centaurea.jpg",
+      "immagine": "img/foto/centaurea.webp",
       "immagine_credito": "Foto: AnRo0002 — CC0, via Wikimedia Commons",
       "parti_usate": [
         "Sommità"
@@ -6843,7 +6826,7 @@
         ]
       },
       "illustrazione": "img/piante/centaurea.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:20130711Centaurium_erythraea2.jpg"
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:20130711Centaurium_erythraea1.jpg"
     },
     {
       "id": "vite",
@@ -6860,7 +6843,7 @@
       ],
       "nome_scientifico": "Vitis vinifera L.",
       "famiglia": "Vitaceae",
-      "immagine": "img/foto/vite.jpg",
+      "immagine": "img/foto/vite.webp",
       "immagine_credito": "Foto: Wildfeuer — CC BY 2.5, via Wikimedia Commons",
       "parti_usate": [
         "Foglie",
@@ -6997,7 +6980,7 @@
       ],
       "nome_scientifico": "Valeriana officinalis L.",
       "famiglia": "Caprifoliaceae",
-      "immagine": "img/foto/valeriana.jpg",
+      "immagine": "img/foto/valeriana.webp",
       "immagine_credito": "Foto: AnRo0002 — CC0, via Wikimedia Commons",
       "parti_usate": [
         "Radici"
@@ -7097,8 +7080,8 @@
       ],
       "nome_scientifico": "Humulus lupulus L.",
       "famiglia": "Cannabaceae",
-      "immagine": "img/foto/luppolo.jpg",
-      "immagine_credito": "Foto: H. Zell — CC BY-SA 3.0, via Wikimedia Commons",
+      "immagine": "img/foto/luppolo.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Fiori",
         "Gemme"
@@ -7187,8 +7170,7 @@
           "I germogli di tamaro (Dioscorea communis, 'viticcio') sono anch'essi raccolti, ma le bacche rosse sono tossiche."
         ]
       },
-      "illustrazione": "img/piante/luppolo.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Humulus_lupulus_001.JPG"
+      "illustrazione": "img/piante/luppolo.svg"
     },
     {
       "id": "arnica",
@@ -7201,7 +7183,7 @@
       ],
       "nome_scientifico": "Arnica montana L.",
       "famiglia": "Asteraceae",
-      "immagine": "img/foto/arnica.jpg",
+      "immagine": "img/foto/arnica.webp",
       "immagine_credito": "Foto: Bernd Haynold — CC BY-SA 2.5, via Wikimedia Commons",
       "parti_usate": [
         "Fiori"
@@ -7303,7 +7285,7 @@
       ],
       "nome_scientifico": "Cichorium intybus L.",
       "famiglia": "Asteraceae",
-      "immagine": "img/foto/cicoria.jpg",
+      "immagine": "img/foto/cicoria.webp",
       "immagine_credito": "Foto: Alvesgaspar, Tony Wills (10) — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Radici",
@@ -7412,8 +7394,8 @@
       ],
       "nome_scientifico": "Verbascum thapsus L.",
       "famiglia": "Scrophulariaceae",
-      "immagine": "img/foto/verbasco.jpg",
-      "immagine_credito": "Foto: AnRo0002 — CC0, via Wikimedia Commons",
+      "immagine": "img/foto/verbasco.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Fiori",
         "Foglie"
@@ -7494,8 +7476,7 @@
           "La digitale lanosa ha foglie meno feltrose e fiori a campana: tossica."
         ]
       },
-      "illustrazione": "img/piante/verbasco.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:20110702Verbascum_thapsus.jpg"
+      "illustrazione": "img/piante/verbasco.svg"
     },
     {
       "id": "ciliegio",
@@ -7508,8 +7489,8 @@
       ],
       "nome_scientifico": "Prunus avium (L.) L.",
       "famiglia": "Rosaceae",
-      "immagine": "img/foto/ciliegio.jpg",
-      "immagine_credito": "Foto: Royalbroil — CC BY-SA 3.0, via Wikimedia Commons",
+      "immagine": "img/foto/ciliegio.webp",
+      "immagine_credito": "Foto: Richiebits — Public domain, via Wikimedia Commons",
       "parti_usate": [
         "Altro",
         "Frutti"
@@ -7599,7 +7580,7 @@
         ]
       },
       "illustrazione": "img/piante/ciliegio.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:CherryTreeBalatonDoorCountyWisconsin.jpg"
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:CherryEsplanade.jpg"
     },
     {
       "id": "peperoncino",
@@ -7616,8 +7597,8 @@
       ],
       "nome_scientifico": "Capsicum annuum L.",
       "famiglia": "Solanaceae",
-      "immagine": "img/foto/peperoncino.jpg",
-      "immagine_credito": "Foto: Chaitanya B D — Public domain, via Wikimedia Commons",
+      "immagine": "img/foto/peperoncino.webp",
+      "immagine_credito": "Foto di Alessandro",
       "parti_usate": [
         "Frutti"
       ],
@@ -7706,8 +7687,7 @@
           "Le bacche rosse di piante ornamentali (come il falso pepe o la dulcamara) non sono peperoncini: raccogliere solo dalle piante coltivate."
         ]
       },
-      "illustrazione": "img/piante/peperoncino.svg",
-      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Capsicum_Annum_Flower.JPG"
+      "illustrazione": "img/piante/peperoncino.svg"
     }
   ]
 }
