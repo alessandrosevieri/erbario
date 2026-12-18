@@ -18,8 +18,8 @@
       ],
       "nome_scientifico": "Malva sylvestris L.",
       "famiglia": "Malvaceae",
-      "immagine": "img/piante/malva.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/malva.jpg",
+      "immagine_credito": "Foto: Jean-Pol GRANDMONT — CC BY 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Fiori",
         "Foglie"
@@ -186,7 +186,9 @@
           "Altre malve (Malva neglecta, Lavatera spp.) hanno usi analoghi e non sono pericolose.",
           "Le giovani rosette possono essere confuse con quelle di geranio selvatico (Geranium spp.): controllare foglie e fiori."
         ]
-      }
+      },
+      "illustrazione": "img/piante/malva.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Bonifacio_MV1.jpg"
     },
     {
       "id": "iperico",
@@ -207,8 +209,8 @@
       ],
       "nome_scientifico": "Hypericum perforatum L.",
       "famiglia": "Hypericaceae",
-      "immagine": "img/piante/iperico.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/iperico.jpg",
+      "immagine_credito": "Foto: Olivier Pichard — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Sommità",
         "Fiori"
@@ -340,7 +342,9 @@
           "Altri iperici (es. Hypericum perfoliatum, H. tetrapterum) sono simili: controllare le due linee sul fusto e le foglie 'perforate'.",
           "Non confondere con il senecione (Senecio spp.), giallo e tossico per il fegato: ha fiori a capolino tipici delle margherite, non 5 petali con ciuffi di stami."
         ]
-      }
+      },
+      "illustrazione": "img/piante/iperico.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Hypericum_perforatum_bethisy-saint-martin_60_18062008_2.jpg"
     },
     {
       "id": "rosmarino",
@@ -547,8 +551,8 @@
       ],
       "nome_scientifico": "Matricaria chamomilla L.",
       "famiglia": "Asteraceae",
-      "immagine": "img/piante/camomilla.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/camomilla.jpg",
+      "immagine_credito": "Foto: Emőke Dénes — CC BY-SA 4.0, via Wikimedia Commons",
       "parti_usate": [
         "Fiori"
       ],
@@ -708,7 +712,9 @@
           "Anthemis cotula (camomilla fetida): odore sgradevole, irritante.",
           "Prova semplice: tagliare il capolino. Solo Matricaria chamomilla ha il ricettacolo cavo e il profumo dolce."
         ]
-      }
+      },
+      "illustrazione": "img/piante/camomilla.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Asterales_-_Matricaria_recutita_-_Malta_1.jpg"
     },
     {
       "id": "tarassaco",
@@ -734,8 +740,8 @@
       "nome_scientifico": "Taraxacum officinale (L.) Weber ex F.H.Wigg.",
       "nome_scientifico_ricerca": "Taraxacum officinale",
       "famiglia": "Asteraceae",
-      "immagine": "img/piante/tarassaco.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/tarassaco.jpg",
+      "immagine_credito": "Foto: Vikiçizer — CC BY-SA 4.0, via Wikimedia Commons",
       "parti_usate": [
         "Radici",
         "Foglie",
@@ -881,7 +887,9 @@
           "Molte Asteraceae a fiore giallo (Crepis, Hypochaeris, Leontodon) gli somigliano; in genere non sono pericolose ma hanno fusti ramificati o pelosi.",
           "Le rosette giovani possono essere confuse con quelle di altre piante: nel dubbio non raccogliere."
         ]
-      }
+      },
+      "illustrazione": "img/piante/tarassaco.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Abant_18.JPG"
     },
     {
       "id": "salvia",
@@ -902,8 +910,8 @@
       ],
       "nome_scientifico": "Salvia officinalis L.",
       "famiglia": "Lamiaceae",
-      "immagine": "img/piante/salvia.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/salvia.jpg",
+      "immagine_credito": "Foto: Walter Pöder, [1] — Public domain, via Wikimedia Commons",
       "parti_usate": [
         "Foglie",
         "Sommità"
@@ -1063,7 +1071,9 @@
         "confusioni": [
           "Altre salvie spontanee (Salvia pratensis, S. sclarea, S. verbenaca) hanno aspetto e aroma diversi e usi tradizionali differenti."
         ]
-      }
+      },
+      "illustrazione": "img/piante/salvia.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Bluehender_salbei.jpg"
     },
     {
       "id": "ortica",
@@ -1084,8 +1094,8 @@
       ],
       "nome_scientifico": "Urtica dioica L.",
       "famiglia": "Urticaceae",
-      "immagine": "img/piante/ortica.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/ortica.jpg",
+      "immagine_credito": "Foto: VerboseDreamer — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Foglie",
         "Sommità",
@@ -1246,7 +1256,9 @@
           "Falsa ortica (Lamium album, L. maculatum): foglie simili ma senza peli urticanti e con fiori bianchi o rosa vistosi. Commestibile.",
           "Ortica minore (Urtica urens): annuale, più piccola, usi analoghi."
         ]
-      }
+      },
+      "illustrazione": "img/piante/ortica.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:D%C3%A9tail_d%27une_ortie_%C3%A0_Grez-Doiceau_001.jpg"
     },
     {
       "id": "biancospino",
@@ -1263,8 +1275,8 @@
       ],
       "nome_scientifico": "Crataegus monogyna Jacq.",
       "famiglia": "Rosaceae",
-      "immagine": "img/piante/biancospino.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/biancospino.jpg",
+      "immagine_credito": "Foto: Ikmo-ned — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Sommità",
         "Fiori",
@@ -1422,7 +1434,9 @@
           "Prugnolo (Prunus spinosa): fiorisce PRIMA che spuntino le foglie, ha foglie intere ovali e frutti blu-neri.",
           "Biancospino comune (Crataegus laevigata, a 2–3 stili) ha usi tradizionali analoghi."
         ]
-      }
+      },
+      "illustrazione": "img/piante/biancospino.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:FrancePaysDeLaLoireSaintMarsSurLaFutaieAubepine.jpg"
     },
     {
       "id": "lavanda",
@@ -1435,8 +1449,8 @@
       ],
       "nome_scientifico": "Lavandula angustifolia Mill.",
       "famiglia": "Lamiaceae",
-      "immagine": "img/piante/lavanda.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/lavanda.jpg",
+      "immagine_credito": "Foto: Brice — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Fiori",
         "Sommità"
@@ -1565,7 +1579,9 @@
           "Lavandula stoechas (lavanda selvatica mediterranea, con 'ciuffo' di brattee in cima) ha più canfora e non veniva usata per bocca.",
           "Lavandino (ibrido coltivato) ha profumo più canforato."
         ]
-      }
+      },
+      "illustrazione": "img/piante/lavanda.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Abbaye_de_senanque_lavande.jpg"
     },
     {
       "id": "menta",
@@ -1582,8 +1598,8 @@
       ],
       "nome_scientifico": "Mentha × piperita L.",
       "famiglia": "Lamiaceae",
-      "immagine": "img/piante/menta.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/menta.jpg",
+      "immagine_credito": "Foto: Downtowngal — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Foglie",
         "Sommità"
@@ -1700,7 +1716,9 @@
           "Mentuccia o puleggio (Mentha pulegium) contiene pulegone: tossico in forma concentrata, va usata solo come aroma in cucina.",
           "Nepitella (Clinopodium nepeta), detta anche mentuccia, ha usi solo culinari nella tradizione."
         ]
-      }
+      },
+      "illustrazione": "img/piante/menta.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Chocolate_mint_plant.jpg"
     },
     {
       "id": "melissa",
@@ -1717,8 +1735,8 @@
       ],
       "nome_scientifico": "Melissa officinalis L.",
       "famiglia": "Lamiaceae",
-      "immagine": "img/piante/melissa.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/melissa.jpg",
+      "immagine_credito": "Foto: Semnoz — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Foglie",
         "Sommità"
@@ -1837,7 +1855,9 @@
           "Nepeta cataria (erba gatta) ha odore simile ma più pungente e foglie grigiastre.",
           "Da non confondere con la cedrina o erba luigia (Aloysia citrodora), arbusto dalle foglie lanceolate, che ha usi analoghi."
         ]
-      }
+      },
+      "illustrazione": "img/piante/melissa.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:200707_x_M%C3%A9lisse_01.JPG"
     },
     {
       "id": "finocchio",
@@ -1854,8 +1874,8 @@
       ],
       "nome_scientifico": "Foeniculum vulgare Mill.",
       "famiglia": "Apiaceae",
-      "immagine": "img/piante/finocchio.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/finocchio.jpg",
+      "immagine_credito": "Foto: FASTILY (TALK) — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Semi/Bacche",
         "Foglie",
@@ -1976,7 +1996,9 @@
           "PERICOLO: le Apiaceae comprendono specie mortali. La cicuta maggiore (Conium maculatum) ha fiori BIANCHI, fusto con macchie rosso-violacee e odore sgradevole di topo.",
           "Il finocchio si riconosce dall'insieme: fiori gialli, foglie filiformi e inconfondibile profumo d'anice."
         ]
-      }
+      },
+      "illustrazione": "img/piante/finocchio.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Anise2000px.JPG"
     },
     {
       "id": "alloro",
@@ -1993,8 +2015,8 @@
       ],
       "nome_scientifico": "Laurus nobilis L.",
       "famiglia": "Lauraceae",
-      "immagine": "img/piante/alloro.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/alloro.jpg",
+      "immagine_credito": "Foto: Karduelis — Public domain, via Wikimedia Commons",
       "parti_usate": [
         "Foglie",
         "Semi/Bacche"
@@ -2115,7 +2137,9 @@
           "PERICOLO: l'oleandro (Nerium oleander) è mortale. Ha foglie strette e lunghe, riunite a gruppi di 3, e fiori vistosi rosa, bianchi o rossi.",
           "Nel dubbio, strofinare la foglia: solo l'alloro ha il suo tipico profumo aromatico."
         ]
-      }
+      },
+      "illustrazione": "img/piante/alloro.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Akdeniz_defnesi-2.JPG"
     },
     {
       "id": "sambuco",
@@ -2128,8 +2152,8 @@
       ],
       "nome_scientifico": "Sambucus nigra L.",
       "famiglia": "Adoxaceae",
-      "immagine": "img/piante/sambuco.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/sambuco.jpg",
+      "immagine_credito": "Foto: Rosser1954 Roger Griffith — Public domain, via Wikimedia Commons",
       "parti_usate": [
         "Fiori",
         "Semi/Bacche",
@@ -2259,7 +2283,9 @@
           "PERICOLO: l'ebbio (Sambucus ebulus) è erbaceo (muore d'inverno), ha odore fetido e bacche nere rivolte verso l'ALTO: è tossico.",
           "Il sambuco rosso (Sambucus racemosa) di montagna ha bacche rosse con semi tossici."
         ]
-      }
+      },
+      "illustrazione": "img/piante/sambuco.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Elder_growing_on_Sycamore,_Dalry,_Scotland.JPG"
     },
     {
       "id": "tiglio",
@@ -2267,8 +2293,8 @@
       "nomi_dialettali": [],
       "nome_scientifico": "Tilia cordata Mill.",
       "famiglia": "Malvaceae",
-      "immagine": "img/piante/tiglio.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/tiglio.jpg",
+      "immagine_credito": "Foto: Jean-Pol GRANDMONT — CC BY 2.5, via Wikimedia Commons",
       "parti_usate": [
         "Fiori"
       ],
@@ -2351,7 +2377,9 @@
         "confusioni": [
           "I tigli ornamentali argentati (Tilia tomentosa) sono spesso raccolti allo stesso modo; scegliere alberi lontani dal traffico."
         ]
-      }
+      },
+      "illustrazione": "img/piante/tiglio.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Barben%C3%A7on_AR1bJPG.jpg"
     },
     {
       "id": "calendula",
@@ -2368,8 +2396,8 @@
       ],
       "nome_scientifico": "Calendula officinalis L.",
       "famiglia": "Asteraceae",
-      "immagine": "img/piante/calendula.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/calendula.jpg",
+      "immagine_credito": "Foto: I took this photo in the dunes near Katwijk — Public domain, via Wikimedia Commons",
       "parti_usate": [
         "Fiori"
       ],
@@ -2487,7 +2515,9 @@
         "confusioni": [
           "Le calendule ornamentali e il tagete (Tagetes, 'garofano d'India'), arancione e dall'odore pungente, non sono la stessa pianta."
         ]
-      }
+      },
+      "illustrazione": "img/piante/calendula.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Calendula_officinalis_03-09-2005_15.21.56.JPG"
     },
     {
       "id": "timo",
@@ -2504,8 +2534,8 @@
       ],
       "nome_scientifico": "Thymus vulgaris L.",
       "famiglia": "Lamiaceae",
-      "immagine": "img/piante/timo.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/timo.jpg",
+      "immagine_credito": "Foto: Isasza — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Foglie",
         "Sommità"
@@ -2627,7 +2657,9 @@
         "confusioni": [
           "Le varie specie di timo e serpillo hanno usi tradizionali simili e non sono pericolose."
         ]
-      }
+      },
+      "illustrazione": "img/piante/timo.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Fleurs_de_thym.JPG"
     },
     {
       "id": "achillea",
@@ -2648,8 +2680,8 @@
       ],
       "nome_scientifico": "Achillea millefolium L.",
       "famiglia": "Asteraceae",
-      "immagine": "img/piante/achillea.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/achillea.jpg",
+      "immagine_credito": "Foto: Sebastian Wallroth — CC BY 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Sommità",
         "Foglie",
@@ -2766,7 +2798,9 @@
         "confusioni": [
           "PERICOLO: non confondere con piante delle Apiaceae a fiori bianchi in ombrella (cicuta e affini). L'achillea ha foglie come piume sottilissime e capolini, non ombrelle, e odore aromatico."
         ]
-      }
+      },
+      "illustrazione": "img/piante/achillea.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Frankfurt_Oder_Dachsberge_03887.JPG"
     },
     {
       "id": "piantaggine",
@@ -2783,8 +2817,8 @@
       ],
       "nome_scientifico": "Plantago lanceolata L.",
       "famiglia": "Plantaginaceae",
-      "immagine": "img/piante/piantaggine.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/piantaggine.jpg",
+      "immagine_credito": "Foto: AnRo0002 — CC0, via Wikimedia Commons",
       "parti_usate": [
         "Foglie"
       ],
@@ -2894,7 +2928,9 @@
         "confusioni": [
           "PERICOLO: le rosette giovani della digitale (Digitalis spp.), molto tossica, possono assomigliare a quelle della piantaggine maggiore. La digitale ha foglie morbide e vellutate, con nervature a rete, NON parallele."
         ]
-      }
+      },
+      "illustrazione": "img/piante/piantaggine.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:20170602Plantago_lanceolata.jpg"
     },
     {
       "id": "altea",
@@ -2911,8 +2947,8 @@
       ],
       "nome_scientifico": "Althaea officinalis L.",
       "famiglia": "Malvaceae",
-      "immagine": "img/piante/altea.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/altea.jpg",
+      "immagine_credito": "Foto: Kristian Peters -- Fabelfroh 12:58, 19 November 2006 (UTC) — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Radici",
         "Foglie",
@@ -3035,7 +3071,9 @@
         "confusioni": [
           "Altre malvacee (malva, lavatera) sono innocue; l'altea si distingue per la pianta interamente vellutata."
         ]
-      }
+      },
+      "illustrazione": "img/piante/altea.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Althaea_officinalis_habitus.jpeg"
     },
     {
       "id": "lino",
@@ -3048,8 +3086,8 @@
       ],
       "nome_scientifico": "Linum usitatissimum L.",
       "famiglia": "Linaceae",
-      "immagine": "img/piante/lino.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/lino.jpg",
+      "immagine_credito": "Foto: Georges Seguin (Okki) — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Semi/Bacche"
       ],
@@ -3169,7 +3207,9 @@
         "confusioni": [
           "Il lino selvatico (Linum bienne) è simile; per gli usi tradizionali si usava il lino coltivato."
         ]
-      }
+      },
+      "illustrazione": "img/piante/lino.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Bambouseraie_de_Prafrance_20100904_081.jpg"
     },
     {
       "id": "genziana",
@@ -3182,8 +3222,8 @@
       ],
       "nome_scientifico": "Gentiana lutea L.",
       "famiglia": "Gentianaceae",
-      "immagine": "img/piante/genziana.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/genziana.jpg",
+      "immagine_credito": "Foto: Böhringer Friedrich — CC BY-SA 2.5, via Wikimedia Commons",
       "parti_usate": [
         "Radici"
       ],
@@ -3298,7 +3338,9 @@
         "confusioni": [
           "PERICOLO MORTALE: il veratro bianco (Veratrum album) cresce negli stessi pascoli ed è quasi identico prima della fioritura. Il veratro ha foglie ALTERNE (a spirale), pelose sotto; la genziana ha foglie OPPOSTE e glabre. Avvelenamenti gravi si verificano ancora ogni anno."
         ]
-      }
+      },
+      "illustrazione": "img/piante/genziana.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Gelber_Enzian,_Gentiana_lutea_02.JPG"
     },
     {
       "id": "noce",
@@ -3315,8 +3357,8 @@
       ],
       "nome_scientifico": "Juglans regia L.",
       "famiglia": "Juglandaceae",
-      "immagine": "img/piante/noce.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/noce.jpg",
+      "immagine_credito": "Foto: Johann Jaritz — CC BY-SA 3.0 at, via Wikimedia Commons",
       "parti_usate": [
         "Semi/Bacche",
         "Foglie"
@@ -3438,7 +3480,9 @@
         "confusioni": [
           "Non confondere con l'ailanto (Ailanthus altissima), infestante dalle foglie simili ma molto più lunghe e dall'odore sgradevole."
         ]
-      }
+      },
+      "illustrazione": "img/piante/noce.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Ferlach_Bodental_Bodenbauer_Nussbaum_am_Wirtschaftsgebaeude_16102013_989.jpg"
     },
     {
       "id": "salice",
@@ -3455,8 +3499,8 @@
       ],
       "nome_scientifico": "Salix alba L.",
       "famiglia": "Salicaceae",
-      "immagine": "img/piante/salice.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/salice.jpg",
+      "immagine_credito": "Foto: Uwe Hermann — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Corteccia"
       ],
@@ -3550,7 +3594,9 @@
         "confusioni": [
           "Molti salici (Salix purpurea, S. fragilis) venivano usati in modo simile."
         ]
-      }
+      },
+      "illustrazione": "img/piante/salice.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Autumn_tree.jpg"
     },
     {
       "id": "liquirizia",
@@ -3567,8 +3613,8 @@
       ],
       "nome_scientifico": "Glycyrrhiza glabra L.",
       "famiglia": "Fabaceae",
-      "immagine": "img/piante/liquirizia.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/liquirizia.jpg",
+      "immagine_credito": "Foto: Georges Seguin (Okki) — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Radici"
       ],
@@ -3655,7 +3701,9 @@
         "confusioni": [
           "La liquirizia selvatica non ha sosia pericolosi comuni, ma la raccolta delle radici richiede di riconoscere la pianta in fioritura."
         ]
-      }
+      },
+      "illustrazione": "img/piante/liquirizia.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Bambouseraie_de_Prafrance_20100904_012.jpg"
     },
     {
       "id": "mirto",
@@ -3672,8 +3720,8 @@
       ],
       "nome_scientifico": "Myrtus communis L.",
       "famiglia": "Myrtaceae",
-      "immagine": "img/piante/mirto.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/mirto.jpg",
+      "immagine_credito": "Foto: Raffi Kojian — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Semi/Bacche",
         "Foglie"
@@ -3795,7 +3843,9 @@
         "confusioni": [
           "Il lentisco (Pistacia lentiscus), che cresce accanto, ha foglie composte e bacche rosse poi nere senza 'coroncino'."
         ]
-      }
+      },
+      "illustrazione": "img/piante/mirto.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Gardenology.org-IMG_1844_hunt09oct.jpg"
     },
     {
       "id": "rosa-canina",
@@ -3812,8 +3862,8 @@
       ],
       "nome_scientifico": "Rosa canina L.",
       "famiglia": "Rosaceae",
-      "immagine": "img/piante/rosa-canina.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/rosa-canina.jpg",
+      "immagine_credito": "Foto: Roberta F. — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Semi/Bacche",
         "Fiori"
@@ -3904,7 +3954,9 @@
           "Altre rose selvatiche hanno bacche simili e usi analoghi.",
           "Non confondere con bacche rosse tossiche di siepe come quelle di tasso, dulcamara o caprifoglio: la rosa canina ha sempre spine e foglie composte."
         ]
-      }
+      },
+      "illustrazione": "img/piante/rosa-canina.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Divlja_ruza_grm_270508.jpg"
     },
     {
       "id": "limone",
@@ -3921,8 +3973,8 @@
       ],
       "nome_scientifico": "Citrus × limon (L.) Osbeck",
       "famiglia": "Rutaceae",
-      "immagine": "img/piante/limone.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/limone.jpg",
+      "immagine_credito": "Foto: Philmarin — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Frutti"
       ],
@@ -4037,7 +4089,9 @@
         "confusioni": [
           "Nessun sosia pericoloso."
         ]
-      }
+      },
+      "illustrazione": "img/piante/limone.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Albatera_C._limon-1.jpg"
     },
     {
       "id": "arancio-amaro",
@@ -4054,8 +4108,8 @@
       ],
       "nome_scientifico": "Citrus × aurantium L.",
       "famiglia": "Rutaceae",
-      "immagine": "img/piante/arancio-amaro.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/arancio-amaro.jpg",
+      "immagine_credito": "Foto: Abrahami — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Fiori",
         "Frutti"
@@ -4170,7 +4224,9 @@
         "confusioni": [
           "Nessun sosia pericoloso."
         ]
-      }
+      },
+      "illustrazione": "img/piante/arancio-amaro.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Bigaradier_panach%C3%A9.jpg"
     },
     {
       "id": "mirtillo",
@@ -4183,8 +4239,8 @@
       ],
       "nome_scientifico": "Vaccinium myrtillus L.",
       "famiglia": "Ericaceae",
-      "immagine": "img/piante/mirtillo.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/mirtillo.jpg",
+      "immagine_credito": "Foto: Gocedelcevdh — Public domain, via Wikimedia Commons",
       "parti_usate": [
         "Frutti",
         "Foglie"
@@ -4268,7 +4324,9 @@
           "PERICOLO MORTALE: la belladonna (Atropa belladonna) ha bacche nere lucide, grandi come ciliegine, singole e appoggiate su una stella verde di sepali; la pianta è alta oltre 1 m.",
           "Il falso mirtillo (Vaccinium uliginosum) ha polpa BIANCA. L'uva di volpe (Paris quadrifolia), tossica, ha una sola bacca nera su 4 foglie a croce."
         ]
-      }
+      },
+      "illustrazione": "img/piante/mirtillo.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Borovinki.jpg"
     },
     {
       "id": "fico",
@@ -4285,8 +4343,8 @@
       ],
       "nome_scientifico": "Ficus carica L.",
       "famiglia": "Moraceae",
-      "immagine": "img/piante/fico.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/fico.jpg",
+      "immagine_credito": "Foto: Vulcano — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Frutti",
         "Altro"
@@ -4407,7 +4465,9 @@
         "confusioni": [
           "Nessun sosia pericoloso."
         ]
-      }
+      },
+      "illustrazione": "img/piante/fico.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:La_figuera.JPG"
     },
     {
       "id": "melograno",
@@ -4424,8 +4484,8 @@
       ],
       "nome_scientifico": "Punica granatum L.",
       "famiglia": "Lythraceae",
-      "immagine": "img/piante/melograno.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/melograno.jpg",
+      "immagine_credito": "Foto: Ellywa at nl.wikipedia — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Frutti",
         "Fiori"
@@ -4511,7 +4571,9 @@
         "confusioni": [
           "Nessun sosia pericoloso."
         ]
-      }
+      },
+      "illustrazione": "img/piante/melograno.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Boom_met_granaatappels.JPG"
     },
     {
       "id": "castagno",
@@ -4524,8 +4586,8 @@
       ],
       "nome_scientifico": "Castanea sativa Mill.",
       "famiglia": "Fagaceae",
-      "immagine": "img/piante/castagno.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/castagno.jpg",
+      "immagine_credito": "Foto: Josemiriarte — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Foglie",
         "Frutti",
@@ -4613,7 +4675,9 @@
         "confusioni": [
           "PERICOLO: le 'castagne matte' dell'ippocastano sono tossiche. L'ippocastano ha foglie palmate (come una mano aperta) e ricci con poche spine corte; la castagna vera ha una punta e ricci fittamente spinosi."
         ]
-      }
+      },
+      "illustrazione": "img/piante/castagno.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Castanea_sativa_(4).JPG"
     },
     {
       "id": "ulivo",
@@ -4630,8 +4694,8 @@
       ],
       "nome_scientifico": "Olea europaea L.",
       "famiglia": "Oleaceae",
-      "immagine": "img/piante/ulivo.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/ulivo.jpg",
+      "immagine_credito": "Foto: Alexander Ivanov — Public domain, via Wikimedia Commons",
       "parti_usate": [
         "Foglie",
         "Frutti"
@@ -4720,7 +4784,9 @@
         "confusioni": [
           "L'oleandro (Nerium oleander), velenosissimo, ha foglie più lunghe, coriacee, verdi su entrambe le facce e in gruppi di 3: non ha la pagina inferiore argentata dell'ulivo."
         ]
-      }
+      },
+      "illustrazione": "img/piante/ulivo.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Alexander_Andrejewitsch_Iwanow_004.jpg"
     },
     {
       "id": "fico-india",
@@ -4733,8 +4799,8 @@
       ],
       "nome_scientifico": "Opuntia ficus-indica (L.) Mill.",
       "famiglia": "Cactaceae",
-      "immagine": "img/piante/fico-india.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/fico-india.jpg",
+      "immagine_credito": "Foto: autore sconosciuto — CC BY 2.5, via Wikimedia Commons",
       "parti_usate": [
         "Fiori",
         "Frutti",
@@ -4851,7 +4917,9 @@
         "confusioni": [
           "Nessun sosia pericoloso."
         ]
-      }
+      },
+      "illustrazione": "img/piante/fico-india.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Cactusvijg.png"
     },
     {
       "id": "ginepro",
@@ -4859,8 +4927,8 @@
       "nomi_dialettali": [],
       "nome_scientifico": "Juniperus communis L.",
       "famiglia": "Cupressaceae",
-      "immagine": "img/piante/ginepro.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/ginepro.jpg",
+      "immagine_credito": "Foto: Chmee2 — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Semi/Bacche"
       ],
@@ -4943,7 +5011,9 @@
           "PERICOLO: la sabina (Juniperus sabina) è molto tossica; ha foglie a scaglie appressate e odore sgradevole.",
           "Il ginepro coccolone (Juniperus oxycedrus) ha bacche rosso-brune e due strisce bianche sugli aghi."
         ]
-      }
+      },
+      "illustrazione": "img/piante/ginepro.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Bou%C5%99idla_(2).JPG"
     },
     {
       "id": "carrubo",
@@ -4960,8 +5030,8 @@
       ],
       "nome_scientifico": "Ceratonia siliqua L.",
       "famiglia": "Fabaceae",
-      "immagine": "img/piante/carrubo.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/carrubo.jpg",
+      "immagine_credito": "Foto: autore sconosciuto — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Frutti"
       ],
@@ -5072,7 +5142,9 @@
         "confusioni": [
           "Nessun sosia pericoloso."
         ]
-      }
+      },
+      "illustrazione": "img/piante/carrubo.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Arcosu07.jpg"
     },
     {
       "id": "quercia",
@@ -5089,8 +5161,8 @@
       ],
       "nome_scientifico": "Quercus robur L.",
       "famiglia": "Fagaceae",
-      "immagine": "img/piante/quercia.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/quercia.jpg",
+      "immagine_credito": "Foto: Joseolgon — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Corteccia",
         "Frutti"
@@ -5179,7 +5251,9 @@
         "confusioni": [
           "Le diverse querce hanno usi analoghi."
         ]
-      }
+      },
+      "illustrazione": "img/piante/quercia.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Carvalho_de_Calvos_2.jpg"
     },
     {
       "id": "frassino-manna",
@@ -5192,8 +5266,8 @@
       ],
       "nome_scientifico": "Fraxinus ornus L.",
       "famiglia": "Oleaceae",
-      "immagine": "img/piante/frassino-manna.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/frassino-manna.jpg",
+      "immagine_credito": "Foto: Claudio Gioseffi — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Altro"
       ],
@@ -5268,7 +5342,9 @@
         "confusioni": [
           "Il frassino maggiore (F. excelsior) non produce manna."
         ]
-      }
+      },
+      "illustrazione": "img/piante/frassino-manna.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Costigiola-orniello-3.jpg"
     },
     {
       "id": "pino-mugo",
@@ -5285,8 +5361,8 @@
       ],
       "nome_scientifico": "Pinus mugo Turra",
       "famiglia": "Pinaceae",
-      "immagine": "img/piante/pino-mugo.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/pino-mugo.jpg",
+      "immagine_credito": "Foto: David Balaban — CC BY 4.0, via Wikimedia Commons",
       "parti_usate": [
         "Gemme"
       ],
@@ -5403,7 +5479,9 @@
         "confusioni": [
           "Altri pini (silvestre, cembro) hanno gemme con usi simili."
         ]
-      }
+      },
+      "illustrazione": "img/piante/pino-mugo.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Pinus_mugo_male_cone_(01).jpg"
     },
     {
       "id": "ippocastano",
@@ -5416,8 +5494,8 @@
       ],
       "nome_scientifico": "Aesculus hippocastanum L.",
       "famiglia": "Sapindaceae",
-      "immagine": "img/piante/ippocastano.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/ippocastano.jpg",
+      "immagine_credito": "Foto: kmortimerjones — CC BY 4.0, via Wikimedia Commons",
       "parti_usate": [
         "Corteccia",
         "Semi/Bacche"
@@ -5499,7 +5577,9 @@
         "confusioni": [
           "PERICOLO: confusione con le castagne vere. La castagna commestibile ha una punta (la 'torcia') e sta in un riccio fittamente spinoso; il seme dell'ippocastano è tondo, senza punta, e il riccio ha poche spine corte."
         ]
-      }
+      },
+      "illustrazione": "img/piante/ippocastano.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Aesculus_hippocastanum_654307707.jpg"
     },
     {
       "id": "equiseto",
@@ -5512,8 +5592,8 @@
       ],
       "nome_scientifico": "Equisetum arvense L.",
       "famiglia": "Equisetaceae",
-      "immagine": "img/piante/equiseto.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/equiseto.jpg",
+      "immagine_credito": "Foto: Enrico Blasutto — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Altro"
       ],
@@ -5594,7 +5674,9 @@
         "confusioni": [
           "PERICOLO: l'equiseto palustre (Equisetum palustre) è tossico per uomo e bestiame. Ha il primo internodo dei rametti PIÙ CORTO della guaina del fusto; nell'arvense è più lungo."
         ]
-      }
+      },
+      "illustrazione": "img/piante/equiseto.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Equisetum_arvense_ENBLA07.jpeg"
     },
     {
       "id": "gramigna",
@@ -5611,8 +5693,8 @@
       ],
       "nome_scientifico": "Elymus repens (L.) Gould",
       "famiglia": "Poaceae",
-      "immagine": "img/piante/gramigna.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/gramigna.jpg",
+      "immagine_credito": "Foto: Javier martin — Public domain, via Wikimedia Commons",
       "parti_usate": [
         "Radici"
       ],
@@ -5693,7 +5775,9 @@
         "confusioni": [
           "La gramigna rossa (Cynodon dactylon) ha usi simili nel Sud."
         ]
-      }
+      },
+      "illustrazione": "img/piante/gramigna.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Agropyrum_repens_2010-5-26_DehesaBoyaldePuertollano.jpg"
     },
     {
       "id": "mais",
@@ -5710,8 +5794,8 @@
       ],
       "nome_scientifico": "Zea mays L.",
       "famiglia": "Poaceae",
-      "immagine": "img/piante/mais.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/mais.jpg",
+      "immagine_credito": "Foto: Ragunathkp — CC BY-SA 4.0, via Wikimedia Commons",
       "parti_usate": [
         "Altro"
       ],
@@ -5792,7 +5876,9 @@
         "confusioni": [
           "Nessun sosia pericoloso."
         ]
-      }
+      },
+      "illustrazione": "img/piante/mais.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:1_Maize01.jpg"
     },
     {
       "id": "borragine",
@@ -5805,8 +5891,8 @@
       ],
       "nome_scientifico": "Borago officinalis L.",
       "famiglia": "Boraginaceae",
-      "immagine": "img/piante/borragine.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/borragine.jpg",
+      "immagine_credito": "Foto: Semnoz — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Fiori",
         "Foglie"
@@ -5894,7 +5980,9 @@
           "PERICOLO MORTALE: la mandragora (Mandragora autumnalis) forma rosette simili in inverno e ha causato avvelenamenti gravi in Italia, venduta per errore come borragine o spinacio. La mandragora ha foglie lisce, lucide e senza peli; la borragine è ruvida e pelosa.",
           "Anche le rosette giovani di digitale possono confondersi: ha foglie morbide e vellutate."
         ]
-      }
+      },
+      "illustrazione": "img/piante/borragine.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:200707_x_Myrte.JPG"
     },
     {
       "id": "cipolla",
@@ -5911,8 +5999,8 @@
       ],
       "nome_scientifico": "Allium cepa L.",
       "famiglia": "Amaryllidaceae",
-      "immagine": "img/piante/cipolla.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/cipolla.jpg",
+      "immagine_credito": "Foto: rarehero — CC BY 2.0, via Wikimedia Commons",
       "parti_usate": [
         "Bulbi/Tuberi"
       ],
@@ -6030,7 +6118,9 @@
         "confusioni": [
           "Nessun sosia pericoloso."
         ]
-      }
+      },
+      "illustrazione": "img/piante/cipolla.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Ail_et_%C3%A9chalotte_au_march%C3%A9_de_Sorgues.jpg"
     },
     {
       "id": "patata",
@@ -6043,8 +6133,8 @@
       ],
       "nome_scientifico": "Solanum tuberosum L.",
       "famiglia": "Solanaceae",
-      "immagine": "img/piante/patata.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/patata.jpg",
+      "immagine_credito": "Foto: Juan de Vojníkov — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Bulbi/Tuberi"
       ],
@@ -6124,7 +6214,9 @@
         "confusioni": [
           "Le bacche della patata, verdi e rotonde, sono velenose e non vanno confuse con pomodorini."
         ]
-      }
+      },
+      "illustrazione": "img/piante/patata.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Bramborov%C3%A1_na%C5%A5_(zhora).JPG"
     },
     {
       "id": "cavolo",
@@ -6137,8 +6229,8 @@
       ],
       "nome_scientifico": "Brassica oleracea L.",
       "famiglia": "Brassicaceae",
-      "immagine": "img/piante/cavolo.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/cavolo.jpg",
+      "immagine_credito": "Foto: Coentor — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Foglie"
       ],
@@ -6220,7 +6312,9 @@
         "confusioni": [
           "Nessun sosia pericoloso negli orti."
         ]
-      }
+      },
+      "illustrazione": "img/piante/cavolo.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Agricultura_a_Puebla_de_Arenoso_-_5.jpeg"
     },
     {
       "id": "elicriso",
@@ -6233,8 +6327,8 @@
       ],
       "nome_scientifico": "Helichrysum italicum (Roth) G.Don",
       "famiglia": "Asteraceae",
-      "immagine": "img/piante/elicriso.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/elicriso.jpg",
+      "immagine_credito": "Foto: Kareha — CC BY 2.5, via Wikimedia Commons",
       "parti_usate": [
         "Sommità",
         "Fiori"
@@ -6345,7 +6439,9 @@
         "confusioni": [
           "La santolina, anch'essa grigia e aromatica, ha capolini sferici senza le brattee dorate."
         ]
-      }
+      },
+      "illustrazione": "img/piante/elicriso.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Curry_plants.jpg"
     },
     {
       "id": "origano",
@@ -6358,8 +6454,8 @@
       ],
       "nome_scientifico": "Origanum vulgare L.",
       "famiglia": "Lamiaceae",
-      "immagine": "img/piante/origano.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/origano.jpg",
+      "immagine_credito": "Foto: AnRo0002 — CC0, via Wikimedia Commons",
       "parti_usate": [
         "Sommità",
         "Foglie"
@@ -6443,7 +6539,9 @@
         "confusioni": [
           "La maggiorana (Origanum majorana) è parente stretta con usi simili."
         ]
-      }
+      },
+      "illustrazione": "img/piante/origano.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:20130421Origanum_vulgare1.jpg"
     },
     {
       "id": "viola",
@@ -6460,8 +6558,8 @@
       ],
       "nome_scientifico": "Viola odorata L.",
       "famiglia": "Violaceae",
-      "immagine": "img/piante/viola.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/viola.jpg",
+      "immagine_credito": "Foto: AnRo0002 — CC0, via Wikimedia Commons",
       "parti_usate": [
         "Fiori",
         "Foglie"
@@ -6542,7 +6640,9 @@
         "confusioni": [
           "Altre viole senza profumo (Viola reichenbachiana, V. riviniana) non erano usate."
         ]
-      }
+      },
+      "illustrazione": "img/piante/viola.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:20150324Viola_odorata3.jpg"
     },
     {
       "id": "bardana",
@@ -6555,8 +6655,8 @@
       ],
       "nome_scientifico": "Arctium lappa L.",
       "famiglia": "Asteraceae",
-      "immagine": "img/piante/bardana.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/bardana.jpg",
+      "immagine_credito": "Foto: No machine-readable author provided. Bogdan assumed (based on copyright claims). — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Radici",
         "Foglie"
@@ -6639,7 +6739,9 @@
         "confusioni": [
           "PERICOLO: in passato radici di bardana sono state contaminate con radici di belladonna, causando avvelenamenti. Acquistare radice controllata e, se raccolta, riconoscere la pianta intera."
         ]
-      }
+      },
+      "illustrazione": "img/piante/bardana.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Arctium_lappa_02_bgiu.jpg"
     },
     {
       "id": "centaurea",
@@ -6656,8 +6758,8 @@
       ],
       "nome_scientifico": "Centaurium erythraea Rafn",
       "famiglia": "Gentianaceae",
-      "immagine": "img/piante/centaurea.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/centaurea.jpg",
+      "immagine_credito": "Foto: AnRo0002 — CC0, via Wikimedia Commons",
       "parti_usate": [
         "Sommità"
       ],
@@ -6739,7 +6841,9 @@
         "confusioni": [
           "Non confondere con le centauree delle Asteraceae (fiordaliso), che hanno capolini e non fiori a stella."
         ]
-      }
+      },
+      "illustrazione": "img/piante/centaurea.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:20130711Centaurium_erythraea2.jpg"
     },
     {
       "id": "vite",
@@ -6756,8 +6860,8 @@
       ],
       "nome_scientifico": "Vitis vinifera L.",
       "famiglia": "Vitaceae",
-      "immagine": "img/piante/vite.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/vite.jpg",
+      "immagine_credito": "Foto: Wildfeuer — CC BY 2.5, via Wikimedia Commons",
       "parti_usate": [
         "Foglie",
         "Frutti"
@@ -6878,7 +6982,9 @@
         "confusioni": [
           "La vite americana e la vite del Canada (ornamentale) hanno foglie simili ma non erano usate."
         ]
-      }
+      },
+      "illustrazione": "img/piante/vite.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:2006-10-22Vitis_vinifera01.jpg"
     },
     {
       "id": "valeriana",
@@ -6891,8 +6997,8 @@
       ],
       "nome_scientifico": "Valeriana officinalis L.",
       "famiglia": "Caprifoliaceae",
-      "immagine": "img/piante/valeriana.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/valeriana.jpg",
+      "immagine_credito": "Foto: AnRo0002 — CC0, via Wikimedia Commons",
       "parti_usate": [
         "Radici"
       ],
@@ -6972,7 +7078,9 @@
         "confusioni": [
           "PERICOLO: prima della fioritura le foglie possono ricordare quelle di Apiaceae tossiche. Riconoscerla con sicurezza dai fiori e dall'odore della radice."
         ]
-      }
+      },
+      "illustrazione": "img/piante/valeriana.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:20130516Valeriana_officinalis1.jpg"
     },
     {
       "id": "luppolo",
@@ -6989,8 +7097,8 @@
       ],
       "nome_scientifico": "Humulus lupulus L.",
       "famiglia": "Cannabaceae",
-      "immagine": "img/piante/luppolo.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/luppolo.jpg",
+      "immagine_credito": "Foto: H. Zell — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Fiori",
         "Gemme"
@@ -7078,7 +7186,9 @@
         "confusioni": [
           "I germogli di tamaro (Dioscorea communis, 'viticcio') sono anch'essi raccolti, ma le bacche rosse sono tossiche."
         ]
-      }
+      },
+      "illustrazione": "img/piante/luppolo.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Humulus_lupulus_001.JPG"
     },
     {
       "id": "arnica",
@@ -7091,8 +7201,8 @@
       ],
       "nome_scientifico": "Arnica montana L.",
       "famiglia": "Asteraceae",
-      "immagine": "img/piante/arnica.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/arnica.jpg",
+      "immagine_credito": "Foto: Bernd Haynold — CC BY-SA 2.5, via Wikimedia Commons",
       "parti_usate": [
         "Fiori"
       ],
@@ -7178,7 +7288,9 @@
         "confusioni": [
           "Il doronico (Doronicum) e altre Asteraceae gialle di montagna le somigliano, ma hanno foglie alterne sul fusto."
         ]
-      }
+      },
+      "illustrazione": "img/piante/arnica.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Arnica_montana_180605.jpg"
     },
     {
       "id": "cicoria",
@@ -7191,8 +7303,8 @@
       ],
       "nome_scientifico": "Cichorium intybus L.",
       "famiglia": "Asteraceae",
-      "immagine": "img/piante/cicoria.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/cicoria.jpg",
+      "immagine_credito": "Foto: Alvesgaspar, Tony Wills (10) — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Radici",
         "Foglie"
@@ -7281,7 +7393,9 @@
         "confusioni": [
           "Le rosette giovani somigliano a quelle del tarassaco e di altre Asteraceae, in genere innocue; nel dubbio attendere la fioritura azzurra."
         ]
-      }
+      },
+      "illustrazione": "img/piante/cicoria.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Asteracea_poster_3.jpg"
     },
     {
       "id": "verbasco",
@@ -7298,8 +7412,8 @@
       ],
       "nome_scientifico": "Verbascum thapsus L.",
       "famiglia": "Scrophulariaceae",
-      "immagine": "img/piante/verbasco.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/verbasco.jpg",
+      "immagine_credito": "Foto: AnRo0002 — CC0, via Wikimedia Commons",
       "parti_usate": [
         "Fiori",
         "Foglie"
@@ -7379,7 +7493,9 @@
           "Altri verbaschi (V. densiflorum, V. phlomoides) avevano usi uguali.",
           "La digitale lanosa ha foglie meno feltrose e fiori a campana: tossica."
         ]
-      }
+      },
+      "illustrazione": "img/piante/verbasco.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:20110702Verbascum_thapsus.jpg"
     },
     {
       "id": "ciliegio",
@@ -7392,8 +7508,8 @@
       ],
       "nome_scientifico": "Prunus avium (L.) L.",
       "famiglia": "Rosaceae",
-      "immagine": "img/piante/ciliegio.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/ciliegio.jpg",
+      "immagine_credito": "Foto: Royalbroil — CC BY-SA 3.0, via Wikimedia Commons",
       "parti_usate": [
         "Altro",
         "Frutti"
@@ -7481,7 +7597,9 @@
         "confusioni": [
           "Il lauroceraso ha ciliegine nere velenose: non confonderle con ciliegie o amarene."
         ]
-      }
+      },
+      "illustrazione": "img/piante/ciliegio.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:CherryTreeBalatonDoorCountyWisconsin.jpg"
     },
     {
       "id": "peperoncino",
@@ -7498,8 +7616,8 @@
       ],
       "nome_scientifico": "Capsicum annuum L.",
       "famiglia": "Solanaceae",
-      "immagine": "img/piante/peperoncino.svg",
-      "immagine_credito": "Illustrazione segnaposto — sostituibile con foto reale",
+      "immagine": "img/foto/peperoncino.jpg",
+      "immagine_credito": "Foto: Chaitanya B D — Public domain, via Wikimedia Commons",
       "parti_usate": [
         "Frutti"
       ],
@@ -7587,7 +7705,9 @@
         "confusioni": [
           "Le bacche rosse di piante ornamentali (come il falso pepe o la dulcamara) non sono peperoncini: raccogliere solo dalle piante coltivate."
         ]
-      }
+      },
+      "illustrazione": "img/piante/peperoncino.svg",
+      "immagine_fonte": "https://commons.wikimedia.org/wiki/File:Capsicum_Annum_Flower.JPG"
     }
   ]
 }
