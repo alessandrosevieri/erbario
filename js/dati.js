@@ -71,19 +71,21 @@ export function regioniDisponibili(piante) {
  * Filtra le piante.
  * - testo: interpretato da ricerca.js (frasi naturali, sinonimi dei disturbi);
  *   tutti i concetti devono comparire nella scheda (AND)
- * - all'interno di un gruppo di filtri basta una corrispondenza (OR),
+ * - disturbi scelti dalla lista: devono valere TUTTI (AND, intersezione)
+ * - tipo, regione, parte: all'interno del gruppo basta una corrispondenza (OR),
  *   tra gruppi diversi devono valere tutti (AND).
  * Restituisce { piante, disturbi } dove ogni pianta ha _prepEvidenziate:
  * le preparazioni che corrispondono alla domanda (es. quelle per il mal di testa).
  */
 export function filtraPiante(piante, { testo = '', tipi = [], regioni = [], parti = [], disturbi: scelti = [] } = {}) {
   let { concetti, concettiDisturbi, disturbi } = analizzaDomanda(testo);
-  // disturbi scelti dalla lista: basta che la pianta ne tratti uno (OR nel gruppo)
-  const gruppiScelti = SINONIMI.filter((g) => scelti.includes(g.etichetta));
-  const alternativeScelte = gruppiScelti.flatMap(alternativeDi);
-  if (alternativeScelte.length) {
-    concetti.push(alternativeScelte);
-    for (const g of gruppiScelti) if (!disturbi.includes(g.etichetta)) disturbi.push(g.etichetta);
+  // Disturbi scelti dalla lista: la pianta deve corrispondere a TUTTI (intersezione).
+  // Ogni disturbo diventa un concetto a sé; un disturbo già scritto nel testo non si ripete.
+  for (const g of SINONIMI.filter((x) => scelti.includes(x.etichetta))) {
+    if (disturbi.includes(g.etichetta)) continue;
+    disturbi.push(g.etichetta);
+    concetti.push(alternativeDi(g));
+    concettiDisturbi.push(alternativeDi(g));
   }
   const filtra = (c) => piante.filter((p) => {
     if (c.length && !corrisponde(p._indice, c)) return false;
@@ -96,7 +98,6 @@ export function filtraPiante(piante, { testo = '', tipi = [], regioni = [], part
   // Se la frase contiene un disturbo riconosciuto ma anche parole che non compaiono
   // in nessuna scheda (es. "mi sono tagliato un DITO"), riprova con i soli disturbi.
   const soloDisturbi = [...concettiDisturbi];
-  if (alternativeScelte.length) soloDisturbi.push(alternativeScelte);
   if (!trovate.length && soloDisturbi.length && soloDisturbi.length < concetti.length) {
     concetti = soloDisturbi;
     trovate = filtra(concetti);

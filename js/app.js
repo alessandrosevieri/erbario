@@ -78,7 +78,7 @@ function vistaCatalogo() {
       <button type="button" class="cancella" data-azione="cancella-ricerca" aria-label="Cancella ricerca" ${filtri.testo ? '' : 'hidden'}>✕</button>
     </div>
     <div class="filtri">
-      ${gruppo('Disturbo (uso tradizionale)', 'disturbi', disturbiDisponibili(PIANTE))}
+      ${gruppo('Disturbo (uso tradizionale) · piante per tutti quelli scelti', 'disturbi', disturbiDisponibili(PIANTE))}
       ${gruppo('Tipo di preparazione', 'tipi', TIPI_PREPARAZIONE)}
       ${gruppo('Regione / area della tradizione', 'regioni', regioni)}
       ${gruppo('Parte della pianta', 'parti', PARTI_PIANTA)}
@@ -101,7 +101,7 @@ function aggiornaRisultati() {
   const { piante: risultati, disturbi } = filtraPiante(PIANTE, filtri);
   const avviso = document.getElementById('avviso-disturbi');
   avviso.hidden = !disturbi.length;
-  avviso.innerHTML = disturbi.length ? `Usi tradizionali documentati per: <strong>${disturbi.map(esc).join(', ')}</strong>.
+  avviso.innerHTML = disturbi.length ? `Usi tradizionali documentati per: <strong>${disturbi.map(esc).join(disturbi.length > 1 ? ' + ' : ', ')}</strong>.
     Sono testimonianze storiche, non indicazioni di cura: se il disturbo è intenso, frequente o insolito rivolgiti al medico.` : '';
   const attivi = filtri.disturbi.length + filtri.tipi.length + filtri.regioni.length + filtri.parti.length + (filtri.testo ? 1 : 0);
   document.getElementById('conteggio').textContent =
@@ -109,7 +109,10 @@ function aggiornaRisultati() {
   main.querySelector('[data-azione="azzera-filtri"]').hidden = !attivi;
   document.getElementById('risultati').innerHTML = risultati.length
     ? risultati.map(cardPianta).join('')
-    : `<div class="vuoto" style="grid-column:1/-1"><h2>Nessuna pianta trovata</h2><p>Prova con un altro nome o rimuovi qualche filtro.</p></div>`;
+    : disturbi.length > 1
+      ? `<div class="vuoto" style="grid-column:1/-1"><h2>Nessuna pianta per tutti questi disturbi insieme</h2>
+          <p>Nella tradizione raccolta nell'archivio nessuna pianta era usata contemporaneamente per: ${disturbi.map(esc).join(', ')}. Prova a togliere un disturbo.</p></div>`
+      : `<div class="vuoto" style="grid-column:1/-1"><h2>Nessuna pianta trovata</h2><p>Prova con un altro nome o rimuovi qualche filtro.</p></div>`;
 }
 
 function cardPianta(p) {
@@ -119,7 +122,7 @@ function cardPianta(p) {
     <button type="button" class="cuore" data-preferito="piante" data-id="${esc(p.id)}" aria-pressed="${pref}"
       aria-label="${pref ? 'Rimuovi dal' : 'Aggiungi al'} mio erbario: ${esc(p.nome_comune)}">${icone.cuore}</button>
     <a href="#/pianta/${encodeURIComponent(p.id)}" style="text-decoration:none;color:inherit">
-      <img src="${esc(p.immagine)}" alt="${esc(p.nome_comune)}" loading="lazy" onerror="this.src='${IMMAGINE_SEGNAPOSTO}'" />
+      <img src="${esc(p.immagine)}" alt="${esc(p.nome_comune)}" loading="lazy" onerror="this.onerror=null;this.src='${esc(p.illustrazione || IMMAGINE_SEGNAPOSTO)}'" />
       <div class="corpo">
         <h3>${esc(p.nome_comune)}</h3>
         <div class="latino">${esc(p.nome_scientifico)}</div>
@@ -150,8 +153,9 @@ function vistaPianta(id) {
     <a class="indietro" href="#/">← Catalogo</a>
     <section class="scheda-testa">
       <figure class="figura">
-        <img src="${esc(p.immagine)}" alt="Illustrazione di ${esc(p.nome_comune)}" onerror="this.src='${IMMAGINE_SEGNAPOSTO}'" />
-        ${p.immagine_credito ? `<figcaption>${esc(p.immagine_credito)}</figcaption>` : ''}
+        <img src="${esc(p.immagine)}" alt="${esc(p.nome_comune)}" onerror="this.onerror=null;this.src='${esc(p.illustrazione || IMMAGINE_SEGNAPOSTO)}'" />
+        ${p.immagine_credito ? `<figcaption>${esc(p.immagine_credito)}${p.immagine_fonte
+          ? ` · <a href="${esc(p.immagine_fonte)}" target="_blank" rel="noopener">fonte</a>` : ''}</figcaption>` : ''}
       </figure>
       <div>
         <h1>${esc(p.nome_comune)}</h1>
